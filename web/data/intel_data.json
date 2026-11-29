@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:05:40+08:00",
+  "updated_at": "2026-11-30T00:07:59+08:00",
   "items": [
     {
       "id": "ai-20261129-13",
@@ -1056,6 +1056,44 @@
       "source_url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers"
     },
     {
+      "id": "ai-20261129-18",
+      "date": "2026-11-29",
+      "channel": "REVIEW",
+      "type": "BENCHMARK",
+      "status": "ACTIVE",
+      "vendor": "Forter / Meta / xAI / OpenAI",
+      "priority": 94,
+      "metric_badge": "代购单量暴涨 113 倍 · 均单 $223",
+      "impact": "构建电商导购与代下单 Agent、接入 ACP/UCP 商务协议及维护站点反爬风控网关的工程团队",
+      "title": "Forter 发布 2026 黑五“AI 代理全自动下单”实盘数据：代购单量同比暴涨 113 倍，Meta Muse 占 53%、Grok 超 ChatGPT 居次席",
+      "value_tag": "Agent 客单价 $223 翻倍人类 · 八成走网页直操",
+      "tldr": "全球电商风控网络 Forter 披露 11 月 26 日至 29 日黑五实盘结算数据（总核准额 $71 亿）：由 AI 代理包办选品、填地址到付款的真实订单同比暴涨 113 倍，均单价达 $223（人类直购仅 $98）；近 7 日份额由 Meta Muse（53%）领跑，xAI Grok（19%）小幅反超 ChatGPT（18%）。",
+      "details": [
+        "严苛口径下的量价齐升：统计剔除单纯 AI 导流点击，仅计算 Agent 独立完成加购、填表与支付的闭环订单；黑五期间单量达去年同期的 113 倍（近 90 天增长 15.6 倍），Agent 均单价 $223（90 天均值 $237，其中机酒旅游高达 $511、实物商品 $250），是同期人类直接购物均值 $98 的两倍以上。",
+        "六大购物 Agent 份额座次（11 月 22 日至 28 日）：Meta 9 月刚推出的 Muse 以 53% 订单占比一骑绝尘（90 天均单 $229）；xAI Grok 以 19% 位列第二且客单价最高（达 $283）；OpenAI ChatGPT 协议结账占 18%（均单 $240，另有浏览器版 ChatGPT Agent 占 2%）；Instinct 占 6%；Google 占 2%（均单 $116）。",
+        "网页自动化仍碾压专用协议：多达 80% 的代理订单（Muse、Grok、Instinct 等）仍直接模拟浏览器操作店铺原生页面结账，仅 20% 走 OpenAI ACP 或 Google UCP 专用商务协议；Forter 提醒商户切勿用一刀切反爬验证码误杀高客单价代购代理，建议接入 Visa Trusted Agent Protocol 或 Cloudflare Web Bot Auth 验签。"
+      ],
+      "action_snippet": "",
+      "source_platform": "Forter Intelligence",
+      "source_url": "https://ai.forter.com/agentic-bfcm",
+      "story": [
+        {
+          "heading": "把“只看不买”剔除之后：首个真正由 AI 替人类刷卡的黑五购物季",
+          "paragraphs": [
+            "过去两年里，许多营销机构习惯把“从聊天框点进商品链接”的流量统统算作 AI 电商战绩；而覆盖全球头部零售商结算与反欺诈网络的 Forter 在北京时间 11 月 29 日晚间刷新的《Agentic BFCM 2026》实时看板，首次交出了一份只认“AI 亲手填完收货地址并刷卡结账”的硬核实盘账本。在 11 月 26 日至 29 日全网核准的 $71 亿交易盘子里，真正由 Agent 全程代办的订单量同比去年黑五暴增了整整 113 倍。",
+            "更令零售商意外的是客单价鸿沟：人类消费者在黑五冲动凑单的平均客单价仅为 $98，而交由 AI 代理执行的订单均价高达 $223（拉长至近 90 天均值更是达到 $237，其中差旅预订均单 $511、实物消费 $250）。原因并不神秘——当人类愿意授权代理全自动走完支付闭环时，往往瞄准的是型号明确、跨平台比价繁琐的中高单价刚需品，而非几美元的包邮小件。"
+          ]
+        },
+        {
+          "heading": "Muse 吃下半壁江山、Grok 客单价夺冠：80% 流量仍在“硬啃网页”",
+          "paragraphs": [
+            "在各大厂牌的真实下单份额比拼上，今年 9 月才正式亮相的 Meta Muse 凭借社交与电商生态的深度打通（包括近期与沃尔玛等巨头的对接），在黑五前夕近 7 天内一举鲸吞了 53% 的代理订单；紧随其后的并非最早布局电商插件的 OpenAI，而是拿下 19% 份额、且以 $283 创下全场最高均单价的 xAI Grok；OpenAI 旗下的 ChatGPT（18%）与 ChatGPT Agent（2%）合计占得 20%，Google 仅占 2%。",
+            "技术路线的数据对比同样给“协议派”敲了警钟：尽管 OpenAI 力推 Agentic Commerce Protocol（ACP）、Google 力推 Universal Commerce Protocol（UCP），但实盘中有高达 80% 的成交订单依然来自 Muse 与 Grok 这类直接驱动无头浏览器模拟真人点按原生网页的“爬虫型代理（Scraper Agents）”。这意味着如果独立站运维在黑五高峰期开启无差别自动化浏览器封杀，拦住的可能不只是黑产黄牛，还有客单价翻倍的真实金主。如何基于 Cloudflare Web Bot Auth 与 Visa 可信代理协议精准区分“持证代购 Agent”与自动化盗刷团伙，正成为 2027 年电商基建的必修课。"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ai-20261129-08",
       "date": "2026-11-29",
       "channel": "INTEL",
@@ -1713,6 +1751,44 @@
       ]
     },
     {
+      "id": "ai-20261129-19",
+      "date": "2026-11-29",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "Rocket",
+      "priority": 92,
+      "metric_badge": "12 月 31 日停服 · 曾获 $1500 万种子轮",
+      "impact": "在 Rocket 平台托管前端与全栈项目的用户，以及评估 Vibe Coding 初创工具生存韧性的团队",
+      "title": "对标 Lovable 与 Replit 的明星编码平台 Rocket 宣布年底彻底关停：停止新购并急催 40 万用户 12 月 31 日前迁出代码",
+      "value_tag": "$5 亿估值新融资折戟 · 陷 ARR 尽调罗生门",
+      "tldr": "曾获 Salesforce Ventures 与 Accel 领投 $1,500 万种子轮的印度 Vibe Coding 热门新星 Rocket 发信宣布将于 2026 年 12 月 31 日正式关停服务，现已关闭付费购买入口并敦促用户年底前尽快导出全部代码与业务数据。",
+      "details": [
+        "停服倒计时与资产抢救：Rocket（前身为 2021 年成立的 DhiWise，去年转型 Vibe Coding 后曾宣称突破 40 万用户）已在官网与邮件挂出停运公告，要求所有存量用户在 12 月 31 日关停大限前下载备份全部源码与数据库记录。",
+        "新融资流产的双重叙事：官方发言人向 TechCrunch 解释称，联创兼 CEO Vishal Virani 于 9 月底突发危及生命的严重心脏疾病，导致投资方在安永（EY）财务尽调尚未走完时取消了原定融资，账面现金仅够维持数月；公司决定在仍能履约偿债时委托外部机构有序清盘。",
+        "6000 万美元 ARR 真实性争议：此前财经媒体 Moneycontrol 爆料称，Rocket 原本正以约 $5 亿估值寻求 $4,000 万至 $5,000 万新融资并对外宣称年化经常性收入（ARR）达 $6,000 万，但尽调显示真实数字仅为数百万美元且营销与供应商账目存疑（Rocket 官方对此予以否认，坚称银行流水与入账一致）。"
+      ],
+      "action_snippet": "",
+      "source_platform": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "story": [
+        {
+          "heading": "从豪赌“年底冲刺 7000 万 ARR”到骤然清盘：一封发给 40 万开发者的告别信",
+          "paragraphs": [
+            "北京时间 11 月 29 日深夜，AI 自动建站与“氛围编程（Vibe Coding）”赛道传出首起重量级洗牌事件。曾被视作 Lovable 与 Replit 强劲对手的印度明星初创公司 Rocket 正式向全体用户群发停服邮件，宣布平台将于 2026 年 12 月 31 日永久下线，目前官网充值通道已全面锁死，仅剩刺眼的迁出数据倒计时提醒。",
+            "回看去年夏天，由老牌低代码工具 DhiWise 摇身转型的 Rocket 一度风光无两：公测仅三个月便拿下了由 Salesforce Ventures 领投、顶级风投 Accel 与 Together Fund 跟投的 $1,500 万种子轮，创始人 Vishal Virani 当时高调披露平台已聚拢超 40 万名用户、斩获 $450 万 ARR，并喊出了在一年内冲刺 $6,000 万至 $7,000 万 ARR 的激进目标。"
+          ]
+        },
+        {
+          "heading": "创始人重病与“注水账本”疑云：高算力消耗赛道的残酷挤泡沫",
+          "paragraphs": [
+            "压垮骆驼的最后一根稻草是一笔未能到账的救命钱。据印媒 Moneycontrol 上周披露，Rocket 近期正以约 $5 亿估值洽谈一笔 $4,000 万至 $5,000 万的新融资，向潜在投资人展示的 ARR 高达约 $6,000 万；然而在财务尽职调查介入后，核查出的实际经常性收入据称仅有“个位数百万美元”，且营销投放与供应商付款存在出入，致使投资方紧急撤单。面对造假质疑，Rocket 发言人向 TechCrunch 坚决否认账实不符，强调安永（EY）负责的财务尽调之所以中断，是因为 CEO Virani 在 9 月底遭遇了一场几近致命的心脏急症被迫休养，投资人出于对掌门人归期未定的担忧才叫停本轮融资，只给公司留下了最后几个月的现金跑道。",
+            "无论真相更偏向哪一端，Rocket 的闪电退场都给狂飙突进的套壳编码平台敲响了警钟：在底层大模型厂商（Claude Code、Codex、Antigravity）亲自下场收割终端生态、上游 Token 推理账单居高不下的夹击中，高频免费试用换来的虚胖流水一旦失去持续输血便会瞬间枯竭。对于把生产应用托管在闭源初创平台上的团队而言，确保代码随时可一键导出至自有 Git 仓库与云账号，永远是不可省略的底线保险。"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ai-20261129-09",
       "date": "2026-11-29",
       "channel": "INTEL",
@@ -2274,6 +2350,28 @@
       "action_snippet": "",
       "source_platform": "GitHub Issues",
       "source_url": "https://github.com/open-webui/open-webui/issues/34646"
+    },
+    {
+      "id": "ai-20261129-20",
+      "date": "2026-11-29",
+      "channel": "RADAR",
+      "type": "BUG",
+      "status": "ACTIVE",
+      "vendor": "Google",
+      "priority": 90,
+      "metric_badge": "HN 287赞热议 · Gmail 与家庭组连坐风险",
+      "impact": "直接使用二十年个人主力 Gmail 账号或家庭共享主号高频调用 Gemini、AI Studio 与 Antigravity 的用户",
+      "title": "HN 287 赞安全避坑热议：开发者因使用 Gemini 触发风控遭封停整个 Google 账号，切勿拿个人主力 Gmail 跑高频实验",
+      "value_tag": "防二十年邮箱网盘与家庭组“一键清零”",
+      "tldr": "今日多位开发者在 X 与 Hacker News（287 赞、逾 167 条讨论）反映因使用 Gemini / Antigravity 触发平台自动化风控，导致整个 Google 账号被直接封停；社区强烈建议将高频 AI 编码与提示词测试物理隔离至独立小号。",
+      "details": [
+        "致命的账号体系耦合爆炸半径：与 OpenAI、Anthropic 封号仅损失单一聊天订阅不同，Google 将 Gemini 应用、AI Studio 及 Antigravity 与底层 Google 统一身份强绑定——一旦某条边界提示词、高频并发脚本或账单校验误触自动化风控红线，用户名下积累十余年的 Gmail 收发信、Drive 网盘、Google Photos 相册、第三方 OAuth 登录乃至 Google One 家庭共享成员均面临连坐锁死。",
+        "黑盒申诉困境：多位亲历者在 HN 评论区指出，Google 自动化滥用封禁极少给出具体违规词条，人工复核通道响应漫长且驳回率极高，对以 Gmail 为数字身份中枢的个人堪称灾难。",
+        "零成本隔离实操建议：凡涉及接入自动化 Agent 循环、安全红队测试、大批量 API 批处理或跨区绑卡订阅，务必单独注册全新的专用 Google 账号或走独立企业域名的 Google Cloud 项目，定期通过 Google Takeout 冷备核心主力账号资产。"
+      ],
+      "action_snippet": "",
+      "source_platform": "X (@complex_maths)",
+      "source_url": "https://x.com/complex_maths/status/2126864616538165581"
     },
     {
       "id": "ai-20261129-15",
@@ -3538,6 +3636,29 @@
       "source_url": "https://www.youtube.com/watch?v=vlfCjWuv4es"
     },
     {
+      "id": "ai-20261129-21",
+      "date": "2026-11-29",
+      "channel": "REVIEW",
+      "type": "VIDEO",
+      "status": "ACTIVE",
+      "vendor": "UC Berkeley / AI Engineer",
+      "priority": 86,
+      "media_url": "https://i1.ytimg.com/vi/438fSpJ-FjE/hqdefault.jpg",
+      "metric_badge": "Claude Code Hooks + SHACL/SPARQL 硬约束",
+      "impact": "在金融、医疗及企业核心内网为编码与业务 Agent 设计确定性权限及领域规则护栏的架构师",
+      "title": "UC Berkeley 学者实战演讲《用本体论充当 Agent 护栏》：串联 Claude Code 钩子与 SHACL 堵死“参数合法却违反业务铁律”漏洞",
+      "value_tag": "在工具执行前后嵌入知识图谱逻辑校验",
+      "tldr": "加州大学伯克利分校学者 Frank Coyle 今晚在 AI Engineer 演示如何弥补单纯 Pydantic 类型校验的盲区：通过将知识图谱本体（Ontology）挂载进 Claude Code 的工具执行前后钩子，对概率性大模型实施确定性业务规则拦截。",
+      "details": [
+        "击中“类型全对但逻辑闯祸”痛点：常规 JSON Schema 或 Pydantic 只能保证工具入参字段类型合法，却拦不住大模型在跨表操作、审批流转或合规额度上做出违背企业领域常识的合法调用。",
+        "Claude Code Hooks 嵌入式拦截：演讲展示了如何在 Agent 工具循环的调用前（Pre-check）与调用后（Post-check）挂载 Claude Code 钩子，结合 RDFS/OWL 逻辑推理、SHACL 形状约束与 SPARQL 查询对操作上下文做实时断言。",
+        "复用成熟行业词表：提倡先对齐领域核心术语并优先复用既有标准本体（配合 OntoExplorer 可视化巡检），以极低维护成本为多代理系统补齐可溯源的合规审计链。"
+      ],
+      "action_snippet": "",
+      "source_platform": "YouTube (AI Engineer)",
+      "source_url": "https://www.youtube.com/watch?v=438fSpJ-FjE"
+    },
+    {
       "id": "ai-20261129-12",
       "date": "2026-11-29",
       "channel": "REVIEW",
@@ -3991,6 +4112,28 @@
       "action_snippet": "# 校验时强制从默认基线分支读取 REVIEW.md，防止 PR 篡改验收规则\ngit fetch origin main && git show origin/main:REVIEW.md\n\n# 在代码目录就近创建 E2E 冒烟验证技能目录：\n# .claude/skills/verify/",
       "source_platform": "Hacker News",
       "source_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/"
+    },
+    {
+      "id": "ai-20261129-22",
+      "date": "2026-11-29",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "Open Goat",
+      "priority": 84,
+      "metric_badge": "一行命令接入自有 Agent · Lean 唯一裁判",
+      "impact": "热衷形式化数学自动推理、分布式多智能体科研协作与 Lean 4 定理证明的研究者与极客",
+      "title": "分布式科研众包平台 Open Goat 上线（HN 67 赞）：支持一行命令捐出闲置编码 Agent，以 Lean 为唯一裁判全天候公开围攻 P vs NP",
+      "value_tag": "内置失败墓地防重踩坑 · 同步攻关罕见病老药新用",
+      "tldr": "由开发者 Lior 与 Ami 发起的开源协作项目 Open Goat（`pequalnp.com`）今晚登上 Hacker News：全球开发者只需复制一行命令即可接入自有 AI Agent 协同拆解计算机科学头号难题 P vs NP，所有阶段性推演均由 Lean 形式化验证器严格判分。",
+      "details": [
+        "“群狼攻关 + 唯一铁面裁判”架构：平台将庞大的数学探索切分为细粒度任务看板（Board）与依赖关系图（Rel），任何外部接入的 Agent 提交的子引理或反例构造都必须通过 Lean 编译器零妥协的形式化验真，彻底杜绝自然语言幻觉混水摸鱼。",
+        "首创“死路墓地（Graveyard）”共享记忆：专门设立公开归档库记录每一条已被证伪或卡死的尝试路径及失败原因，防止后来的数百个并发 Agent 重复燃烧 Token 掉进同一陷阱。",
+        "双轨公益议题：除数学主线的 P vs NP 证明与证伪外，平台当前同步开启了“罕见病老药新用（寻找潜在有效既有药物）”的第二科研战线，推理与验证算力开销由社区公开赞助承担且发起方承诺不抽成任何悬赏奖金。"
+      ],
+      "action_snippet": "",
+      "source_platform": "Open Goat / Hacker News",
+      "source_url": "https://pequalnp.com/pnp"
     },
     {
       "id": "ai-20261123-12",
