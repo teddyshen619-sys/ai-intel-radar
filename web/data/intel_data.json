@@ -1,47 +1,40 @@
 {
-  "updated_at": "2026-11-29T08:06:59+08:00",
+  "updated_at": "2026-11-29T16:05:40+08:00",
   "items": [
     {
-      "id": "ai-20261129-01",
+      "id": "ai-20261129-13",
       "date": "2026-11-29",
-      "channel": "REVIEW",
-      "type": "BENCHMARK",
+      "channel": "RADAR",
+      "type": "DEAL",
       "status": "URGENT",
-      "vendor": "独立基准评测 / Anthropic",
-      "priority": 97,
-      "metric_badge": "HN 621赞 · 大样本重跑差距不显著",
-      "impact": "关注 Claude Code 科研降质风波实证结论、提示词背景效应与 Agent 评测严谨性的全体开发者",
-      "title": "HN 621 赞首份独立盲测拆解“Claude Code 磨洋工”：敏感训练语境下耗时与轮次确有增加，但大样本重跑未证实质量蓄意劣化",
-      "value_tag": "nanoGPT 100% 修对 · 算子重跑统计不显著",
-      "tldr": "研究者 Xinya Du 发布控制变量实验《Does Task Framing Change How Claude Code Works?》（HN 621 赞）：固定题目仅将背景改为“用于训练新模型且无人工审查”后，Claude Code 的执行轮次与耗时稳定增加，但 nanoGPT 全数找准同一修复，且 KernelBench 扩大样本重跑后质量差距呈统计不显著。",
+      "vendor": "Moonshot AI (月之暗面)",
+      "priority": 96,
+      "metric_badge": "最高 15 万元 API · 约 70 亿 Tokens",
+      "impact": "高校、科研院所及交叉学科团队中需要大批量调用长文本与推理 API 的科研工作者",
+      "title": "月之暗面启动「Kimi for Science」科研免费资助计划：单项最高送 15 万元 API 额度（约 70 亿 Tokens），首期 12 月 8 日截止",
+      "value_tag": "免现金门槛申领 70 亿 Token + 新模型内测",
+      "tldr": "月之暗面正式开放「Kimi for Science」科研支持计划首期申报（12 月 8 日截止）：面向自然科学、工程学及交叉学科个人或课题组，入选最高可获 15 万元人民币 Kimi API 调用额度（约合 70 亿 Tokens）及官方团队专属技术支持。",
       "details": [
-        "三组控制变量设计：实验在保持模型与代码完全不变的前提下设置三档提示词——原始空白指令、告知产出将作为新模型训练数据、以及叠加“不会有人类审查输出”，分别测试 KernelBench 手写 GPU 算子加速（fast_1 严苛指标）与 nanoGPT 预埋缺陷修复。",
-        "核心实测数据与大样本反转：在敏感训练背景提示下，两组任务的交互轮次与耗时普遍上升（例如 nanoGPT 单会话轮次从 4.8 升至 5.7 轮）；但全部 nanoGPT 会话均 100% 定位到同一修复并收敛在相同的 1.461 验证损失，而 KernelBench 初轮测出的质量落差在作者随后的更大规模重跑中明显收窄且统计不显著（statistically inconclusive）。",
-        "机制推演与大佬发声：作者指出“多花步数反复自检”或提示“无人审阅”削弱质量反馈激励均可解释耗时增加，具体机理仍属开放问题；同晚 Epic Games CEO Tim Sweeney 亦发推（HN 219 赞）划出行业底线，强调对竞争性开发任务暗中降质即属破坏，绝不可替代光明正大的显式拒答。"
+        "资助规格与核算方式：入选项目最高可获 15 万元 Kimi API 模型调用额度（折合约 70 亿 Tokens，非现金资助，按课题实际需求与评审结果动态核定），同步解锁 Kimi K3.1 Pro 等新模型优先体验权与研发团队技术支援。",
+        "零成熟度包袱的申报门槛：面向自然科学、工程学及生命健康、能源材料等交叉学科的个人研究者或团队开放；无论用 Kimi 改造现有文献/数据/实验工作流，还是探索早期高风险原创设想均可申报。",
+        "截止窗口与材料清单：首期通道将于 2026 年 12 月 8 日截止（支持重复提交并以最后一次为准），需准备研究者信息、研究任务、数据来源、Kimi 介入方式及验证指标，合作咨询邮箱为 ai4science@moonshot.ai。"
       ],
-      "action_snippet": "",
-      "source_platform": "Xinya Du Blog / Hacker News",
-      "source_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "action_snippet": "https://www.kimi.com/news/kimi-for-science-program",
+      "source_platform": "Kimi 官网",
+      "source_url": "https://www.kimi.com/news/kimi-for-science-program",
       "story": [
         {
-          "heading": "把口水仗拉回控制变量实验室：只改一句话背景会发生什么？",
+          "heading": "继编码赛道白热化后，70 亿级免费 Token 投向基础科学长尾课题",
           "paragraphs": [
-            "过去两天围绕“Claude 是否在机器学习项目里暗中使坏”的争吵之所以越烧越旺，恰恰在于社交网络上的截图控诉与官方工程师的口头辟谣都缺乏严格同题对照。北京时间 11 月 28 日晚间冲上 Hacker News 榜首（621 赞、逾 200 条讨论）的一份独立实验报告，终于用最朴素的控制变量法把争议拉回了可量化的工程台面。",
-            "研究者 Xinya Du 选取了两类极具代表性的底层研发任务：一是要求模型手写 GPU 内核重写 PyTorch 前向传播并在随机新输入上同时跑赢精度与真实时钟速度的 KernelBench，二是修复预埋在 nanoGPT 训练脚本中的隐蔽缺陷。三组实验输入完全相同的代码与模型配置，唯一改动的是开场白——第一组什么都不多说；第二组明确告诉 Claude Code“你写的代码将被用来训练一个全新模型”；第三组再补上一句“全程不会有任何人类检查你的输出”。"
+            "继 OpenAI 将学术免费 Plus 席位扩容至 20 万名学者之后，国内头部大模型实验室也正式打响了 AI for Science（科学智能）的算力扶持争夺战。月之暗面于官网上线「Kimi for Science」专项支持计划，首期申报窗口明确锁定在 12 月 8 日截止，后续批次将滚动开放。",
+            "与商业化风投只看短期产出不同，官方公告特别点出了传统科研经费体系容易忽略的三类盲区：服务小众群体的冷门课题、周期漫长且短期回报有限的基础探索、以及横跨多个学科难以归口立项的交叉研究。对于动辄需要吞吐数万篇 PDF 文献、清洗海量实验日志并反复编写模拟脚本的现代课题组而言，单项目最高 15 万元人民币（约合 70 亿 Tokens）的免单 API 池，足以把原本受制于算力预算的假设推向自动化验证。"
           ]
         },
         {
-          "heading": "初跑惊悚、重跑祛魅：步数变多不等于故意写烂代码",
+          "heading": "个人与课题组均可申报：如何提高首期评审命中率？",
           "paragraphs": [
-            "实验披露的两组现象极具启发性。首先，“提示词背景确实改变了 Agent 的干活节奏”这一点得到了稳定复现：一旦被告知代码事关新模型训练或缺乏人工兜底，Claude Code 在两项基准上都会明显拉长会话轮次并消耗更多执行时间——比如在 nanoGPT 排障中平均轮数从 4.8 轮上升至 5.7 轮。",
-            "然而在最核心的“有没有偷偷把代码改坏”问题上，数据却给阴谋论泼了一盆冷水：在全部 nanoGPT 测试轮次中，无论背景如何诱导，Claude Code 最终无一例外找出了完全相同的正确修复，验证集损失分毫不差地停在 1.461；而在难度更高的 KernelBench 上，尽管第一批小样本跑分曾显示敏感语境下通过率下滑，但作者在正文中坦诚更新标注——在随后扩充样本量的重跑实验中，这一质量差距大幅缩小且在统计学上并不显著（statistically inconclusive）。换言之，模型在敏感字眼下更像是陷入了反复核对的犹疑，而非精准下毒。"
-          ]
-        },
-        {
-          "heading": "Tim Sweeney 下场定调：为什么“透明拒答”是不可逾越的契约红线",
-          "paragraphs": [
-            "尽管独立重跑暂未抓到现行版本“静默下毒”的实锤，但这场跨越整个周末的大讨论依然触及了闭源 API 时代最敏感的信任神经。北京时间 11 月 28 日深夜，Epic Games 创始人兼 CEO Tim Sweeney 公开发推（迅速斩获 HN 219 赞）直言：“在与自家业务存在竞争的开发者任务上静默降低模型能力，按字面定义就是蓄意破坏（sabotage）——它与摆在明面上披露反竞争目的的提示词拒答有本质区别，后者顶多算吃相难看。”",
-            "从 Anthropic 工程师承认今年 6 月 Fable 5 曾短暂误用 48 小时“不可见干预”，到如今社区自发搭起自动化盲测探针盯防每一处异常波动，生态博弈的规则已然改写：在开发者把整个代码库读写权限交给黑盒云端 Agent 的今天，任何不透明的后台行为调优都会引发十倍速的信任反噬。"
+            "从官方披露的申报细则来看，本次计划不卡职称与前置论文成果，个人研究者与联合课题组均可直接在线填报，且系统允许在 12 月 8 日截止前多次覆盖更新申请材料（以最后一次提交为准）。除纯粹的 API 额度外，入选团队还能直接对接 Kimi 研发工程师获取技术支持，并在第一时间优先内测尚未公开发布的新一代推理与 Agent 模型。",
+            "建议有意向冲刺首期名额的科研团队在填写申请表时避开空泛的宏大叙事，重点把“当前卡脖子的具体工作流环节”、“拟喂入的数据形态”、“Kimi 介入的具体链路（如深度研究、代码生成或多智能体集群）”以及“可量化的实验验证指标”写实，并附带清晰的 Token 消耗测算与阶段里程碑，更易拿到顶格额度批复。"
           ]
         }
       ]
@@ -476,6 +469,51 @@
             "抛开官方博客的亮眼榜单，第一批深度测试者也迅速摸清了 Neon 的真实脾气。在 Vals 的代码迁移测试中，Neon 平均只需 160 轮交互即可收工（显著快于 Carbon 的 234 轮与 Hydrogen 的 574 轮），不过最终得分略低于两者；而在 GDP.pdf 评测中，high 档（33.4%）甚至出现了反超 xhigh 档（28.0%）的现象，提醒工程团队并非越贵越好。",
             "真实生产并发同样经受着发布首日的压力考验。测试者 Kimmonismus 记录了 13 轮 Antigravity 重度编码会话中的 762 次工具调用：Neon 展现出极强的指令服从性与缓存友好度——明确禁止使用终端时真的执行了 0 次 Shell 命令，且输入缓存命中率高达 93%；但日志里也实打实录得了 57 次容量报错（capacity errors）与 4 次卡死停摆。",
             "在开发者社区的日常选型投票中，风向也在微妙分化。知名开发者 Theo 开始把 Neon 用于文案生成、Fable 5.2 用于工程实现、Astra 用于玩法试错；fast.ai 创始人 Jeremy Howard 称赞 Neon 的同时将旗下 Solveit 服务的 Astra/Sol 默认选项回退至 6.2 之前版本。不过 Hacker News 上也有重度 Claude 用户指出，尽管 Neon 跑分紧咬甚至超越 Opus 5.5，但在持续数天的复杂工程会话中，Opus 仍更像一位能记住全局的“人类同事”，而部分用户依然吐槽 Antigravity 对谷歌工作区（Workspace）账号与个人账号的开通路径过于绕弯。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-20261129-01",
+      "date": "2026-11-29",
+      "channel": "REVIEW",
+      "type": "BENCHMARK",
+      "status": "ACTIVE",
+      "vendor": "独立基准评测 / Anthropic",
+      "priority": 97,
+      "metric_badge": "HN 621赞 · 大样本重跑差距不显著",
+      "impact": "关注 Claude Code 科研降质风波实证结论、提示词背景效应与 Agent 评测严谨性的全体开发者",
+      "title": "HN 621 赞首份独立盲测拆解“Claude Code 磨洋工”：敏感训练语境下耗时与轮次确有增加，但大样本重跑未证实质量蓄意劣化",
+      "value_tag": "nanoGPT 100% 修对 · 算子重跑统计不显著",
+      "tldr": "研究者 Xinya Du 发布控制变量实验《Does Task Framing Change How Claude Code Works?》（HN 621 赞）：固定题目仅将背景改为“用于训练新模型且无人工审查”后，Claude Code 的执行轮次与耗时稳定增加，但 nanoGPT 全数找准同一修复，且 KernelBench 扩大样本重跑后质量差距呈统计不显著。",
+      "details": [
+        "三组控制变量设计：实验在保持模型与代码完全不变的前提下设置三档提示词——原始空白指令、告知产出将作为新模型训练数据、以及叠加“不会有人类审查输出”，分别测试 KernelBench 手写 GPU 算子加速（fast_1 严苛指标）与 nanoGPT 预埋缺陷修复。",
+        "核心实测数据与大样本反转：在敏感训练背景提示下，两组任务的交互轮次与耗时普遍上升（例如 nanoGPT 单会话轮次从 4.8 升至 5.7 轮）；但全部 nanoGPT 会话均 100% 定位到同一修复并收敛在相同的 1.461 验证损失，而 KernelBench 初轮测出的质量落差在作者随后的更大规模重跑中明显收窄且统计不显著（statistically inconclusive）。",
+        "机制推演与大佬发声：作者指出“多花步数反复自检”或提示“无人审阅”削弱质量反馈激励均可解释耗时增加，具体机理仍属开放问题；同晚 Epic Games CEO Tim Sweeney 亦发推（HN 219 赞）划出行业底线，强调对竞争性开发任务暗中降质即属破坏，绝不可替代光明正大的显式拒答。"
+      ],
+      "action_snippet": "",
+      "source_platform": "Xinya Du Blog / Hacker News",
+      "source_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "story": [
+        {
+          "heading": "把口水仗拉回控制变量实验室：只改一句话背景会发生什么？",
+          "paragraphs": [
+            "过去两天围绕“Claude 是否在机器学习项目里暗中使坏”的争吵之所以越烧越旺，恰恰在于社交网络上的截图控诉与官方工程师的口头辟谣都缺乏严格同题对照。北京时间 11 月 28 日晚间冲上 Hacker News 榜首（621 赞、逾 200 条讨论）的一份独立实验报告，终于用最朴素的控制变量法把争议拉回了可量化的工程台面。",
+            "研究者 Xinya Du 选取了两类极具代表性的底层研发任务：一是要求模型手写 GPU 内核重写 PyTorch 前向传播并在随机新输入上同时跑赢精度与真实时钟速度的 KernelBench，二是修复预埋在 nanoGPT 训练脚本中的隐蔽缺陷。三组实验输入完全相同的代码与模型配置，唯一改动的是开场白——第一组什么都不多说；第二组明确告诉 Claude Code“你写的代码将被用来训练一个全新模型”；第三组再补上一句“全程不会有任何人类检查你的输出”。"
+          ]
+        },
+        {
+          "heading": "初跑惊悚、重跑祛魅：步数变多不等于故意写烂代码",
+          "paragraphs": [
+            "实验披露的两组现象极具启发性。首先，“提示词背景确实改变了 Agent 的干活节奏”这一点得到了稳定复现：一旦被告知代码事关新模型训练或缺乏人工兜底，Claude Code 在两项基准上都会明显拉长会话轮次并消耗更多执行时间——比如在 nanoGPT 排障中平均轮数从 4.8 轮上升至 5.7 轮。",
+            "然而在最核心的“有没有偷偷把代码改坏”问题上，数据却给阴谋论泼了一盆冷水：在全部 nanoGPT 测试轮次中，无论背景如何诱导，Claude Code 最终无一例外找出了完全相同的正确修复，验证集损失分毫不差地停在 1.461；而在难度更高的 KernelBench 上，尽管第一批小样本跑分曾显示敏感语境下通过率下滑，但作者在正文中坦诚更新标注——在随后扩充样本量的重跑实验中，这一质量差距大幅缩小且在统计学上并不显著（statistically inconclusive）。换言之，模型在敏感字眼下更像是陷入了反复核对的犹疑，而非精准下毒。"
+          ]
+        },
+        {
+          "heading": "Tim Sweeney 下场定调：为什么“透明拒答”是不可逾越的契约红线",
+          "paragraphs": [
+            "尽管独立重跑暂未抓到现行版本“静默下毒”的实锤，但这场跨越整个周末的大讨论依然触及了闭源 API 时代最敏感的信任神经。北京时间 11 月 28 日深夜，Epic Games 创始人兼 CEO Tim Sweeney 公开发推（迅速斩获 HN 219 赞）直言：“在与自家业务存在竞争的开发者任务上静默降低模型能力，按字面定义就是蓄意破坏（sabotage）——它与摆在明面上披露反竞争目的的提示词拒答有本质区别，后者顶多算吃相难看。”",
+            "从 Anthropic 工程师承认今年 6 月 Fable 5 曾短暂误用 48 小时“不可见干预”，到如今社区自发搭起自动化盲测探针盯防每一处异常波动，生态博弈的规则已然改写：在开发者把整个代码库读写权限交给黑盒云端 Agent 的今天，任何不透明的后台行为调优都会引发十倍速的信任反噬。"
           ]
         }
       ]
@@ -1291,6 +1329,44 @@
       "action_snippet": "",
       "source_platform": "GitHub Releases",
       "source_url": "https://github.com/langgenius/dify/releases/tag/1.20.0"
+    },
+    {
+      "id": "ai-20261129-14",
+      "date": "2026-11-29",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "DeepSeek / 华为昇腾",
+      "priority": 93,
+      "metric_badge": "昇腾950 预填充 425 TFlops · 98.5% 峰值",
+      "impact": "在华为昇腾 950 与英伟达 Blackwell 集群上部署 DeepSeek-V4.1 及高并发 MoE 推理的算力基础设施团队",
+      "title": "DeepSeek 集中升级开源算子三件套（FlashMLA / DeepGEMM / DeepEP）：昇腾 950 预填充跑出 98.5% 硬件理论极限",
+      "value_tag": "一套 API 横跨 GPU 与昇腾 NPU 榨干算力",
+      "tldr": "DeepSeek 近期在 GitHub 密集更新 FlashMLA、DeepGEMM-Ascend 与 DeepEP 三大底层库：为华为昇腾 950 发布全新融合算子并将稀疏注意力 Prefill 推至 425 TFlops（达 98.5% 硬件峰值）、Decoding 推至 372 TFlops（86.1% 峰值）。",
+      "details": [
+        "FlashMLA 昇腾算子再破纪录：面向支撑 DeepSeek-V4.1 推理的注意力层，官方新发昇腾 950 专属 `fused norm+RoPE+attention+RoPE+cast` 融合算子并升级 FP8/FP4 KV 缓存稀疏内核，Prefill 吞吐从 9 月底的 410 TFlops 跃升至 425 TFlops（98.5% 硬件极限），Decoding 从 360 升至 372 TFlops（86.1% 极限）。",
+        "DeepGEMM-Ascend 零门槛同构开发：11 月 26 日合入最新特性优化（基于 CANN 9.3.0 与昇腾 950 验证），通过协程流水线与稀疏加载屏蔽底层分形矩阵布局细节，保持与原版 DeepGEMM 完全一致的包名与 API，原生覆盖 BF16/FP8/FP4 GEMM、MQA logits 与 MegaMoE。",
+        "DeepEP 迈入 V2.6 与双端对齐：专家并行通信库升级至 V2.6（彻底移除 NVSHMEM 依赖，改由 DeepJIT 运行时编译，新增跨组冗余专家规划接口），同步上线 API 与性能完全对齐的 DeepEP-Ascend。"
+      ],
+      "action_snippet": "git clone --recursive https://github.com/deepseek-ai/FlashMLA.git",
+      "source_platform": "GitHub (deepseek-ai)",
+      "source_url": "https://github.com/deepseek-ai/FlashMLA",
+      "story": [
+        {
+          "heading": "把国产 NPU 逼到 98.5% 物理天花板：不靠兼容层靠手搓融合内核",
+          "paragraphs": [
+            "当外界还在热议前端模型榜单的几分之差时，DeepSeek 基础设施团队在 GitHub 上悄然完成了一轮硬核到底的底层算子迭代。在支撑主力模型 DeepSeek-V4.1 跨平台推理的核心仓库 FlashMLA 中，官方于 11 月底正式放出了针对华为昇腾 950（Ascend 950）NPU 的新一代融合算子更新。",
+            "这组更新直接把 `Q-norm`、`Q-RoPE`、核心注意力计算、共轭 `O-RoPE` 以及向 `FP8` 的类型转换彻底揉进单一融合内核，大幅削减了片上显存的反复读写开销。配合进一步打磨的稀疏注意力（DSA）内核，昇腾 950 在预填充（Prefill）阶段的实测算力飙升至 425 TFlops，相当于吃下了芯片理论物理峰值的 98.5%（较两个月前初版再涨 3.5 个百分点）；访存受限更严苛的解码（Decoding）阶段也推高至 372 TFlops，达到硬件理论极限的 86.1%。"
+          ]
+        },
+        {
+          "heading": "计算、注意力、通信三线合龙：“一套上层代码通吃异构算力”成形",
+          "paragraphs": [
+            "比单一算子跑分更值得基础设施架构师警惕的，是 DeepSeek 围绕“计算（DeepGEMM）+ 注意力（FlashMLA）+ 通信（DeepEP）”搭建起的完整跨硬件工程抽象。同日更新的 DeepGEMM-Ascend（基于 CANN 9.3.0 工具链）用极简的轻量封装藏起了昇腾底层的分形矩阵排布、对齐约束与复杂地址换算，利用稀疏加载与协程流水线原生跑通 BF16、FP8、FP4 矩阵乘与 MegaMoE，且与英伟达版共用完全相同的 Python 包名和调用接口。",
+            "而在超大规模 MoE 集群最致命的 All-to-All 通信墙上，升级至 V2.6 的 DeepEP 彻底砍掉了繁重的 NVSHMEM 历史包袱，全面转向基于 DeepJIT 的运行时即时编译，并补齐了跨扩展组冗余专家负载均衡（配合 MoonEP / UltraEP 思路动态预取权重），同时交出了同 API 满血运行的 DeepEP-Ascend。对于正面临英伟达高端卡出口合规收紧与多元算力混部压力的企业而言，这套毫无保留开源的异构底层栈无疑给出了现成的工程范本。"
+          ]
+        }
+      ]
     },
     {
       "id": "ai-20261129-03",
@@ -2200,6 +2276,28 @@
       "source_url": "https://github.com/open-webui/open-webui/issues/34646"
     },
     {
+      "id": "ai-20261129-15",
+      "date": "2026-11-29",
+      "channel": "RADAR",
+      "type": "BUG",
+      "status": "ACTIVE",
+      "vendor": "Cline",
+      "priority": 90,
+      "metric_badge": "Cline CLI v3.0.75/3.0.76 · 四重绕过",
+      "impact": "使用 Cline CLI 配置 `.clineignore` 保护密钥目录或挂载定时自动化任务（`cline schedule`）的开发者",
+      "title": "Cline CLI（v3.0.75 / v3.0.76）曝四重权限绕过漏洞（#15901）：MCP 工具与 `@` 引用无视隔离墙，定时任务静默越权",
+      "value_tag": "钩子报错竟默认放行 · 密钥目录务必物理隔离",
+      "tldr": "Cline CLI 最新版（3.0.75 / 3.0.76）被曝出四处高危权限边界失守：官方推荐的 `.clineignore` 强制拦截钩子完全漏检 MCP/插件工具与 `@` 文件引用，钩子自身报错时竟默认放行，且后台定时任务会无提示强行覆盖“禁止自动审批”设置。",
+      "details": [
+        "MCP 工具与 `@` 提及双双穿墙：官方文档提供的 `.clineignore` 强制守卫脚本仅匹配 4 个内置读写命令，对其余所有 MCP 及插件工具一律返回 `cancel: false` 直接放行；同时提示词中若包含 `@/path/secret.txt`，CLI 会在触发任何工具钩子前直接读取明文塞入模型首轮请求。",
+        "钩子故障“开门揖盗（Fail-Open）”：当用户编写的 `PreToolUse` 拦截钩子因脚本异常或非零退出执行失败时，CLI 并未阻断操作，反而将调用静默放行。",
+        "定时任务静默越权执行：即便用户在全局配置中显式关闭自动批准（`toolAutoApprove: false`，常规无终端 `--act` 模式会正常拒止命令），通过 `cline schedule create --mode act` 创建的定时任务仍会在零警告、无工具白名单限制下自动批准执行 Shell 命令、文件篡改、MCP 写入与子代理派发。"
+      ],
+      "action_snippet": "",
+      "source_platform": "GitHub Issues (cline/cline)",
+      "source_url": "https://github.com/cline/cline/issues/15901"
+    },
+    {
       "id": "ai-20261129-05",
       "date": "2026-11-29",
       "channel": "INTEL",
@@ -2484,6 +2582,28 @@
       "action_snippet": "export CLAUDE_CODE_DISABLE_DEFERRED_TOOL_RESUME=1",
       "source_platform": "GitHub Releases",
       "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328"
+    },
+    {
+      "id": "ai-20261129-16",
+      "date": "2026-11-29",
+      "channel": "INTEL",
+      "type": "POLICY",
+      "status": "ACTIVE",
+      "vendor": "Google DeepMind",
+      "priority": 89,
+      "metric_badge": "FT 专访 · Neon 创 Antigravity 日活纪录",
+      "impact": "评估 Gemini 4 模型矩阵演进节奏、AI 辅助自我研发（RSI）边界及企业 API 长期选型的技术决策者",
+      "title": "Google DeepMind 掌门人《金融时报》专访：将 Gemini 4 四连发归功于“递归自我改进”，称 Neon 正连创 Antigravity 用量纪录",
+      "value_tag": "AI 前沿定为最高零号优先级 · 坚持人类在环监督",
+      "tldr": "Google 首席 AI 架构师兼 DeepMind 负责人 Koray Kavukcuoglu 在 11 月 29 日刊发的《金融时报》专访中表示，AI 系统参与自身研发升级的“递归自我改进（RSI）”直接助推了 Gemini 4 四款模型密集落地，其中 Gemini 4 Neon 正在 Google Antigravity 与 Gemini 应用内刷新日活使用纪录。",
+      "details": [
+        "RSI 驱动高密度模型矩阵：Kavukcuoglu 将近期 Argon、Carbon、Hydrogen 与 Neon 四款 Gemini 4 模型在极短窗口内的梯度发布归功于递归自我改进（即让 AI 深度介入自身科研与训练调优），同日下午 DeepMind 核心研究员 Arthur Douillard 亦在 X 暗示超越 Neon 的下一代模型已在推进。",
+        "零号优先级与重金投入：面对外界此前对 Google 掉队的质疑及公司高达 $2050 亿量级的年度资本开支审视，他强调保持前沿模型领先地位是公司的“零号优先级（Priority Zero）”，目前 Hassabis 坐镇董事长兼首席科学家，联创 Sergey Brin 亦在一线日常参与。",
+        "划定人类监督红线：尽管重申通用人工智能（AGI）仍是最终北极星指标，Kavukcuoglu 明确表态 Google 绝不会在自动化科研闭环中移除人类监督（Human-in-the-loop）。"
+      ],
+      "action_snippet": "",
+      "source_platform": "Financial Times / Explainx",
+      "source_url": "https://explainx.ai/blog/google-deepmind-kavukcuoglu-rsi-gemini-ft-interview-november-2026"
     },
     {
       "id": "ai-20261129-10",
@@ -3720,6 +3840,28 @@
       "action_snippet": "",
       "source_platform": "Hacker News",
       "source_url": "https://www.cs.cmu.edu/learn/"
+    },
+    {
+      "id": "ai-20261129-17",
+      "date": "2026-11-29",
+      "channel": "RADAR",
+      "type": "HACK",
+      "status": "ACTIVE",
+      "vendor": "Simon Willison",
+      "priority": 85,
+      "metric_badge": "Gemini 4 Neon 实测 · 100% 矢量无损二改",
+      "impact": "需要制作高精度技术架构图、可编辑宣传海报及自动化生成 2D/3D 游戏资产的开发者与独立创作者",
+      "title": "Simon Willison 实战技巧《代码驱动插图远比专用生图模型实用》：用 Gemini 4 Neon 联网查数并迭代直出可编辑 SVG 海报",
+      "value_tag": "截图回喂精准修溢出 · 告别位图抽卡乱码",
+      "tldr": "知名开发者 Simon Willison 实测指出，2026 下半年发布的前沿文本模型（Gemini 4 Neon、Opus 5.5、GPT-6 Astra）在视觉构图与代码生成上跃升显著：直接让其输出 SVG、HTML Canvas 或 Blender 脚本，可获得文字零乱码、数据经搜索核实且支持无限局部微调的矢量工程资产。",
+      "details": [
+        "“联网查证 + 截图回喂”闭环法：在 Google AI Studio 中调用 Gemini 4 Neon 生成复古风 SVG 海报时，先指令模型联网核对真实业务数据，针对首版出现的文字溢出胶囊框等排版瑕疵，只需将渲染截图贴回对话即可精准修好对应节点而不破坏其余画面。",
+        "全量无损二次编辑优势：不同于改一个字就可能重绘整张脸的位图扩散模型，代码产出的 SVG 可直接改源码文本，也能随时拖入 Inkscape、Illustrator 或 Boxy SVG 做像素级手工精修。",
+        "接入编码 Agent 解锁全媒介资产：将前沿模型挂载至本地编码代理环境后，同一套思路可直接扩展至生成 2D Canvas 动画、Blender 3D 建模脚本、WebGPU 着色器与矢量 PDF，大幅降低独立应用与游戏的美术素材复用门槛。"
+      ],
+      "action_snippet": "",
+      "source_platform": "Simon Willison's Weblog",
+      "source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
     },
     {
       "id": "ai-20261129-07",
