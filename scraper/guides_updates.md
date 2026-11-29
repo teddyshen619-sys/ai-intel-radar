@@ -1,6 +1,6 @@
 # 教程更新线索
 
-采集时间 2026-11-28 18:28 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-11-29 00:00 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
 
@@ -25,6 +25,7 @@
 **[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功 · 无符合条件的条目
 
 
+- [Samsung is testing a feature that changes the angle of photos you’ve already taken](<https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera>) · The Verge AI · 2026-11-28 · 命中 Authority
 - [issue: \[regression\] New chat in a folder mounts a full embedded chat tab and is slow on iPad (0.13.5)](<https://github.com/open-webui/open-webui/issues/35188>) · GitHub · open-webui/open-webui · 2026-11-28 · 命中 Installation
 - [issue: \[regression\] \[dev\] after an update, Settings opened in an already open window shows blank tabs until refresh](<https://github.com/open-webui/open-webui/issues/35173>) · GitHub · open-webui/open-webui · 2026-11-27 · 命中 Installation
 
