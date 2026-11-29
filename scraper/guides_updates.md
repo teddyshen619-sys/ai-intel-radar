@@ -1,8 +1,10 @@
 # 教程更新线索
 
-采集时间 2026-11-29 08:00 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-11-29 13:55 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
+
+本轮部分来源降级 · Import AI（降级 · https://importai.substack.com/feed：HTTP Error 403: Forbidden）
 
 ## 地区、支付与订阅
 
@@ -25,10 +27,11 @@
 **[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功 · 无符合条件的条目
 
 
+- [Task resume can start without its conversation history](<https://github.com/cline/cline/issues/15911>) · GitHub · cline/cline · 2026-11-29 · 命中 installed
+- [Qdrant: delete\_by\_metadata\_field ignores group\_id and can delete points from other datasets sharing the collection](<https://github.com/langgenius/dify/issues/47427>) · GitHub · langgenius/dify · 2026-11-29 · 命中 setup
 - [perf: the Evaluations leaderboard and the @ model menus download every model image at once](<https://github.com/open-webui/open-webui/issues/35213>) · GitHub · open-webui/open-webui · 2026-11-29 · 命中 Installation
 - [Skillland](<https://www.producthunt.com/products/skillland>) · Product Hunt · 2026-11-28 · 命中 install
 - [Samsung is testing a feature that changes the angle of photos you’ve already taken](<https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera>) · The Verge AI · 2026-11-28 · 命中 Authority
-- [issue: \[regression\] New chat in a folder mounts a full embedded chat tab and is slow on iPad (0.13.5)](<https://github.com/open-webui/open-webui/issues/35188>) · GitHub · open-webui/open-webui · 2026-11-28 · 命中 Installation
 
 编辑核查 · 核对各工具的安装命令、认证入口与 WSL 排障步骤；版本号变化本身不代表安装命令失效。
 
@@ -42,10 +45,8 @@
 **[anthropics/claude-code 官方发布](https://github.com/anthropics/claude-code/releases.atom)** · 成功 · 无符合条件的条目
 
 
-**[cline/cline 官方发布](https://github.com/cline/cline/releases.atom)** · 成功
+**[cline/cline 官方发布](https://github.com/cline/cline/releases.atom)** · 成功 · 无符合条件的条目
 
-- [cline/cline · v4.1.28](<https://github.com/cline/cline/releases/tag/v4.1.28>) · 订阅更新时间 2026-11-26 09:57 UTC。Changed Refreshed the model catalog. The OpenAI provider no longer lists ids the upstream catalog marks deprecated, including gpt-4o , gpt-4.1 , gpt-5 , gpt-5-mini , gpt-5.1 ,…
-- [cline/cline · Desktop v0.0.51](<https://github.com/cline/cline/releases/tag/desktop-v0.0.51>) · 订阅更新时间 2026-11-26 09:54 UTC。Refreshed the model catalog. The OpenAI provider no longer lists ids the upstream catalog marks deprecated, including gpt-4o , gpt-4.1 , gpt-5 , gpt-5-mini , gpt-5.1 ,…
 
 **[OpenHands/OpenHands 官方发布](https://github.com/OpenHands/OpenHands/releases.atom)** · 成功 · 无符合条件的条目
 
