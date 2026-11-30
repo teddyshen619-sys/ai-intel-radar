@@ -1,8 +1,30 @@
 {
-  "updated_at": "2026-11-29T00:00:21.388254+00:00",
-  "previous_updated_at": "2026-11-28T13:53:52.508633+00:00",
+  "updated_at": "2026-11-30T01:52:10.205132+00:00",
+  "previous_updated_at": "2026-11-29T00:00:21.388254+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "new_free": [],
-  "price_changes": [],
+  "price_changes": [
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "field": "input_per_m",
+      "old": 0.15,
+      "new": 0.3,
+      "change_pct": 100.0
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "field": "output_per_m",
+      "old": 0.6,
+      "new": 1.2,
+      "change_pct": 100.0
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "field": "cache_read_per_m",
+      "old": 0.003,
+      "new": 0.006,
+      "change_pct": 100.0
+    }
+  ],
   "expiring": []
 }
