@@ -1,6 +1,6 @@
 # 教程更新线索
 
-采集时间 2026-11-30 08:00 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-11-30 14:17 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
 
@@ -25,9 +25,9 @@
 **[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功 · 无符合条件的条目
 
 
+- [nullfar](<https://www.producthunt.com/products/nullfar>) · Product Hunt · 2026-11-29 · 命中 setup
 - [issue: Native Codex chat stops when a subagent completes](<https://github.com/open-webui/open-webui/issues/35226>) · GitHub · open-webui/open-webui · 2026-11-29 · 命中 Installation
 - [Task resume can start without its conversation history](<https://github.com/cline/cline/issues/15911>) · GitHub · cline/cline · 2026-11-29 · 命中 installed
-- [Replacement startup can leave an existing task without an active session](<https://github.com/cline/cline/issues/15907>) · GitHub · cline/cline · 2026-11-29 · 命中 installed
 - [Qdrant: delete\_by\_metadata\_field ignores group\_id and can delete points from other datasets sharing the collection](<https://github.com/langgenius/dify/issues/47427>) · GitHub · langgenius/dify · 2026-11-29 · 命中 setup
 - [perf: the Evaluations leaderboard and the @ model menus download every model image at once](<https://github.com/open-webui/open-webui/issues/35213>) · GitHub · open-webui/open-webui · 2026-11-29 · 命中 Installation
 
@@ -51,5 +51,6 @@
 - [OpenHands/OpenHands · v1.47.0](<https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0>) · 订阅更新时间 2026-11-29 21:56 UTC。1.47.0 (2026-11-29) What's Changed Features feat(sidebar): swipe right from the chat edge to open the mobile drawer by @ErOr-0 in #19990 Bug Fixes fix(canvas): isolate corrupted…
 
 - [issue: Native Codex chat stops when a subagent completes](<https://github.com/open-webui/open-webui/issues/35226>) · GitHub · open-webui/open-webui · 2026-11-29 · 命中 Codex
+- [.clineignore guard hook misses MCP/plugin tools and @ mentions, a failing PreToolUse hook lets calls through, and scheduled runs override auto-approval silently](<https://github.com/cline/cline/issues/15901>) · GitHub · cline/cline · 2026-11-29 · 命中 approval
 
 编辑核查 · 核对沙盒、审批、审查及自动执行示例；区分各工具的适用条件与行为差异。
