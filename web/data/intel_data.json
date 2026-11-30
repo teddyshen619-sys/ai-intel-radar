@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T09:58:42+08:00",
+  "updated_at": "2026-11-30T16:08:34+08:00",
   "items": [
     {
       "id": "ai-20261130-01",
@@ -1094,6 +1094,44 @@
       "source_url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers"
     },
     {
+      "id": "ai-20261130-07",
+      "date": "2026-11-30",
+      "channel": "INTEL",
+      "type": "MODEL",
+      "status": "ACTIVE",
+      "vendor": "阶跃星辰 (StepFun) / Qoder",
+      "priority": 94,
+      "metric_badge": "周跑 8.4 万亿 Token · Qoder 今晚截止限免",
+      "impact": "在 OpenCode 与阿里 Qoder 体验免费高并发编码模型、关注国产 600B 级 MoE 基座演进的开发者",
+      "title": "阶跃星辰正式认领海外编程盲测黑马 `HungerG`：实为新一代旗舰 Step 5 早期版，单周跑出 8.4 万亿 Token 冲入 OpenCode 前三",
+      "value_tag": "100 万上下文 · Qoder 0x 限免今晚 24 点截止",
+      "tldr": "阶跃星辰今日（11 月 30 日）发布预热短片正式揭晓近期风靡 OpenCode 与阿里 Qoder 的神秘匿名模型 `HungerG`：系新一代旗舰基座 Step 5 的早期测试版（沿用 600B 总参 / 27B 激活稀疏 MoE 与 1M 上下文架构），Qoder 平台 0 倍率免费体验将于今晚 24:00 截止。",
+      "details": [
+        "盲测实盘战绩亮眼：OpenCode 截至今日午间的公开统计显示，匿名限免的 `HungerG`（代号取自《饥饿游戏》）近 7 日已被 6.5 万名独立开发者调用超 96 万次会话、累计吞吐 8.4 万亿 Token，一举冲上平台周调用总榜第三（仅次于 DeepSeek V4.1 Flash 的 159 万亿与腾讯 Hy4 Flash 的 65 万亿）。",
+        "架构底牌与官方定调：阶跃星辰董事长印奇确认，`HungerG` 与今年 10 月开放权重的 Step 5 Preview 采用相同的稀疏 MoE 架构（总参数 6,000 亿、单 Token 激活参数 270 亿、原生支持 100 万 Token 上下文），但在编码与复杂推理效率上更聪明高效，正式版 Step 5 已进入发布倒计时。",
+        "免费末班车提醒：阿里旗下 Qoder 与 Qoder IDE 模型列表今日仍保留 `HungerG` 选项并对个人用户按 0x（不扣积分）免费开放，该限免通道将于北京时间今晚（11 月 30 日）24:00 准时关闭。"
+      ],
+      "action_snippet": "",
+      "source_platform": "IT之家 / 阶跃星辰",
+      "source_url": "https://www.ithome.com/1/034/425.htm",
+      "story": [
+        {
+          "heading": "靠分词器指纹被极客扒出马甲后，6000 亿参数黑马正式走到台前",
+          "paragraphs": [
+            "过去一周里，海外与国内 AI 编程工具圈一直在竞猜同一个谜题：悄然登陆 OpenCode 与阿里 Qoder 模型菜单、既不挂厂商名也不标参数规模的免费神秘模型 `HungerG` 究竟出自哪家实验室？在社区极客陆续通过分词器（Tokenizer）特征与上下文目录参数锁定阶跃星辰后，北京时间 11 月 30 日下午，阶跃官方放出 18 秒预热短片《HungerG, step into the light. Step 5 is coming.》，正式认领这款“饥饿游戏”代号模型正是新一代旗舰 Step 5 的早期测试版。",
+            "不同于刷榜式的静态跑分公关，直接扔进真实编码 IDE 做双盲压力测试最能检验模型的长程工具调用成色。截至 11 月 30 日中午，OpenCode 公开看板录得 `HungerG` 单周消耗高达 8.4 万亿 Token，吸引 6.5 万名真实开发者跑完逾 96 万轮编码会话，硬生生在高手云集的周榜上挤进前三甲。"
+          ]
+        },
+        {
+          "heading": "600B 稀疏 MoE 打磨再升级：今晚零点前仍可在 Qoder 白嫖实测",
+          "paragraphs": [
+            "据阶跃星辰董事长印奇同步补充，`HungerG` 复用了今年 10 月开源并获华为昇腾、沐曦、壁仞等国产算力卡首发适配的 Step 5 Preview 同源底座——即总参量 6,000 亿、激活参量仅 270 亿的稀疏混合专家架构，原生配备 100 万 Token 超长上下文窗口，重点针对跨文件代码重构与推理紧凑度做了深度后训练打磨。",
+            "对于想亲自验货长仓库理解能力的一线程序员，目前阿里 Qoder 及 Qoder IDE 个人版的 `0x` 免积分通道仍未关闭，但官方已明确预告限免将于今晚（11 月 30 日）24:00 结束。随着早期版本完成近十万级会话的线上实战回流，完整版 Step 5 的正式定价与权重开放策略将成为 12 月初国产旗舰赛道的重头戏。"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ai-20261130-02",
       "date": "2026-11-30",
       "channel": "RADAR",
@@ -1443,6 +1481,44 @@
       "action_snippet": "",
       "source_platform": "GitHub Releases",
       "source_url": "https://github.com/langgenius/dify/releases/tag/1.20.0"
+    },
+    {
+      "id": "ai-20261130-08",
+      "date": "2026-11-30",
+      "channel": "REVIEW",
+      "type": "BENCHMARK",
+      "status": "ACTIVE",
+      "vendor": "OpenRouter / DeepSeek / 腾讯混元",
+      "priority": 93,
+      "metric_badge": "DeepSeek 单周破 100 万亿 · 国产占 65.8%",
+      "impact": "跟踪全球推理 API 路由格局、权衡高吞吐走量模型与高单价旗舰模型投入产出比的技术团队",
+      "title": "OpenRouter 公布最新全球周榜（11.23–11.29）：DeepSeek 单品周吞吐首破 100 万亿 Token 创纪录，国产模型包揽前十中 7 席",
+      "value_tag": "国产周调用达美系 9.08 倍 · 赚钱榜仍分流",
+      "tldr": "OpenRouter 今日放出的 11 月 23 日至 29 日数据显示，全球单周总调用量达 252 万亿 Token（较去年底暴涨近 40 倍）；中国模型连续 31 周居首并包揽前十中的 7 席（占全站 65.8%），其中 `DeepSeek V4.1-Flash-1017` 单周狂飙至 100 万亿 Token 刷新历史纪录。",
+      "details": [
+        "单品超越其余九强之和：在全站 252 万亿 Token（环比 +20%）的大盘中，连续六周夺冠的 `DeepSeek V4.1-Flash-1017` 单周调用量环比激增 54% 突破 100 万亿 Token，独占全站近四成流量（这也直接解释了其今日清晨在 OpenRouter 全线翻倍回调价格的底气）。",
+        "前十座次全景拆解：中国模型包揽 Top 10 中 7 席，合计吞吐 165.94 万亿 Token（环比 +44.5%，占全站 65.8%，达上榜美系模型 18.27 万亿的 9.08 倍）——腾讯混元 `Hy4 Flash` 以 26.6 万亿居次席，`DeepSeek V4.1 Flash` 与智谱 `GLM-5.3 Flash` 分列三四，`MiniMax M3.1 Flash` 与 `Kimi K3.1 Pro` 居七八；海外仅 `GPT-6.1 Luna`（第五，7.39 万亿）与 `Claude Opus 5.5`（第六，6.55 万亿）守住前八且环比微降。",
+        "流量霸榜与营收分层的冷思考：报告同时客观指出，国产模型目前主要统治高频 Agent 循环与海量数据处理等极致性价比走量池，而在 Artificial Analysis 顶尖智能榜及高客单价付费支出份额（如上周 Google 独揽超 50% 真金白银账单）上，美系闭源旗舰依然占据主导。"
+      ],
+      "action_snippet": "",
+      "source_platform": "OpenRouter / AIBase",
+      "source_url": "https://news.aibase.com/zh/news/32601",
+      "story": [
+        {
+          "heading": "一年膨胀 40 倍的 Token 洪流：单款模型一周干掉 100 万亿是什么概念？",
+          "paragraphs": [
+            "把时间拨回整整一年前的 2025 年 12 月初，全球最大第三方模型路由聚合平台 OpenRouter 的全站周总调用量不过 6.18 万亿 Token，榜单前列清一色写着硅谷大厂的名字；而在北京时间 11 月 30 日出炉的 11 月最后一周（11 月 23 日至 29 日）成绩单上，全站单周吞吐已冲上 252 万亿 Token，仅 `DeepSeek V4.1-Flash-1017` 一款型号就在七天内烧掉了整整 100 万亿 Token，体量超过榜单第二至第十名所有模型的总和。",
+            "紧随其后的国产梯队同样火力全开：腾讯混元 `Hy4 Flash` 单周斩获 26.6 万亿 Token 稳坐榜眼，加上 `DeepSeek V4.1 Flash`、智谱 `GLM-5.3 Flash`、`MiniMax M3.1 Flash` 与月之暗面 `Kimi K3.1 Pro`，中国模型在调用量前十中豪取 7 席，以 165.94 万亿 Token 吃下全平台 65.8% 的份额，连续第 31 周力压美国同行。"
+          ]
+        },
+        {
+          "heading": "读懂“两张榜单”的温差：走量之王与利润之王正在各司其职",
+          "paragraphs": [
+            "如果将这份“Token 吞吐榜”与几天前 OpenRouter 官方晒出的“美元付费支出榜”（Google 单周吸金占比破 50%）并排对照，2026 年底全球企业级 AI 架构的真实分工便一目了然：没有任何一家精明的工程团队会拿 `$15~$20/M` 的顶级推理模型去跑日志清洗、多轮网页抓取或初筛路由。",
+            "在现代多智能体流水线里，以 DeepSeek、混元、GLM、MiniMax 为代表的国产 Flash 级模型凭借每百万 Token 几毛钱乃至几分钱的极致缓存价格，承接了 90% 以上的后台高频“苦力活”；而 Gemini 4 Carbon/Neon、Claude Opus 5.5 与 GPT-6.2 则退居顶层，专职处理最昂贵的架构设计与疑难排障。与此同时，随着今日清晨 `DeepSeek V4.1-Flash-1017` 在流量登顶后顺势将单价翻倍回调至 `$0.30/$1.20`，国产模型也正悄然开启从“赔本赚吆喝”向健康商业毛利的价值回归。"
+          ]
+        }
+      ]
     },
     {
       "id": "ai-20261129-14",
@@ -2162,6 +2238,28 @@
       "source_url": "https://github.com/OpenHands/OpenHands/issues/19823"
     },
     {
+      "id": "ai-20261130-09",
+      "date": "2026-11-30",
+      "channel": "INTEL",
+      "type": "POLICY",
+      "status": "ACTIVE",
+      "vendor": "Google",
+      "priority": 91,
+      "metric_badge": "皮查伊亲自致谢回应 · 承诺整改误封流程",
+      "impact": "使用 Google 账号体验 Antigravity、Gemini 及绑定 Google Cloud 支付卡的全体开发者与创作者",
+      "title": "Google CEO 皮查伊亲自回应“账号连坐封停风波”：澄清系通用安全信号误触发而非 Antigravity 违规，承诺系统性整改",
+      "value_tag": "涉事账号已解封 · API 密钥仍需严格拆号隔离",
+      "tldr": "针对昨日刷屏 HN 的“开发者因用 Gemini / Antigravity 遭封停 Google 主账号”风波，Google CEO Sundar Pichai 今日午间在 X 亲自回复确认涉事账号已恢复，澄清系自动化账户安全风控误判而非 Antigravity 使用所致，并承诺全面审视改进该机制。",
+      "details": [
+        "掌门人火速灭火定性：北京时间 11 月 30 日 13:12，Sundar Pichai 公开转发回应称，经内部核查导致此次临时锁号的原因是“自动化账户安全信号（automated account security signals）”，并非正常使用 Antigravity 触发违规，团队已在系统层面排查优化此类误伤。",
+        "冰山之下的真实连坐案例：同日另一名开发者 Ed Andersen（HN 47 赞）亦晒出惨痛经历——仅因测试环境泄露的 Gemini API Key 引发异常账单或支付风控，导致个人 Google Payments 被冻结，进而连环停摆名下 AdSense 与 YouTube 创作者收益分成（YPP）。",
+        "现阶段防御铁律不变：在 Google 真正从底层将 AI 开发者工作台、云端计费风控与个人消费级身份解耦之前，切勿把生产 API Key 或实验性 Agent 绑在承载主力 Gmail、YouTube 频道与日常移动支付的个人大号下。"
+      ],
+      "action_snippet": "",
+      "source_platform": "X (@sundarpichai)",
+      "source_url": "https://x.com/sundarpichai/status/2127253022636130380"
+    },
+    {
       "id": "ai-20261130-03",
       "date": "2026-11-30",
       "channel": "INTEL",
@@ -2448,6 +2546,28 @@
       "action_snippet": "",
       "source_platform": "GitHub Issues",
       "source_url": "https://github.com/open-webui/open-webui/issues/34646"
+    },
+    {
+      "id": "ai-20261130-10",
+      "date": "2026-11-30",
+      "channel": "INTEL",
+      "type": "POLICY",
+      "status": "ACTIVE",
+      "vendor": "Anthropic / 韩国 GS 集团",
+      "priority": 90,
+      "metric_badge": "2.4GW 亚洲最大园区 · 签署排他谈判意向书",
+      "impact": "关注后上市时代 Anthropic 算力去云厂依赖战略、亚太超算中心选址与电力基建投资的从业者",
+      "title": "Anthropic 谋求摆脱云巨头算力掣肘：签署排他意向书洽谈包租并参股韩国东海市 2.4GW 亚洲最大 AI 超算中心",
+      "value_tag": "总投约 $900 亿国家级园区 · 首开模型厂直租先河",
+      "tldr": "据《韩国经济新闻》与 KED Global 今日报道，刚完成纳斯达克上市的 Anthropic 已与韩国 GS 集团签署附带排他谈判期的意向书（LOI），拟作为主力基石租户入驻刚动工的江原道东海市 2.4GW AI 数据中心园区，并考虑直接入股。",
+      "details": [
+        "国家级巨型算力底座：该园区位于韩国江原道东海市北坪第二一般产业园区，11 月 28 日刚举行由韩国总统李在明出席的奠基仪式；规划总电力容量高达 2.4 吉瓦（GW），含芯片与基建总投资估算最高达 120 万亿韩元（约合 $900 亿），首期预计 2029 年前后投运。",
+        "从“租云”走向“自握机房股权”：投行消息称双方不仅在敲定长期算力包租条款，Anthropic 还正评估直接认购园区项目股权，以降低对亚马逊 AWS 与 Google Cloud 等传统云巨头的单一基础设施依赖。",
+        "融资撬动关键一环：韩媒指出，此前韩国部分大型 AI 数据中心曾因未能锁定头部锚定租户而搁浅，这也是首次由纯粹的大模型原厂（而非传统云服务商）直接出面承租韩国国家级战略算力设施。"
+      ],
+      "action_snippet": "",
+      "source_platform": "KED Global / Hankyung",
+      "source_url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202611300005"
     },
     {
       "id": "ai-20261129-20",
@@ -3151,6 +3271,28 @@
       "action_snippet": "",
       "source_platform": "YouTube · OpenAI",
       "source_url": "https://www.youtube.com/watch?v=PkAmyub12K8"
+    },
+    {
+      "id": "ai-20261130-11",
+      "date": "2026-11-30",
+      "channel": "INTEL",
+      "type": "MODEL",
+      "status": "ACTIVE",
+      "vendor": "OpenAI",
+      "priority": 88,
+      "metric_badge": "作者宣称突破 · 9 篇手稿待学界独立复核",
+      "impact": "从事组合数学、线性规划理论、代数复杂性及 Lean 4 自动定理证明验证的学者与算法研究员",
+      "title": "作者宣称突破（尚未经同行评审）：OpenAI 公开 9 篇内部模型数学手稿，宣称证伪“多项式 Hirsch 猜想”并回应 Smale 第九问题",
+      "value_tag": "官方定位原始研究数据 · 部分边界尚未 Lean 化",
+      "tldr": "OpenAI 近期向其公开 GitHub 数学仓库（`openai/math`）集中上传由未发布内部模型产出的 9 篇预印本手稿（官方明确标注为未经同行评审的“原始研究数据”），宣称证伪多面体图直径的“多项式 Hirsch 猜想”并给出线性规划确定性强多项式算法。",
+      "details": [
+        "三项重量级宣称（待独立验证）：手稿集宣称构造出图直径增长快于面数任意多项式的有界简单有理多面体（从而推翻悬置多年的多项式 Hirsch 猜想）、提出针对 Smale 第九问题的线性规划确定性强多项式时间算法，并在前序手稿中宣称分离代数复杂性类 VP 与 VNP（矩阵乘法指数证至 9/4）。",
+        "形式化验证的真实覆盖边界：尽管仓库随附了 Lean 4 机器检查代码，但独立媒体与学者初审指出，当前 Lean 代码仅在有理数数据假设下核验了线性规划部分结论，多篇手稿中的核心定量上界仍处于自然语言未形式化状态。",
+        "审慎看待“AI 数学井喷周”：目前这批手稿尚未经过任何外部同行评审，OpenAI 自身亦将其定性为待检验的原始模型产出；组合数学界（如 Gil Kalai 等学者）正围绕证明细节展开逐行人工拆解核查。"
+      ],
+      "action_snippet": "",
+      "source_platform": "OpenAI GitHub / MLQ.ai",
+      "source_url": "https://mlq.ai/news/openai-posts-unreviewed-proofs-claiming-answers-to-smales-ninth-problem-and-valiants-vp-vs-vnp-question/"
     },
     {
       "id": "ai-20261129-11",
