@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T14:17:06.801621+00:00",
+  "updated_at": "2026-12-01T14:56:00.486696+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -98,11 +98,11 @@
       "vendor": "DeepSeek",
       "created_at": "2026-10-17T08:27:04+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.15,
-      "output_per_m": 0.6,
+      "input_per_m": 0.02,
+      "output_per_m": 0.2,
       "is_free": false,
-      "cache_read_per_m": 0.003,
-      "max_completion_tokens": 393216,
+      "cache_read_per_m": 0.001,
+      "max_completion_tokens": 384000,
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model..."
@@ -143,11 +143,11 @@
       "vendor": "DeepSeek",
       "created_at": "2026-08-12T15:42:44+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.0999,
-      "output_per_m": 5.0,
+      "input_per_m": 0.111,
+      "output_per_m": 4.3,
       "is_free": false,
-      "cache_read_per_m": 0.0999,
-      "max_completion_tokens": 393216,
+      "cache_read_per_m": 0.097,
+      "max_completion_tokens": 943718,
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro."
@@ -203,10 +203,10 @@
       "vendor": "Google",
       "created_at": "2026-11-10T16:07:51+00:00",
       "context_length": 1048576,
-      "input_per_m": 2.0,
-      "output_per_m": 10.0,
+      "input_per_m": 4.0,
+      "output_per_m": 20.0,
       "is_free": false,
-      "cache_read_per_m": 0.1,
+      "cache_read_per_m": 0.2,
       "max_completion_tokens": 943718,
       "supports_tools": true,
       "expiration_date": null,
@@ -256,21 +256,6 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at..."
-    },
-    {
-      "id": "google/gemma-4-31b-it:free",
-      "name": "Google: Gemma 4 31B (free)",
-      "vendor": "Google",
-      "created_at": "2026-04-02T16:48:06+00:00",
-      "context_length": 262144,
-      "input_per_m": 0.0,
-      "output_per_m": 0.0,
-      "is_free": true,
-      "cache_read_per_m": null,
-      "max_completion_tokens": 32768,
-      "supports_tools": true,
-      "expiration_date": null,
-      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function..."
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -676,6 +661,21 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited..."
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "vendor": "Scaledown",
+      "created_at": "2026-12-01T14:04:25+00:00",
+      "context_length": 1000000,
+      "input_per_m": 0.0,
+      "output_per_m": 0.0,
+      "is_free": true,
+      "cache_read_per_m": null,
+      "max_completion_tokens": 900000,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool..."
     }
   ]
 }
