@@ -1,18 +1,14 @@
 # 教程更新线索
 
-采集时间 2026-12-01 14:56 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-12-02 13:58 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
-
-本轮部分来源降级 · Import AI（降级 · https://importai.substack.com/feed：HTTP Error 403: Forbidden）
 
 ## 地区、支付与订阅
 
 关联教程 · [02-lesson-657ffec5712f](<../guides/02-lesson-657ffec5712f.md>)、[03-lesson-22ece7536789](<../guides/03-lesson-22ece7536789.md>)、[04-lesson-b101841fb51f](<../guides/04-lesson-b101841fb51f.md>)、[05-lesson-d8e774cab580](<../guides/05-lesson-d8e774cab580.md>)、[06-lesson-b077feb7f2ab](<../guides/06-lesson-b077feb7f2ab.md>)
 
 - [Week Progress](<https://simonwillison.net/2026/Nov/30/week-progress/>) · Simon Willison · 2026-11-30 · 命中 subscription
-- [Now Jensen Huang says Nvidia will get tough on AI export controls](<https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance>) · The Verge AI · 2026-11-30 · 命中 countries
-- [Leaked Gemini API Key Could Lead to Entire Google Account Suspension](<https://x.com/edandersen/status/2127012038471987306>) · X · @edandersen · 2026-11-29 · 命中 Payments
 
 编辑核查 · 核对服务地区、付款入口及续费条件；涉及账户的反馈先找厂商依据。
 
@@ -26,9 +22,11 @@
   - 摘录 · `brew install --cask codex`
 <!-- codex-readme-sha256: 7baf50df44354c4564f2873757181b6bd4b97760684256c4336cd3288167ecf3 -->
 
-**[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功 · 无符合条件的条目
+**[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功
 
+- [openai/codex · 0.173.0](<https://github.com/openai/codex/releases/tag/rust-v0.173.0>) · 订阅更新时间 2026-12-02 02:19 UTC。New Features Custom status lines can align items left, center, or right, or spread them across the terminal width. ( #62569 , #62637 ) Terminal Markdown now renders multiline…
 
+- [issue(a11y): on a narrow screen, the tool and function editors cut their security warning to a few letters](<https://github.com/open-webui/open-webui/issues/35500>) · GitHub · open-webui/open-webui · 2026-12-02 · 命中 Installation
 - [Nvidia reveals AI servers designed for SpaceX satellites that will launch next year](<https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space>) · The Verge AI · 2026-12-01 · 命中 setup
 - [checkpoint-postgres: concurrent setup() calls fail with UniqueViolation](<https://github.com/langchain-ai/langgraph/issues/9941>) · GitHub · langchain-ai/langgraph · 2026-11-30 · 命中 setup
 
@@ -38,11 +36,13 @@
 
 关联教程 · [04-lesson-b101841fb51f](<../guides/04-lesson-b101841fb51f.md>)、[05-lesson-d8e774cab580](<../guides/05-lesson-d8e774cab580.md>)
 
-**[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功 · 无符合条件的条目
+**[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功
 
+- [openai/codex · 0.173.0](<https://github.com/openai/codex/releases/tag/rust-v0.173.0>) · 订阅更新时间 2026-12-02 02:19 UTC。New Features Custom status lines can align items left, center, or right, or spread them across the terminal width. ( #62569 , #62637 ) Terminal Markdown now renders multiline…
 
 **[anthropics/claude-code 官方发布](https://github.com/anthropics/claude-code/releases.atom)** · 成功
 
+- [anthropics/claude-code · v2.1.334](<https://github.com/anthropics/claude-code/releases/tag/v2.1.334>) · 订阅更新时间 2026-12-01 22:12 UTC。What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows:…
 - [anthropics/claude-code · v2.1.333](<https://github.com/anthropics/claude-code/releases/tag/v2.1.333>) · 订阅更新时间 2026-11-30 22:30 UTC。What's changed Added REVIEW.md support to /code-review : local reviews now follow the root REVIEW.md on your repository's default branch Added the ability for Claude to stop one…
 
 **[cline/cline 官方发布](https://github.com/cline/cline/releases.atom)** · 成功 · 无符合条件的条目
@@ -52,6 +52,10 @@
 
 - [OpenHands/OpenHands · v1.47.0](<https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0>) · 订阅更新时间 2026-11-29 21:56 UTC。1.47.0 (2026-11-29) What's Changed Features feat(sidebar): swipe right from the chat edge to open the mobile drawer by @ErOr-0 in #19990 Bug Fixes fix(canvas): isolate corrupted…
 
-本轮日常采集未发现匹配线索。
+- [Friday](<https://www.producthunt.com/products/friday-work>) · Product Hunt · 2026-12-02 · 命中 Codex
+- [Next Gen Zaps by Zapier](<https://www.producthunt.com/products/zapier>) · Product Hunt · 2026-12-01 · 命中 workflow
+- [Codex Cloud Updates](<https://www.youtube.com/watch?v=LmvFi7__9fc>) · YouTube · OpenAI · 2026-12-01 · 命中 Codex
+- [Cooking with Codex: Ep. 2](<https://www.youtube.com/watch?v=JlOGuapN_5k>) · YouTube · OpenAI · 2026-12-01 · 命中 Codex
+- [CellGemma: Simulating how cells respond to drugs](<https://www.youtube.com/watch?v=OMJP67YRNXc>) · YouTube · Google DeepMind · 2026-12-01 · 命中 approval
 
 编辑核查 · 核对沙盒、审批、审查及自动执行示例；区分各工具的适用条件与行为差异。

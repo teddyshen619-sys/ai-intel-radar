@@ -1,81 +1,74 @@
 {
-  "updated_at": "2026-11-30T16:08:34+08:00",
+  "updated_at": "2026-12-02T22:06:50+08:00",
   "items": [
     {
-      "id": "ai-20261130-01",
-      "date": "2026-11-30",
-      "channel": "RADAR",
-      "type": "DEAL",
+      "id": "ai-20261202-01",
+      "date": "2026-12-02",
+      "channel": "INTEL",
+      "type": "MODEL",
       "status": "URGENT",
-      "vendor": "Google / DeepSeek / OpenRouter",
-      "priority": 96,
-      "metric_badge": "Carbon 明日翻倍至 $4/$20 · Flash 涨 100%",
-      "impact": "调用 Gemini 4 Carbon API 跑重度推理批处理任务，以及在 OpenRouter 路由 DeepSeek V4.1 Flash 的工程团队",
-      "title": "API 涨价预警：Google 旗舰推理模型 Gemini 4 Carbon 半价期今日截止（明日全档位翻倍），OpenRouter 同步将 DeepSeek V4.1 Flash 提价 100%",
-      "value_tag": "趁今日 $1/$5 跑完 Batch · 明日恢复正价",
-      "tldr": "根据 Google AI Studio 官方定价表，最强推理模型 `gemini-4-carbon` 的首发半价期于今日（11 月 30 日）正式截止，12 月 1 日起标准档将由 $2/$10 翻倍至 $4/$20/M；同日 OpenRouter 亦将 `deepseek-v4.1-flash-1017` 全线单价上调 100%。",
+      "vendor": "Amazon / AWS",
+      "priority": 97,
+      "impact": "开源大模型部署团队、企业级编码 Agent 架构师与 AWS Bedrock 用户",
+      "title": "Amazon 在 re:Invent 发布万亿级开源权重编码模型 Amazon Ergo（1.1T MoE / 55B 激活）：1M 上下文登顶美系开源榜，Bedrock 定价 $1/$3",
+      "value_tag": "1.1T 开源权重 · $1/$3 低价",
+      "tldr": "亚马逊前沿模型研究团队（Amazon FMR）正式开源 1.1 万亿总参数、550 亿激活参数的 MoE 编码与智能体底座 Amazon Ergo，支持 1M 上下文与最高 128K 输出，DeepSWE 达 74.2%，并在 Bedrock 提供零数据留存托管与 $0.03/百万缓存读取。",
       "details": [
-        "Gemini 4 Carbon 全档位明日翻倍（每百万 Token）：12 月 1 日起，标准档输入由 $2.00 涨至 $4.00、输出（含思考 Token）由 $10.00 涨至 $20.00、隐式缓存读取由 $0.10 涨至 $0.20；Batch 与 Flex 异步档由 $1.00/$5.00（缓存 $0.05）翻倍至 $2.00/$10.00（缓存 $0.10）；Priority 优先档由 $3.60/$18.00 涨至 $7.20/$36.00。",
-        "OpenRouter DeepSeek 同步翻倍调价：实时目录监测显示，`deepseek/deepseek-v4.1-flash-1017` 今日输入单价由 $0.15 涨至 $0.30/M（+100%），输出由 $0.60 涨至 $1.20/M（+100%），缓存读取由 $0.003 涨至 $0.006/M（+100%）。",
-        "紧急省钱与分流建议：有大批量代码库审计、多模态文档合成或形式化验证积压任务的团队，建议赶在今日窗口结束前通过 Batch/Flex 通道提交结算；明日起常规编码与高频 Agent 循环可优先切流至性价比更高的 `gemini-4-neon`（$3/$15/M，隐式缓存 $0.15/M）。"
+        "架构与开源规格：采用 1.1T 总参数、单 Token 激活 55B 参数的混合专家（MoE）架构，支持 1,048,576（1M）输入上下文与 131,072（128K）最大输出；以允许商用、微调与再分发的 Amazon Ergo Open-Weights License 在 Hugging Face 同步放出 MXFP4（626GB）、MXFP8（1.17TB）与 BF16（2.22TB）三套权重，首日原生适配 SGLang 与 vLLM。",
+        "编码与长程基准表现：DeepSWE pass@1 取得 74.2%，Terminal-Bench 4.0 达 46.2%，FrontierSWE v2 达 31.5%，内部工程基准 FMR-Bench AI SWE 跑出 65.4%（高于 Kimi K3.1 Pro 的 58.6% 与 GLM 5.3 的 44.3%）；第三方 Artificial Analysis 智能指数评定为 38 分，居美国开源权重模型首位、全球开源榜次席。",
+        "云端定价与极速推理：Amazon Bedrock 基于 Trainium3 实例提供零数据留存与 AWS Nitro 零运维人员访问保障，定价为每百万 Token 输入 $1.00、缓存读取 $0.03、输出 $3.00，常规输出吞吐超 400 tok/s；搭配专用 SRAM 加速芯片的限量预览 Turbo 模式最高可达 2,200 tok/s。",
+        "开发工具链即插即用：支持通过 Bedrock 跨区端点直接接入 Claude Code、Codex、OpenCode 与 Kiro 等主流终端编码代理，也可在 SageMaker AI 中开展私有代码库微调。"
       ],
-      "action_snippet": "gemini-4-carbon",
-      "source_platform": "Google AI Studio Docs",
-      "source_url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon",
+      "action_snippet": "huggingface-cli download Amazon-FMR/Ergo",
+      "source_platform": "Hugging Face / Amazon FMR",
+      "source_url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "metric_badge": "1.1T/A55B · DeepSWE 74.2%",
       "story": [
         {
-          "heading": "12 月 1 日零点准时翻倍：连“思考 Token”一起翻番的真实账单冲击",
+          "heading": "亚马逊罕见杀入前沿开源战局：补齐美系万亿级 MoE 工程底座",
           "paragraphs": [
-            "按照 Google AI Studio 与 Vertex AI 官方计费文档锁定的时间表，今天（2026 年 11 月 30 日）是 Google 最强深度推理模型 Gemini 4 Carbon（`gemini-4-carbon`）享受首发五折红利的最后一天。自 12 月 1 日起，其标准 API 通道将全面恢复正价：输入从 $2.00 跳升至 $4.00/百万 Token，输出从 $10.00 翻倍至 $20.00/百万 Token，隐式上下文缓存也同步从 $0.10 调升至 $0.20/百万 Token。",
-            "需要特别提醒架构师注意的是，Gemini 4 Carbon 的核心设计是在单轮回复前消耗海量内部思考（Thinking）Token 反复验证假设与排查边界（此前第三方评测曾测出其在高难算子任务上比同门模型多跑数倍步数），而所有思考 Token 均严格按输出单价（明日即 $20/M，Priority 档更高达 $36/M）计费，且该模型不提供任何免费开发者额度。一旦后台无人值守 Agent 未设单次最大预算上限，跨入 12 月首日的云账单极易出现断崖式跳涨。"
+            "在 AWS re:Invent 2026 大会第四日，亚马逊前沿模型研究团队（Amazon FMR）出人意料地投下重磅炸弹——正式发布并开源 1.1 万亿总参数、550 亿激活参数的旗舰编码与智能体基础模型 Amazon Ergo，亚马逊创始人杰夫·贝索斯亦亲自发文站台。过去半年间，全球高参数开源权重榜单长期由国产万亿级模型主导，而美国头部闭源实验室大多仅开放中小型轻量权重。Ergo 的登场直接将美系可商用开源底座拉回万亿级 MoE 与百万上下文赛道。",
+            "第三方评测机构 Artificial Analysis 第一时间给出的独立跑分显示，Amazon Ergo 在综合智能指数上拿到 38 分，领先 Inkling 2 Small 达 7 分，一举拿下美国开源权重模型第一名，在全球开源阵营中仅次于榜首 Kimi K3.1 Pro，整体推理水平已追平中等推理档位的闭源模型 GPT-6.1 Terra。"
           ]
         },
         {
-          "heading": "OpenRouter 同步收回 DeepSeek 补贴：年底推理算力告别“骨折内卷”",
+          "heading": "专为长程软件工程打磨：626GB 量化包首日跑通 vLLM 与 SGLang",
           "paragraphs": [
-            "无独有偶，在今日清晨的 OpenRouter 实时价格监控中，此前在 11 月 24 日一度大幅探底的高并发走量主力 `deepseek/deepseek-v4.1-flash-1017` 也完成了全维度 +100% 回调——输入回升至 $0.30/M、输出涨至 $1.20/M、缓存读取翻倍至 $0.006/M。",
-            "两大生态在同一天收紧价格补贴释放了清晰的年底信号：在黑五与新品首发抢夺路由份额的促销战告一段落后，推理供应商正迅速修复毛利水位。对于手头握有离线评测、全量历史工单清洗或科学文献抽取任务的团队，今天是利用 Carbon Batch/Flex 通道（$1.00 输入 / $5.00 输出）锁定半价算力的最后黄金窗口；日常线上高频工作流则建议立即建立按复杂度分级路由，仅在根因排障与架构设计环节调用 Carbon，其余常规编码交由 Neon 或开源轻量模型承接。"
+            "不同于兼顾闲聊与多模态的通用底座，Ergo 将算力预算高度集中于纯文本软件工程、终端工具操作与跨小时级多步 Agent 编排。在公开基准 DeepSWE（pass@1 74.2%）与 Terminal-Bench 4.0（46.2%）之外，其在亚马逊内部模拟超长周期真实仓库演进的 FMR-Bench Ultra Long Horizon 测试中拿到 20.5%，显著拉开与同类开源权重的差距。",
+            "为了降低企业私有化落地门槛，Amazon FMR 在 Hugging Face 一次性上传了 BF16（2.22TB）、MXFP8（1.17TB）以及压缩至 626GB 的 MXFP4 官方量化权重，允许自由商用、修改与二次分发，并在发布当天向 vLLM 与 SGLang 提交了完整推理配方，单台 8 卡高端企业服务器即可在完全断网的内网环境拉起满血服务。"
+          ]
+        },
+        {
+          "heading": "软硬一体亮剑：$0.03 缓存价与 2200 tok/s 极速模式直击 Agent 痛点",
+          "paragraphs": [
+            "在自建部署之外，亚马逊同步把 Ergo 变成了展示自研芯片实力的标杆样板。依托 AWS Trainium3 集群，Bedrock 上的托管版不仅默认启用零数据留存与 AWS Nitro 硬件隔离，还将每百万 Token 缓存读取单价压低至 $0.03（仅为 $1.00 标准输入价的 3%），精准迎合编码 Agent 反复重发长前缀的高频场景。",
+            "更受基础设施圈关注的是同步开启受邀预览的 Trainium3SR Turbo 模式：通过将模型生成热路径直接贴近大容量 SRAM 芯片，Ergo 的单路输出吞吐从常规的 400+ tok/s 暴涨至 2,200 tok/s 以上。对于需要并发跑数十轮编译验证与自动修补循环的企业研发流水线而言，等待延迟被压缩到了秒级。"
           ]
         }
       ]
     },
     {
-      "id": "ai-20261129-13",
-      "date": "2026-11-29",
+      "id": "ai-20261202-03",
+      "date": "2026-12-02",
       "channel": "RADAR",
       "type": "DEAL",
       "status": "URGENT",
-      "vendor": "Moonshot AI (月之暗面)",
-      "priority": 96,
-      "metric_badge": "最高 15 万元 API · 约 70 亿 Tokens",
-      "impact": "高校、科研院所及交叉学科团队中需要大批量调用长文本与推理 API 的科研工作者",
-      "title": "月之暗面启动「Kimi for Science」科研免费资助计划：单项最高送 15 万元 API 额度（约 70 亿 Tokens），首期 12 月 8 日截止",
-      "value_tag": "免现金门槛申领 70 亿 Token + 新模型内测",
-      "tldr": "月之暗面正式开放「Kimi for Science」科研支持计划首期申报（12 月 8 日截止）：面向自然科学、工程学及交叉学科个人或课题组，入选最高可获 15 万元人民币 Kimi API 调用额度（约合 70 亿 Tokens）及官方团队专属技术支持。",
+      "vendor": "OpenAI / AWS",
+      "priority": 93,
+      "impact": "金融、能源、医疗等关键行业安全团队与 AWS Bedrock 企业架构师",
+      "title": "OpenAI 联手 AWS 将红蓝对抗模型搬上 Bedrock：面向关键行业发放 $2,500 万安全补贴（单企可领 $5 万额度）",
+      "value_tag": "单企补 $50,000 · 限期申领",
+      "tldr": "OpenAI 与 AWS 在 re:Invent 宣布深化企业安全合作，将 Daybreak 红蓝对抗模型（GPT-6 Cyber 等）及托管 Agent 预览版引入 Amazon Bedrock，并由 OpenAI 出资提供总额最高 $2,500 万的专项算力补贴，符合条件的关键服务企业最高可领 $50,000。",
       "details": [
-        "资助规格与核算方式：入选项目最高可获 15 万元 Kimi API 模型调用额度（折合约 70 亿 Tokens，非现金资助，按课题实际需求与评审结果动态核定），同步解锁 Kimi K3.1 Pro 等新模型优先体验权与研发团队技术支援。",
-        "零成熟度包袱的申报门槛：面向自然科学、工程学及生命健康、能源材料等交叉学科的个人研究者或团队开放；无论用 Kimi 改造现有文献/数据/实验工作流，还是探索早期高风险原创设想均可申报。",
-        "截止窗口与材料清单：首期通道将于 2026 年 12 月 8 日截止（支持重复提交并以最后一次为准），需准备研究者信息、研究任务、数据来源、Kimi 介入方式及验证指标，合作咨询邮箱为 ai4science@moonshot.ai。"
+        "专项额度补贴细则：OpenAI 出资设立总额最高 $2,500 万的 AWS 安全专项抵扣金，面向关键服务行业（essential services industries）的合格 AWS 企业客户开放申请，单家企业可获 $50,000 额度用于调用 Bedrock 上的合格 Daybreak 模型，额度有效期至 2027 年 3 月 31 日。",
+        "红蓝双线专用模型：获批客户现可在 Bedrock 通过 Daybreak Red 调用 GPT-6 Cyber 开展渗透测试与可利用漏洞挖掘，通过 Daybreak Blue 调用 GPT-6 Sol 与 GPT-6 Luna 验证防御策略（摩根大通安全团队已率先投产试用）；Token 效率更高的 GPT-6.2 Cyber 亦即将登陆 Bedrock。",
+        "结合真实云环境排优：方案打通 AWS Continuum 代码漏洞态势感知与 Daybreak，自动结合 VPC 网络可达性与 IAM 权限证据区分“暴露在公网核心库前的高危漏洞”与“隔离测试环境不可达漏洞”，并在上线前验证补丁。",
+        "开发套件同步扩容：Amazon Bedrock Managed Agents for OpenAI 同步开启公开预览以支撑跨长周期上下文任务，企业亦可在 Bedrock 内直接运行 Astra 系列模型与 Codex。"
       ],
-      "action_snippet": "https://www.kimi.com/news/kimi-for-science-program",
-      "source_platform": "Kimi 官网",
-      "source_url": "https://www.kimi.com/news/kimi-for-science-program",
-      "story": [
-        {
-          "heading": "继编码赛道白热化后，70 亿级免费 Token 投向基础科学长尾课题",
-          "paragraphs": [
-            "继 OpenAI 将学术免费 Plus 席位扩容至 20 万名学者之后，国内头部大模型实验室也正式打响了 AI for Science（科学智能）的算力扶持争夺战。月之暗面于官网上线「Kimi for Science」专项支持计划，首期申报窗口明确锁定在 12 月 8 日截止，后续批次将滚动开放。",
-            "与商业化风投只看短期产出不同，官方公告特别点出了传统科研经费体系容易忽略的三类盲区：服务小众群体的冷门课题、周期漫长且短期回报有限的基础探索、以及横跨多个学科难以归口立项的交叉研究。对于动辄需要吞吐数万篇 PDF 文献、清洗海量实验日志并反复编写模拟脚本的现代课题组而言，单项目最高 15 万元人民币（约合 70 亿 Tokens）的免单 API 池，足以把原本受制于算力预算的假设推向自动化验证。"
-          ]
-        },
-        {
-          "heading": "个人与课题组均可申报：如何提高首期评审命中率？",
-          "paragraphs": [
-            "从官方披露的申报细则来看，本次计划不卡职称与前置论文成果，个人研究者与联合课题组均可直接在线填报，且系统允许在 12 月 8 日截止前多次覆盖更新申请材料（以最后一次提交为准）。除纯粹的 API 额度外，入选团队还能直接对接 Kimi 研发工程师获取技术支持，并在第一时间优先内测尚未公开发布的新一代推理与 Agent 模型。",
-            "建议有意向冲刺首期名额的科研团队在填写申请表时避开空泛的宏大叙事，重点把“当前卡脖子的具体工作流环节”、“拟喂入的数据形态”、“Kimi 介入的具体链路（如深度研究、代码生成或多智能体集群）”以及“可量化的实验验证指标”写实，并附带清晰的 Token 消耗测算与阶段里程碑，更易拿到顶格额度批复。"
-          ]
-        }
-      ]
+      "action_snippet": "",
+      "source_platform": "OpenAI Official Blog",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "metric_badge": "$2,500 万总额 · 单企 $5 万"
     },
     {
       "id": "ai-20261122-01",
@@ -703,6 +696,44 @@
       ]
     },
     {
+      "id": "ai-20261129-13",
+      "date": "2026-11-29",
+      "channel": "RADAR",
+      "type": "DEAL",
+      "status": "ACTIVE",
+      "vendor": "Moonshot AI (月之暗面)",
+      "priority": 96,
+      "metric_badge": "最高 15 万元 API · 约 70 亿 Tokens",
+      "impact": "高校、科研院所及交叉学科团队中需要大批量调用长文本与推理 API 的科研工作者",
+      "title": "月之暗面启动「Kimi for Science」科研免费资助计划：单项最高送 15 万元 API 额度（约 70 亿 Tokens），首期 12 月 8 日截止",
+      "value_tag": "免现金门槛申领 70 亿 Token + 新模型内测",
+      "tldr": "月之暗面正式开放「Kimi for Science」科研支持计划首期申报（12 月 8 日截止）：面向自然科学、工程学及交叉学科个人或课题组，入选最高可获 15 万元人民币 Kimi API 调用额度（约合 70 亿 Tokens）及官方团队专属技术支持。",
+      "details": [
+        "资助规格与核算方式：入选项目最高可获 15 万元 Kimi API 模型调用额度（折合约 70 亿 Tokens，非现金资助，按课题实际需求与评审结果动态核定），同步解锁 Kimi K3.1 Pro 等新模型优先体验权与研发团队技术支援。",
+        "零成熟度包袱的申报门槛：面向自然科学、工程学及生命健康、能源材料等交叉学科的个人研究者或团队开放；无论用 Kimi 改造现有文献/数据/实验工作流，还是探索早期高风险原创设想均可申报。",
+        "截止窗口与材料清单：首期通道将于 2026 年 12 月 8 日截止（支持重复提交并以最后一次为准），需准备研究者信息、研究任务、数据来源、Kimi 介入方式及验证指标，合作咨询邮箱为 ai4science@moonshot.ai。"
+      ],
+      "action_snippet": "https://www.kimi.com/news/kimi-for-science-program",
+      "source_platform": "Kimi 官网",
+      "source_url": "https://www.kimi.com/news/kimi-for-science-program",
+      "story": [
+        {
+          "heading": "继编码赛道白热化后，70 亿级免费 Token 投向基础科学长尾课题",
+          "paragraphs": [
+            "继 OpenAI 将学术免费 Plus 席位扩容至 20 万名学者之后，国内头部大模型实验室也正式打响了 AI for Science（科学智能）的算力扶持争夺战。月之暗面于官网上线「Kimi for Science」专项支持计划，首期申报窗口明确锁定在 12 月 8 日截止，后续批次将滚动开放。",
+            "与商业化风投只看短期产出不同，官方公告特别点出了传统科研经费体系容易忽略的三类盲区：服务小众群体的冷门课题、周期漫长且短期回报有限的基础探索、以及横跨多个学科难以归口立项的交叉研究。对于动辄需要吞吐数万篇 PDF 文献、清洗海量实验日志并反复编写模拟脚本的现代课题组而言，单项目最高 15 万元人民币（约合 70 亿 Tokens）的免单 API 池，足以把原本受制于算力预算的假设推向自动化验证。"
+          ]
+        },
+        {
+          "heading": "个人与课题组均可申报：如何提高首期评审命中率？",
+          "paragraphs": [
+            "从官方披露的申报细则来看，本次计划不卡职称与前置论文成果，个人研究者与联合课题组均可直接在线填报，且系统允许在 12 月 8 日截止前多次覆盖更新申请材料（以最后一次提交为准）。除纯粹的 API 额度外，入选团队还能直接对接 Kimi 研发工程师获取技术支持，并在第一时间优先内测尚未公开发布的新一代推理与 Agent 模型。",
+            "建议有意向冲刺首期名额的科研团队在填写申请表时避开空泛的宏大叙事，重点把“当前卡脖子的具体工作流环节”、“拟喂入的数据形态”、“Kimi 介入的具体链路（如深度研究、代码生成或多智能体集群）”以及“可量化的实验验证指标”写实，并附带清晰的 Token 消耗测算与阶段里程碑，更易拿到顶格额度批复。"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ai-20261128-07",
       "date": "2026-11-28",
       "channel": "INTEL",
@@ -921,6 +952,52 @@
       "action_snippet": "{\n  \"model\": \"gpt-6.2-sol\",\n  \"service_tier\": \"ultrafast\",\n  \"input\": \"Summarize and extract structured anomalies from these logs.\"\n}",
       "source_platform": "Hacker News",
       "source_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+    },
+    {
+      "id": "ai-20261202-02",
+      "date": "2026-12-01",
+      "channel": "INTEL",
+      "type": "POLICY",
+      "status": "ACTIVE",
+      "vendor": "Anthropic / CIRG",
+      "priority": 95,
+      "impact": "安全架构师、密码学研究者、云基础设施运维与前沿 AI 治理关注者",
+      "title": "Anthropic 正式公开后量子格密码理论突破，密码学审查组（CIRG，HN 806 赞）定调：算法属“银河级”超 2^1000，现行 ML-KEM 依然安全",
+      "value_tag": "后量子密码 · 独立权威定调",
+      "tldr": "Anthropic 正式发布由 Claude 参与推演的格密码理论论文集并宣布推迟下一代旗舰预训练至少 6 周；密码学事件审查组（CIRG）与 Cloudflare 同步发布独立评估指出，新量子算法虽实现渐近准多项式加速，但破解现行 NIST 标准所需算力远超 2^1000 次量子运算，现实系统零即时风险。",
+      "details": [
+        "官方披露与非结构化格反证：Anthropic 在提前于 11 月 16 日向密码学界负责任通报后正式公开理论成果，提出针对部分结构化模格（含特定 Ring-LWE 与 Module-LWE 变体）的量子准多项式时间算法（固定秩 k 下渐近复杂度 n^O(log n)）；但对主流格密码的经典攻击零改进，且反向强化了非结构化格密码的安全性证明。",
+        "CIRG 独立评估结论（HN 806 赞）：密码学事件审查组（cirg.org）首份声明指出，将该算法套用于现行 NIST 后量子标准（ML-KEM 与 ML-DSA）时属于纯理论层面的“银河级算法（galactic algorithm）”——即便针对最小参数集 ML-KEM-512 与 ML-DSA-44，所需大规模量子运算也远高于 2^1000 量级，因 NIST 标准靠提升秩 k 而非增大环次数 n（固定 n=256）扩容。",
+        "基础设施厂商实操建议：CIRG 与 Cloudflare（《Post-quantum cryptography is still safe》）一致呼吁企业切勿停滞后量子迁移（传统 RSA/ECC 在未来量子威胁面前脆弱得多），建议优先选用最高安全档位、采用经典加后量子混合加密并保持密码敏捷性（crypto-agility）。",
+        "前沿训练主动踩刹车：伴随密码学能力披露，Anthropic CEO Dario Amodei 发表《We Must Pace the Frontier, Part 2》，提出五项前沿立法原则，并宣布内部自愿将下一代前沿底座预训练推迟至少 6 周（延至 2027 年初），同时增设模型投入能力自加速研发前的强制安全冷静期。"
+      ],
+      "action_snippet": "",
+      "source_platform": "CIRG / Anthropic (@AnthropicAI)",
+      "source_url": "https://cirg.org/statements/1/",
+      "metric_badge": "HN 806 赞 · >2^1000 量子门",
+      "story": [
+        {
+          "heading": "从闭门传闻到公开交底：Claude 究竟在格密码上做出了什么",
+          "paragraphs": [
+            "上周末引发技术圈高度紧张的“Anthropic 攻破后量子密码”传闻终于水落石出。北京时间 12 月 1 日，Anthropic 官方账号正式公布一组关于格密码（Lattice Cryptography）的理论数学论文及形式化验证附件，由多位知名密码学家组成的密码学事件审查组（CIRG）与互联网基础设施巨头 Cloudflare 同步发表详尽技术评估，在 Hacker News 迅速斩获逾 800 赞。",
+            "根据 CIRG 披露的时间线，Anthropic 早在 11 月 16 日便遵循漏洞负责任披露惯例将手稿交予学界审阅。其核心突破在于利用结构化模格背后的分圆环代数结构，针对秩 k 较小、分圆环次数 n 不断增长的模格问题构造出运行时间为 n^(poly(k) log n) 的量子准多项式算法；与此同时，研究团队未能改进任何经典（非量子）攻击，反而为缺乏特殊代数结构的“非结构化格”补上了更坚实的理论安全支撑。"
+          ]
+        },
+        {
+          "heading": "为何“准多项式突破”不等于现行加密崩塌：n=256 与银河级常数墙",
+          "paragraphs": [
+            "面对外界对 NIST 后量子标准 ML-KEM 与 ML-DSA 是否失效的担忧，CIRG 给出了极其清晰的数学拆解：该算法在复杂度课堂上属于典型的“银河级算法（Galactic Algorithm）”——渐近曲线虽然漂亮，但隐藏的前置常数与多项式指数大到突破物理宇宙极限。密码学家借助 AI 模型辅助测算后确认，即便在最有利于攻击者的假设下，对最小参数档 ML-KEM-512 与 ML-DSA-44 发起一次攻击的代价也远在 2^1000 次大规模容错量子操作之上，甚至比此前已知的最佳指数级攻击还要昂贵得多。",
+            "更关键的工程细节在于参数演进方向错位：新算法的渐近优势仅在环次数 n 趋向无穷大时显现，而现实中落地的 ML-KEM 与 ML-DSA 全系将环次数死死固定在 n=256，依靠增加矩阵维度（秩 k=2,3,4）来提升安全等级。Cloudflare 据此明确表态现有全网后量子流量完全安全，并警告若企业因误读新闻而暂缓替换传统 RSA 与椭圆曲线算法，反而会真正暴露在未来量子风险之下。"
+          ]
+        },
+        {
+          "heading": "警钟已鸣：Dario Amodei 宣布推迟下代前沿预训练至少六周",
+          "paragraphs": [
+            "尽管现行工程标准毫发无损，但前沿大模型已能独立在顶会级后量子数学难题中撕开新的渐近缺口，这一事实本身仍给密码学界与 AI 实验室敲响了警钟。CIRG 提醒学界必须持续追踪该攻击路径后续能否被进一步削减常数开销，并敦促标准组织加速纳管基于不同数学难题的多元备选公钥方案。",
+            "作为配套治理动作，Anthropic CEO Dario Amodei 同步刊发长文《We Must Pace the Frontier, Part 2》，提出包含第三方驻场审计员与递归自我改进限速在内的五条立法倡议，并宣布 Anthropic 已单方面将下一代前沿主力模型的预训练启动时间推迟至少 6 周，同时规定新模型在被用于内部 AI 研发加速前必须经历强制观察与对齐验证窗口。"
+          ]
+        }
+      ]
     },
     {
       "id": "ai-20261129-02",
@@ -2548,6 +2625,29 @@
       "source_url": "https://github.com/open-webui/open-webui/issues/34646"
     },
     {
+      "id": "ai-20261202-04",
+      "date": "2026-12-01",
+      "channel": "INTEL",
+      "type": "MODEL",
+      "status": "ACTIVE",
+      "vendor": "Google DeepMind",
+      "priority": 90,
+      "impact": "计算生物学团队、医药研发机构、医院本地私有化科研人员",
+      "title": "Google DeepMind 开源轻量生物基础模型 CellGemma（Apache 2.0）：基于 Gemma 4 E4B 扩展全基因词表，单张工作站显卡即可预测肿瘤药敏",
+      "value_tag": "Apache 2.0 开源 · 单卡本地跑",
+      "tldr": "Google DeepMind 发布基于 Gemma 4 E4B 架构的开源生物扰动预测模型 CellGemma（Apache 2.0），在超 5.64 亿单细胞状态上预训练并内建约 2 万个人类编码基因专属词元，支持在医院单张本地工作站 GPU 上离线模拟药物与基因编辑响应。",
+      "details": [
+        "架构与专属基因词表：以轻量非对话底座 google/gemma-4-E4B-it 为基础，直接在分词器词表中扩展约 20,000 个人类蛋白质编码基因符号（每个基因作为独立单 Token 处理），体积仅为传统巨型细胞基础模型的约六分之一。",
+        "训练数据与残差预测机制：先在 scBaseCount、HCA 与 CellxGene 逾 5.64 亿个人类单细胞 RNA 测序状态上完成预训练，再跨小分子药物、单/组合 CRISPR 基因编辑、细胞因子及临床研究等 10 个公开扰动数据集微调；采用“均值漂移基线 + 扰动特异残差”两阶段架构，单一主权重即可通吃多类扰动。",
+        "湿实验肿瘤逆转验证：在与高校团队联合开展的超 100 万次虚拟筛选（覆盖约 2 万基因与 1.5 万种化合物）中，CellGemma 成功锁定可迫使低抗原甲状腺癌细胞重表达靶蛋白 GPNMB 的候选分子，经湿实验证实可恢复耐药肿瘤对 CAR-T 免疫疗法的敏感性。",
+        "医疗隐私与商用许可：权重、推理代码与文档已以 Apache 2.0 许可证完整上架 Hugging Face（google/cellgemma-e4b），支持医疗与药企在院内单张工作站 GPU 闭环运行，无需将患者敏感转录组数据上传云端。"
+      ],
+      "action_snippet": "huggingface-cli download google/cellgemma-e4b",
+      "source_platform": "Google DeepMind / Hugging Face",
+      "source_url": "https://huggingface.co/google/cellgemma-e4b",
+      "metric_badge": "Apache 2.0 · 5.64 亿细胞预训练"
+    },
+    {
       "id": "ai-20261130-10",
       "date": "2026-11-30",
       "channel": "INTEL",
@@ -2898,6 +2998,29 @@
       "action_snippet": "export CLAUDE_CODE_DISABLE_DEFERRED_TOOL_RESUME=1",
       "source_platform": "GitHub Releases",
       "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328"
+    },
+    {
+      "id": "ai-20261202-05",
+      "date": "2026-12-01",
+      "channel": "REVIEW",
+      "type": "BENCHMARK",
+      "status": "ACTIVE",
+      "vendor": "Requesty / Anthropic / OpenAI",
+      "priority": 89,
+      "impact": "重度使用 Claude Code、OpenCode、Codex 等编码代理的开发者与网关运维团队",
+      "title": "HN 423 赞三十天实盘账单拆解：Claude 默认 5 分钟缓存超时吞掉编码 Agent 总账单 23.1%，喝杯咖啡比隔夜停机更烧钱",
+      "value_tag": "实测省钱指南 · 净省 8%~9%",
+      "tldr": "AI 网关 Requesty 统计连续 30 天主流编码 Agent 生产流量发现，因 Claude 默认提示词缓存寿命仅 5 分钟（GPT-6.1 Sol 至少 30 分钟），开发者审阅 Diff 或倒咖啡的 5~30 分钟停顿吃掉了 Claude 编码总账单的 15.2%，而同窗口 GPT 仅损失 0.8%。",
+      "details": [
+        "核心差距源自默认 TTL：当前两家缓存倍率完全一致（缓存读取均为 0.05x 输入价，默认缓存写入均为 1.25x），但 Claude Opus 5.5 / Sonnet 5.5 默认缓存仅维持 5 分钟（4:45~5:00 命中率 98.4%，5:15 后骤跌至 6.5%），而 GPT-6.1 Sol 默认保底 30 分钟（29 分钟内命中率维持 95.8%）。",
+        "短暂停顿才是头号吞金兽：跨 Claude Code、OpenCode、Codex、Pi 与 Kilo 的 30 天实盘账单中，超 5 分钟停顿后的缓存重建占走 Claude 总花费的 23.1%（GPT 为 9.3%）；其中仅 5~10 分钟停顿就吞掉整张账单的 8.0%，超过所有 1 小时以上长休眠与隔夜断连损失之和（5.3%），21 万 Token 的 Opus 5.5 会话停顿 8 分钟即把 $0.04 读取变成 $1.05 重写（暴涨 25 倍）。",
+        "计时起点隐蔽坑点：Anthropic 直连与 Vertex AI 从“请求发起瞬间”就开始倒数 5 分钟（Bedrock 则从上一轮响应结束起算），导致超长慢思考回合本身就会蚕食甚至直接撑爆自身的缓存窗口。",
+        "实测有效省钱方案：在用户空闲期每 4.5 分钟重发一次带 max_tokens: 0 的保活请求即可零输出刷新缓存计时器，回放实测可净砍 8%~9% 的 Claude 编码账单；切忌在 5 分钟热缓存中途临时改挂 1 小时缓存标记（2.0x 写入），否则在 Anthropic 与 Vertex 上会直接触发全量未命中重写。"
+      ],
+      "action_snippet": "{\"max_tokens\": 0}",
+      "source_platform": "Requesty Engineering Blog (HN 423 pts)",
+      "source_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "metric_badge": "5~30 分钟停顿耗费 15.2% 账单"
     },
     {
       "id": "ai-20261130-04",
@@ -3920,6 +4043,28 @@
       "source_url": "https://www.youtube.com/watch?v=vlfCjWuv4es"
     },
     {
+      "id": "ai-20261202-06",
+      "date": "2026-12-01",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "Google Antigravity",
+      "priority": 86,
+      "impact": "Google Antigravity 订阅用户与跨框架 Agent 工具链开发者",
+      "title": "Google Antigravity 下线 Gemini 4 Argon 与 3.8 Flash 并全员重置配额，同步修订服务条款明确放行跨框架调用 AGY Harness",
+      "value_tag": "全员配额重置 · 放行外部编排",
+      "tldr": "Google 正式从 Antigravity 移除过渡型号 Gemini 4 Argon、3.8 Flash 与 GPT-OSS 以集中算力保供 Neon 等主力模型，同步为全员重置 Gemini 可用配额，并由负责人 Varun Mohan 官宣更新服务条款明确允许外部 Agent 框架调用 AGY Harness。",
+      "details": [
+        "模型精简与配额重置：自 11 月 30 日晚间起，Antigravity 下线 Gemini 4 Argon、Gemini 3.8 Flash 及 GPT-OSS，保留 Gemini 4 Neon、Carbon、Hydrogen、Orchestrator 以及 Claude Opus 5.5 / Sonnet 5.5，并向全体用户发放一次额外的 Gemini 配额清零重置。",
+        "客户端 v2.37.0 用量预警优化：新版更新模型选择器与 View Usage 面板，当任意模型剩余额度低于或等于 20% 时自动高亮提醒，并将当前订阅档位未包含的高阶模型统一归组折叠展示。",
+        "服务条款关键松绑：针对此前引发社区担忧的封号与合规边界争议，Antigravity 负责人 Varun Mohan（@_mohansolo）于 12 月 1 日宣布更新 Terms of Service，明确将“从其他外部 Agent Harness 调用 AGY Harness”列入合规可接受用途。"
+      ],
+      "action_snippet": "",
+      "source_platform": "9to5Google / X (@_mohansolo)",
+      "source_url": "https://9to5google.com/2026/12/01/google-antigravity-argon-flash/",
+      "metric_badge": "配额已重置 · 允许跨 Harness 调用"
+    },
+    {
       "id": "ai-20261130-06",
       "date": "2026-11-30",
       "channel": "REVIEW",
@@ -4420,6 +4565,28 @@
       "source_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/"
     },
     {
+      "id": "ai-20261202-07",
+      "date": "2026-12-01",
+      "channel": "RADAR",
+      "type": "DEAL",
+      "status": "ACTIVE",
+      "vendor": "Hetzner",
+      "priority": 84,
+      "impact": "注重数据隐私合规的出海团队、独立开发者与低成本开源模型 API 用户",
+      "title": "欧洲老牌云厂 Hetzner 上线零数据留存 AI 推理 API（HN 549 赞）：双兼容 OpenAI 与 Anthropic 格式，GLM 5.3 Flash 低至 €0.10/百万输入",
+      "value_tag": "零数据留存 · €0.10/M 起",
+      "tldr": "以高性价比服务器闻名的欧洲主机商 Hetzner 正式推出托管于欧盟自建机房的 AI Inference API，承诺严格零数据留存且无最低月租，原生同时兼容 OpenAI 与 Anthropic 双接口规范，支持百万上下文 GLM 5.3 系列与提示词缓存折扣。",
+      "details": [
+        "首批模型与透明低价（均不含增值税）：GLM 5.3 Flash（320B、1M 上下文、支持图文输入）每百万 Token 输入 €0.10、缓存读取 €0.025、输出 €0.40；满血版 GLM 5.3（753B、1M 上下文）输入 €0.63、缓存读取 €0.158、输出 €2.52；轻量编码模型 Kolibri 1 输入 €0.07、缓存 €0.018、输出 €0.28；向量模型 BGE M3 输入仅 €0.01/M。",
+        "双协议无缝迁移：同一服务端点同时兼容 OpenAI SDK 与 Anthropic SDK 请求格式，现有基于 Claude Code 或 OpenAI 接口构建的工作流无需重写适配代码即可一键切换。",
+        "隐私合规与预算硬顶：全部算力运行于通过 ISO 27001 认证与 GDPR 合规的 Hetzner 欧洲自有绿电机房，严格执行零数据留存（绝不存储对话历史与输出，亦绝不用于训练），控制台内置实时账单与自定义消费硬上限开关。"
+      ],
+      "action_snippet": "",
+      "source_platform": "Hetzner Official (HN 549 pts)",
+      "source_url": "https://www.hetzner.com/ai/inference-api/",
+      "metric_badge": "HN 549 赞 · 零留存双协议"
+    },
+    {
       "id": "ai-20261129-22",
       "date": "2026-11-29",
       "channel": "INTEL",
@@ -4592,6 +4759,28 @@
       "source_url": "https://shop.sheerid.com/offers/50-off-perplexity-pro-for-students-and-educators/"
     },
     {
+      "id": "ai-20261202-08",
+      "date": "2026-12-02",
+      "channel": "RADAR",
+      "type": "BUG",
+      "status": "ACTIVE",
+      "vendor": "Dify",
+      "priority": 82,
+      "impact": "自托管部署 Dify v1.20.0 且开启工作流日志自动清理的运维与开发团队",
+      "title": "Dify v1.20.0 日志清理高危删数 Bug（#47568）：开启定时清理后，只要首条消息超期即连坐删光整段活跃 Chatflow 会话与变量",
+      "value_tag": "高危删数预警 · 附规避配置",
+      "tldr": "开发者审计并复现确认，Dify v1.20.0 自托管版在开启 WORKFLOW_LOG_CLEANUP_ENABLED=true 后，每日定时任务只要检测到某段跨天 Chatflow 会话中最早的一条工作流运行记录超过保留天数，便会把仍在活跃对话中的整段会话及全部会话变量一并删除。",
+      "details": [
+        "触发机制定位：每日定时脚本 api/schedule/clean_workflow_runlogs_precise.py 在清理过期 workflow_runs 时未按整段会话的最近活跃时间做保护判断，只要会话内任意一条历史消息关联的运行记录早于 WORKFLOW_LOG_RETENTION_DAYS，便会级联清除整个 Chatflow 会话。",
+        "实际受损范围：跨多日持续交互的长周期助手、客服工单流以及依赖 Variable Assigner 节点持久化状态的 conversation_variables（会话变量）会在无任何报错告警的情况下被静默清空，即便用户几分钟前刚发送过新消息也无法幸免。",
+        "紧急规避方案：在官方合入修复补丁前，请立即检查 docker/.env 配置并将 WORKFLOW_LOG_CLEANUP_ENABLED 显式设为 false（重启容器生效），或将 WORKFLOW_LOG_RETENTION_DAYS 调大至远超最长业务会话生命周期。"
+      ],
+      "action_snippet": "WORKFLOW_LOG_CLEANUP_ENABLED=false",
+      "source_platform": "GitHub Issues (langgenius/dify)",
+      "source_url": "https://github.com/langgenius/dify/issues/47568",
+      "metric_badge": "Dify v1.20.0 · 活跃会话误删"
+    },
+    {
       "id": "ai-20261120-13",
       "date": "2026-11-20",
       "channel": "RADAR",
@@ -4653,6 +4842,44 @@
       "action_snippet": "{\n  \"model\": \"gpt-4.1-mini\",\n  \"service_tier\": \"flex\",\n  \"prompt_cache_key\": \"radar-intel-extractor-v1\",\n  \"messages\": [\n    { \"role\": \"system\", \"content\": \"You are a strict JSON intelligence extractor...\" },\n    { \"role\": \"user\", \"content\": \"{{raw_content}}\" }\n  ]\n}",
       "source_platform": "X (Twitter)",
       "source_url": "https://x.com/OpenAIDevs/status/1989512048371920112"
+    },
+    {
+      "id": "ai-20261130-01",
+      "date": "2026-11-30",
+      "channel": "RADAR",
+      "type": "DEAL",
+      "status": "FIXED",
+      "vendor": "Google / DeepSeek / OpenRouter",
+      "priority": 96,
+      "metric_badge": "Carbon 明日翻倍至 $4/$20 · Flash 涨 100%",
+      "impact": "调用 Gemini 4 Carbon API 跑重度推理批处理任务，以及在 OpenRouter 路由 DeepSeek V4.1 Flash 的工程团队",
+      "title": "API 涨价预警：Google 旗舰推理模型 Gemini 4 Carbon 半价期今日截止（明日全档位翻倍），OpenRouter 同步将 DeepSeek V4.1 Flash 提价 100%",
+      "value_tag": "趁今日 $1/$5 跑完 Batch · 明日恢复正价",
+      "tldr": "根据 Google AI Studio 官方定价表，最强推理模型 `gemini-4-carbon` 的首发半价期于今日（11 月 30 日）正式截止，12 月 1 日起标准档将由 $2/$10 翻倍至 $4/$20/M；同日 OpenRouter 亦将 `deepseek-v4.1-flash-1017` 全线单价上调 100%。",
+      "details": [
+        "Gemini 4 Carbon 全档位明日翻倍（每百万 Token）：12 月 1 日起，标准档输入由 $2.00 涨至 $4.00、输出（含思考 Token）由 $10.00 涨至 $20.00、隐式缓存读取由 $0.10 涨至 $0.20；Batch 与 Flex 异步档由 $1.00/$5.00（缓存 $0.05）翻倍至 $2.00/$10.00（缓存 $0.10）；Priority 优先档由 $3.60/$18.00 涨至 $7.20/$36.00。",
+        "OpenRouter DeepSeek 同步翻倍调价：实时目录监测显示，`deepseek/deepseek-v4.1-flash-1017` 今日输入单价由 $0.15 涨至 $0.30/M（+100%），输出由 $0.60 涨至 $1.20/M（+100%），缓存读取由 $0.003 涨至 $0.006/M（+100%）。",
+        "紧急省钱与分流建议：有大批量代码库审计、多模态文档合成或形式化验证积压任务的团队，建议赶在今日窗口结束前通过 Batch/Flex 通道提交结算；明日起常规编码与高频 Agent 循环可优先切流至性价比更高的 `gemini-4-neon`（$3/$15/M，隐式缓存 $0.15/M）。"
+      ],
+      "action_snippet": "gemini-4-carbon",
+      "source_platform": "Google AI Studio Docs",
+      "source_url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon",
+      "story": [
+        {
+          "heading": "12 月 1 日零点准时翻倍：连“思考 Token”一起翻番的真实账单冲击",
+          "paragraphs": [
+            "按照 Google AI Studio 与 Vertex AI 官方计费文档锁定的时间表，今天（2026 年 11 月 30 日）是 Google 最强深度推理模型 Gemini 4 Carbon（`gemini-4-carbon`）享受首发五折红利的最后一天。自 12 月 1 日起，其标准 API 通道将全面恢复正价：输入从 $2.00 跳升至 $4.00/百万 Token，输出从 $10.00 翻倍至 $20.00/百万 Token，隐式上下文缓存也同步从 $0.10 调升至 $0.20/百万 Token。",
+            "需要特别提醒架构师注意的是，Gemini 4 Carbon 的核心设计是在单轮回复前消耗海量内部思考（Thinking）Token 反复验证假设与排查边界（此前第三方评测曾测出其在高难算子任务上比同门模型多跑数倍步数），而所有思考 Token 均严格按输出单价（明日即 $20/M，Priority 档更高达 $36/M）计费，且该模型不提供任何免费开发者额度。一旦后台无人值守 Agent 未设单次最大预算上限，跨入 12 月首日的云账单极易出现断崖式跳涨。"
+          ]
+        },
+        {
+          "heading": "OpenRouter 同步收回 DeepSeek 补贴：年底推理算力告别“骨折内卷”",
+          "paragraphs": [
+            "无独有偶，在今日清晨的 OpenRouter 实时价格监控中，此前在 11 月 24 日一度大幅探底的高并发走量主力 `deepseek/deepseek-v4.1-flash-1017` 也完成了全维度 +100% 回调——输入回升至 $0.30/M、输出涨至 $1.20/M、缓存读取翻倍至 $0.006/M。",
+            "两大生态在同一天收紧价格补贴释放了清晰的年底信号：在黑五与新品首发抢夺路由份额的促销战告一段落后，推理供应商正迅速修复毛利水位。对于手头握有离线评测、全量历史工单清洗或科学文献抽取任务的团队，今天是利用 Carbon Batch/Flex 通道（$1.00 输入 / $5.00 输出）锁定半价算力的最后黄金窗口；日常线上高频工作流则建议立即建立按复杂度分级路由，仅在根因排障与架构设计环节调用 Carbon，其余常规编码交由 Neon 或开源轻量模型承接。"
+          ]
+        }
+      ]
     },
     {
       "id": "ai-20261120-02",
