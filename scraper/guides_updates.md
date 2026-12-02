@@ -1,8 +1,10 @@
 # 教程更新线索
 
-采集时间 2026-12-02 13:58 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-12-02 15:05 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
+
+本轮部分来源降级 · Import AI（降级 · https://importai.substack.com/feed：HTTP Error 403: Forbidden）
 
 ## 地区、支付与订阅
 
@@ -52,10 +54,10 @@
 
 - [OpenHands/OpenHands · v1.47.0](<https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0>) · 订阅更新时间 2026-11-29 21:56 UTC。1.47.0 (2026-11-29) What's Changed Features feat(sidebar): swipe right from the chat edge to open the mobile drawer by @ErOr-0 in #19990 Bug Fixes fix(canvas): isolate corrupted…
 
+- [Your Automation Is Overthinking It — Chibi Vikram &amp; Kevin Bernstein, UiPath](<https://www.youtube.com/watch?v=L7hEflQAQeg>) · YouTube · AI Engineer · 2026-12-02 · 命中 Automation
+- [Varlock is joining Cloudflare](<https://blog.cloudflare.com/varlock-joins-cloudflare/>) · Cloudflare Blog · 2026-12-02 · 命中 workflows
 - [Friday](<https://www.producthunt.com/products/friday-work>) · Product Hunt · 2026-12-02 · 命中 Codex
 - [Next Gen Zaps by Zapier](<https://www.producthunt.com/products/zapier>) · Product Hunt · 2026-12-01 · 命中 workflow
 - [Codex Cloud Updates](<https://www.youtube.com/watch?v=LmvFi7__9fc>) · YouTube · OpenAI · 2026-12-01 · 命中 Codex
-- [Cooking with Codex: Ep. 2](<https://www.youtube.com/watch?v=JlOGuapN_5k>) · YouTube · OpenAI · 2026-12-01 · 命中 Codex
-- [CellGemma: Simulating how cells respond to drugs](<https://www.youtube.com/watch?v=OMJP67YRNXc>) · YouTube · Google DeepMind · 2026-12-01 · 命中 approval
 
 编辑核查 · 核对沙盒、审批、审查及自动执行示例；区分各工具的适用条件与行为差异。
