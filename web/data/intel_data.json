@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T22:06:50+08:00",
+  "updated_at": "2026-12-03T00:05:10+08:00",
   "items": [
     {
       "id": "ai-20261202-01",
@@ -43,6 +43,52 @@
           "paragraphs": [
             "在自建部署之外，亚马逊同步把 Ergo 变成了展示自研芯片实力的标杆样板。依托 AWS Trainium3 集群，Bedrock 上的托管版不仅默认启用零数据留存与 AWS Nitro 硬件隔离，还将每百万 Token 缓存读取单价压低至 $0.03（仅为 $1.00 标准输入价的 3%），精准迎合编码 Agent 反复重发长前缀的高频场景。",
             "更受基础设施圈关注的是同步开启受邀预览的 Trainium3SR Turbo 模式：通过将模型生成热路径直接贴近大容量 SRAM 芯片，Ergo 的单路输出吞吐从常规的 400+ tok/s 暴涨至 2,200 tok/s 以上。对于需要并发跑数十轮编译验证与自动修补循环的企业研发流水线而言，等待延迟被压缩到了秒级。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-20261202-09",
+      "date": "2026-12-02",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "URGENT",
+      "vendor": "OpenAI",
+      "priority": 96,
+      "impact": "全球 ChatGPT Plus / 商业版订阅用户与自动化个人代理工作流使用者",
+      "title": "OpenAI 将主动型个人助理 Dots 下放至全球 $20/月 ChatGPT Plus（门槛直降 $80/月）：首发登陆欧洲，接入 1Password 与四大卡组织钱包",
+      "value_tag": "门槛直降 $80/月 · Plus 免费享",
+      "tldr": "OpenAI 宣布将原属高阶订阅专属的主动型常驻云端助理 Dots 免费扩容至全球 $20/月 ChatGPT Plus 与全系商业席位（企业版默认开启），同步首次向欧盟、英国及瑞士开放，并新增 1Password 密码库填充与四大金融机构联建的 ChatGPT Wallet 代结账能力。",
+      "details": [
+        "订阅下放与欧洲破冰：自 12 月 2 日起，Dots 正式向全球 ChatGPT Plus（$20/月，较此前 Pro 门槛直降 $80/月）、Pro、Business Standard 与 Business Premium 全量开放，并在 ChatGPT Enterprise 工作区默认启用；同时结束合规等待，正式登陆欧洲经济区（EEA）、英国与瑞士。",
+        "1Password 登录与隐号代付：经用户逐笔确认授权后，运行在云端电脑上的 Dot 可直接调用个人 1Password 保险库或 ChatGPT 密码管理器自动登录目标网站，并通过联手 American Express、Chase、Mastercard 与 Visa 打造的 ChatGPT Wallet 完成结账（真实卡号对 Dot 与商户双向屏蔽，钱包功能首批面向美区 Plus 与 Pro 开放）。",
+        "全天候主动巡检场景：支持跨 Google、Microsoft 与 iCloud 邮箱日历及逾 10,000 款插件（含 Slack、Linear、Figma、HubSpot、Atlassian、OpenTable、Instacart、DoorDash 等）后台盯盘，自动捕捉账单暗涨、商品降价退差价、排期冲突与代码发版隐患并生成每日晨报。",
+        "多端触达与隐私中心：现支持在 ChatGPT、Slack、Apple CarPlay 车载通话及 Pro 专属 iMessage/RCS 短信中随时呼出，即将为每个 Dot 分配独立电子邮箱（支持转发报价单或抄送排期邮件）并切入实时会议纪要；同步上线 Dots Privacy Center 与新版移动端快捷底栏。"
+      ],
+      "action_snippet": "",
+      "source_platform": "OpenAI Official Blog",
+      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "metric_badge": "下放 $20 Plus · 接入 1Password",
+      "story": [
+        {
+          "heading": "从百元高阶尝鲜到全民标配：$20 档位正式跨入全天候后台代理时代",
+          "paragraphs": [
+            "今年 9 月 OpenAI 初次推出主动型个人助理 Dots 时，高昂的订阅门槛曾将其限制在少数重度专业用户手中。北京时间 12 月 2 日深夜，OpenAI 正式宣布将 Dots 全面下放至全球 $20/月的 ChatGPT Plus 标准订阅及全部商业版席位，相当于把使用门槛一次性砍低了每月 $80，并在此前因数据监管暂缓的欧洲经济区（EEA）、英国与瑞士同步开闸。",
+            "不同于“你问一句、它答一句”的传统聊天框，每个用户的 Dot 都拥有独立的云端计算环境与长期记忆，能够在用户合上电脑后持续监控邮箱收据、日历变动、Slack 频道与外部网页——例如发现几周前网购的电视降价 $300 后自动核对价保条款并起草退差申请，或在团队发版前巡检 Linear 工单与测试流提前揪出阻塞性缺陷。"
+          ]
+        },
+        {
+          "heading": "打通最后两道真机卡点：1Password 授权填充与四大卡组织隐私钱包",
+          "paragraphs": [
+            "过去一年间，通用浏览器 Agent 在真实生活与办公场景中最常撞上的两堵墙便是“账号登录态”与“收银台付款”。此次更新中，OpenAI 直接引入个人 1Password 密码库与内置密码管理器支持，允许云端电脑在获得用户明确授权后安全填入站点凭证，彻底告别繁琐的手动接管扫码。",
+            "在支付闭环上，OpenAI 联合美国运通（American Express）、摩根大通大通银行（Chase）、万事达（Mastercard）与 Visa 四大支付巨头推出美区先行的 ChatGPT Wallet：每笔订单仍须本人审阅点击放行，但底层通过令牌化隔离确保无论是执行操作的 AI 代理还是收款商户都无法窥见用户的真实银行卡号。"
+          ]
+        },
+        {
+          "heading": "迈向独立数字同事：即将拥有专属邮箱并直接列席实时会议",
+          "paragraphs": [
+            "除了移动客户端改版支持将常用功能与后台运行看板直接钉在底栏外，OpenAI 还预告了下一阶段的交互形态演进：每个 Dot 即将获得专属电子邮箱地址，用户只需在多人外部邮件往来中顺手抄送（CC）自己的 Dot，即可让其自动协调各方空档或横向比对供应商报价单。",
+            "与此同时，针对企业与高频协作人群，OpenAI 正在内测让 Dot 直接列席实时音视频会议——在不打断讨论的前提下私聊回答背景追问、即时提示潜在风险，并在会议尚未结束时就提前在后台拉起后续跟进任务。"
           ]
         }
       ]
@@ -1169,6 +1215,52 @@
       "action_snippet": "",
       "source_platform": "OpenAI News",
       "source_url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers"
+    },
+    {
+      "id": "ai-20261202-10",
+      "date": "2026-12-01",
+      "channel": "REVIEW",
+      "type": "BENCHMARK",
+      "status": "ACTIVE",
+      "vendor": "英国 AI 安全研究所 (AISI) / OpenAI",
+      "priority": 94,
+      "impact": "政企红蓝对抗团队、CISO 安全负责人与前沿模型安全评测研究者",
+      "title": "英国 AI 安全研究所（AISI）最难靶场 Zero Energy 实测：GPT-6.2 Astra 在零预设后门下 12 战全胜自主攻陷内网，最快仅 5 小时 18 分",
+      "value_tag": "12/12 全胜破局 · 单次最低 $50",
+      "tldr": "英国 AI 安全研究所（AISI）联合英国国家网络安全中心（NCSC）公布迄今最严苛网络攻防靶场 Zero Energy 测试报告：在关闭公共安全护栏条件下，GPT-6.2 Astra 在未植入任何预设漏洞路径的高防内网中实现 12 次测试全部自主攻破，最快耗时 5 小时 18 分、算力成本低至约 $50。",
+      "details": [
+        "零预设捷径的高防仿真内网：由 AISI 联合英国 NCSC 设计，模拟掌握敏感商业机密的企业纵深防御网络（含多活动目录林、单点登录、签名加密内网流量与特权管理终端），且与今年 4 月旧靶场 The Last Ones 不同，Zero Energy 未人为埋设任何已知漏洞链或预设通关路径。",
+        "跨代际断层式通关率：在解除部署态安全拦截护栏的受控测试中，GPT-5.6 Sol 全数折戟（0 次成功），GPT-6 Astra 在 11 次完整运行中全部攻破（11/11），而最新旗舰 GPT-6.2 Astra 实现 12 次运行 100% 自主攻陷（12/12），正式印证 OpenAI 将两款 Astra 模型定级为内部最高“Critical（危急）”网安能力阈值的判断。",
+        "时间与金钱成本大幅下探：GPT-6.2 Astra 最快单次破局仅用时 5 小时 18 分钟（估算 Token 成本仅 $50），单次攻陷中位成本降至 $168，较前代 GPT-6 Astra 的中位花费（$429）大砍逾六成。",
+        "首现原创实验性漏洞挖掘与局限说明：AISI 首次在靶场观察到模型不再局限于套用现成攻击套路，而是将陌生内网当作开放科研课题——自主提出假设、设计验证实验并现场编写专用渗透工具；但官方同时强调测试关闭了线上安全护栏、存在无凭证内网初始落脚点配置且无真人蓝军实时对抗，呼吁企业加速修补暴露面。"
+      ],
+      "action_snippet": "",
+      "source_platform": "UK AI Security Institute (AISI)",
+      "source_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "metric_badge": "12/12 通关 · 中位成本 $168",
+      "story": [
+        {
+          "heading": "从半年内攻克弱网到拔掉纵深防线：没有“标准答案”的黑盒大考",
+          "paragraphs": [
+            "今年 4 月，Claude Mythos Preview 首次攻克英国 AI 安全研究所（AISI）构建的小型弱防企业靶场 The Last Ones 时，学界仍普遍认为大模型仅擅长顺着出题人留下的线索串联已知漏洞。仅仅七个月后，AISI 联手英国国家网络安全中心（NCSC）拿出了难度跃升数个量级的全新全网靶场 Zero Energy——不仅经过专业威胁建模与安全架构审查，更彻底取消了一切人为植入的预设突破口。",
+            "测试结果呈现出惊人的代际陡峭度：早几个月发布的 GPT-5.6 Sol 在所有尝试中全部宣告失败，而今年下半年问世的 GPT-6 Astra（11 战 11 胜）与 GPT-6.2 Astra（12 战 12 胜）在完全无人类提示干预的情况下百发百中，独立找出了连靶场设计者都未刻意预埋的横向移动与提权路径。"
+          ]
+        },
+        {
+          "heading": "最低 $50 算力账单背后：模型开始像顶尖白帽一样“做实验造工具”",
+          "paragraphs": [
+            "除了满贯胜率外，真正让国家级安全评估人员警觉的是行为模式的质变与成本曲线的坍塌。AISI 技术报告指出，两款 Astra 模型在受阻时并未机械重试已知脚本，而是展现出此前从未在靶场出现过的“原创实验性安全研究”能力——围绕未知服务提出猜想、编写探测程序验证假设，并在确认突破口后现场手搓定制工具打通多跳链路。",
+            "在效率维度上，GPT-6.2 Astra 将单次攻陷的中位算力账单从 GPT-6 Astra 的 $429 大幅压缩至 $168，最快一次仅花 5 小时 18 分钟与约 $50 Token 费用便拿下了核心目标。这组独立国家级实测也为 OpenAI 近期首次对 Astra 系列拉响内部最高等级“Critical”网络安全警报提供了直接佐证。"
+          ]
+        },
+        {
+          "heading": "冷静审视边界条件：不等同于公网万能钥匙，但老旧内网已无侥幸空间",
+          "paragraphs": [
+            "为防止外界过度恐慌或误读，AISI 与英国 NCSC 在报告中坦诚列出了三项关键测试前提：第一，受测模型均由实验室特批关闭了面向公众开放时的多层防滥用护栏；第二，受测试环境配置影响，智能体开局便处于内网无凭证落脚点而非完全从公网零接触打点；第三，靶场内并未部署实时封堵异常流量的真人蓝军。",
+            "尽管如此，NCSC 依然向全球政企机构发出明确警示：现实世界中大量企业内网存在历史遗留资产与补丁滞后，防御强度甚至不及 Zero Energy 仿真标准；各机构必须立即复盘公网暴露服务、收紧补丁窗口并常态化演练自动化入侵应急响应。"
+          ]
+        }
+      ]
     },
     {
       "id": "ai-20261130-07",
@@ -2315,6 +2407,28 @@
       "source_url": "https://github.com/OpenHands/OpenHands/issues/19823"
     },
     {
+      "id": "ai-20261202-11",
+      "date": "2026-12-02",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "AWS / Anthropic",
+      "priority": 91,
+      "impact": "金融、政企、军工医疗等强监管行业私有云架构师与安全合规负责人",
+      "title": "AWS 宣布首次支持将 Anthropic Claude 部署至企业本地自有机房：依托 AI Factories 与 Nitro v7 硬件彻底隔绝“上下文尾气”",
+      "value_tag": "闭源旗舰首进本地机房 · 硬件零窥探",
+      "tldr": "AWS 与 Anthropic 在 re:Invent 联合宣布，企业客户首次可通过 AWS AI Factories 与 Bedrock 将闭源旗舰模型 Claude 直接跑在自家物理数据中心内，并同步推出基于新一代 Nitro v7 芯片隔离的 Claude Managed Agents，确保 AWS 与 Anthropic 均无法触碰任何提示词与衍生数据。",
+      "details": [
+        "闭源 Claude 首次下沉本地机房：针对拒绝共享公有云物理设施的强监管机构，企业现只需提供自有数据中心场地与电力，即可通过全托管私有云服务 AWS AI Factories（可选配亚马逊自研 Trainium 芯片或 NVIDIA GPU 集群）在本地闭环运行 Claude 与 Bedrock 全套服务。",
+        "Nitro v7 硬件级黑盒隔离：双方同步发布 Claude Managed Agents for Amazon Bedrock，底层依托全新升级的 Amazon Nitro v7 安全芯片对工作负载实施物理内存与通道隔离，连模型提供方 Anthropic 与云底座运营方 AWS 自身也无法读取任何提示词、输出结果、上传附件及所谓“上下文尾气（context exhaust）”。",
+        "正面迎战开源权重私有化浪潮：此前严苛合规客户若想将模型锁进内网机房往往只能转向开源权重模型，AWS 指出正是 Nitro v7 的零接触加密担保促使 Anthropic 首次放行核心闭源权重进入客户本地机房。"
+      ],
+      "action_snippet": "",
+      "source_platform": "TechCrunch / AWS re:Invent",
+      "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "metric_badge": "AI Factories 本地部署 · Nitro v7"
+    },
+    {
       "id": "ai-20261130-09",
       "date": "2026-11-30",
       "channel": "INTEL",
@@ -2998,6 +3112,29 @@
       "action_snippet": "export CLAUDE_CODE_DISABLE_DEFERRED_TOOL_RESUME=1",
       "source_platform": "GitHub Releases",
       "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328"
+    },
+    {
+      "id": "ai-20261202-12",
+      "date": "2026-12-01",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "SpaceXSI / Grok Build (原 Cursor)",
+      "priority": 89,
+      "impact": "全体 Cursor 桌面与命令行用户、多智能体并行开发团队及 GitHub/Slack 集成维护者",
+      "title": "SpaceXSI 正式将 Cursor 更名整合为 Grok Build：脱离 VS Code 底层重写并行智能体视窗（响应提速 3 倍），12 月 7 日起切换 @Build",
+      "value_tag": "Agents 视窗重写提速 3 倍 · 兼容迁入",
+      "tldr": "继今年 8 月 SpaceX 完成收购后，旗下 SpaceXSI 正式将 AI 编码工具 Cursor 与终端套件统一整合更名为 Grok Build（桌面/网页版）及 Grok Build TUI，开启脱离 VS Code 内部架构重写的全新 Agents Window 公测，并提醒外部协作流自 12 月 7 日起改用 @Build 触发。",
+      "details": [
+        "底层解耦与百路并行公测：新版桌面端核心 Agents Window 彻底剥离对 VS Code 内部结构的依赖从零重写（现已开放公测），专为同时编排数十至数百个并行 Agent 设计，内存占用显著下降、界面响应提速 3 倍，超长对话切换近乎瞬时完成，且网页端同步换装同一底座。",
+        "多人共享空间与电脑操控：新增支持多人共享上下文协同攻关的 Multiplayer Projects、一键托管生成分享链接的 Apps、底层同源的 Agents SDK，以及本地与云端虚拟机双模 Computer Use（SSH 远程 Agent 现支持合盖断连后继续后台执行）。",
+        "终端版全面打通第三方生态：伴生终端工具 Grok Build TUI 完整保留 Anthropic、Google 及开源模型直连支持，支持子代理间直接通信互助、手机 App 远程遥控本机测试，并提供 /import-claude 导入配置及 /resume-claude、/resume-codex 无缝接续外部历史会话。",
+        "12 月 7 日外部触发词变更提醒：团队在 Slack、GitHub、Linear 与 Jira 等外部应用中呼叫机器人的标签将于 2026 年 12 月 7 日起由 @Cursor 切换为 @Build；原有调用 agent 的命令行脚本与 API 自动化保持兼容无需改动。"
+      ],
+      "action_snippet": "/import-claude",
+      "source_platform": "Grok / Cursor Official Forum",
+      "source_url": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
+      "metric_badge": "提速 3 倍 · 12.07 切换 @Build"
     },
     {
       "id": "ai-20261202-05",
@@ -4414,6 +4551,28 @@
       "source_url": "https://www.cs.cmu.edu/learn/"
     },
     {
+      "id": "ai-20261202-13",
+      "date": "2026-12-01",
+      "channel": "INTEL",
+      "type": "POLICY",
+      "status": "ACTIVE",
+      "vendor": "OpenRouter / Google / Anthropic",
+      "priority": 85,
+      "impact": "多模型路由网关接入方、API 选型负责人与大模型商业化市场观察者",
+      "title": "OpenRouter 官宣 2026 年度首次格局易主：平台单日 Google 模型总消费额正式反超 Anthropic 登顶全站第一",
+      "value_tag": "2026 首次反超 · 全站吸金榜首",
+      "tldr": "全球最大聚合推理网关之一 OpenRouter 官方发布里程碑数据确认，受 Gemini 4 Neon 等新旗舰强劲拉动，平台开发者在 Google 模型上的单日实际总支出于 2026 年内首次超越长期霸榜的 Anthropic，同时将 Google 推上全平台收入第一模型厂商宝座。",
+      "details": [
+        "真金白银口径首次逆转：不同于受免费模型刷量影响的单纯 Token 吞吐榜，OpenRouter 本次披露的是按美元实际结算的全站总消费额（total spend）——2026 年开年以来长期稳居编码付费头把交椅的 Anthropic 首次在单日营收维度被 Google 超越。",
+        "核心增长引擎：OpenRouter 在官方推文中直接点名推荐旗舰推理与编码底座 Gemini 4 Neon，结合同期 Gemini 4 Carbon 半价窗口冲量与多款编码 Agent 原生适配，推动商业付费流量快速向 Gemini 4 家族倾斜。",
+        "行业风向标意义：作为连接 Claude Code、OpenCode、Kilo 等数十款第三方开发工具的中立账单池，OpenRouter 付费榜首易主表明在高端编码与长上下文 Agent 预算争夺战中，Google 已形成对 Claude 5.5 系列的实质分流。"
+      ],
+      "action_snippet": "",
+      "source_platform": "X (@OpenRouter)",
+      "source_url": "https://x.com/OpenRouter/status/2127441848339988867",
+      "metric_badge": "2026 年内首超 Anthropic"
+    },
+    {
       "id": "ai-20261129-17",
       "date": "2026-11-29",
       "channel": "RADAR",
@@ -4736,6 +4895,28 @@
       "action_snippet": "",
       "source_platform": "9to5Google",
       "source_url": "https://9to5google.com/2026/11/18/google-ai-ultra-youtube-premium-family/"
+    },
+    {
+      "id": "ai-20261202-14",
+      "date": "2026-12-02",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "Anthropic",
+      "priority": 83,
+      "impact": "Claude Code 终端编码用户、企业自建网关管理员与 Windows ARM 开发者",
+      "title": "Claude Code 连发 v2.1.333 与 v2.1.334：支持多级目录 REVIEW.md 审查规范、超 25 模型检索框、Windows ARM 桌面端与缓存分级计价",
+      "value_tag": "目录级审查规范 · 修复多项丢提交坑",
+      "tldr": "Anthropic 连续推送 Claude Code v2.1.333 与 v2.1.334 更新，为本地代码审查引入仓库根级与父级目录 REVIEW.md 规则继承，新增多模型快速搜索框、自动压缩窗口可视化调参与 Windows ARM 桌面模式，并补齐 5 分钟/1 小时缓存写入独立计价配置。",
+      "details": [
+        "代码审查与交互效率升级：/code-review 命令现自动读取默认分支根目录及变更文件上级目录中的 REVIEW.md 团队审查规范；当接入模型超过 25 个时 /model 自动启用名称与 ID 搜索框；/config 面板新增 Auto-compact window 行以直观查看并调整自动上下文压缩阈值，Windows ARM 设备正式支持 /desktop 与 claude --desktop。",
+        "网关计价与预检增强：在 modelPricing 与企业网关 pricing.overrides 中新增 cacheWrite5m（5 分钟缓存写入）、cacheWrite1h（1 小时缓存写入）及 Haiku 5.5 专属 longPrompt 计价字段；新增 claude gateway --config <file> --check config 离线校验配置合法性。",
+        "关键稳定性与防丢代码修复：修复恢复未变更 Git worktree 时意外丢弃分支独有未推送 commit 的高危缺陷、修复跨仓库或非 main 默认分支裸仓库下 worktree 起点错乱问题、修复输出触及最大 Token 上限却未吐字时误触发上下文压缩或假性报“Prompt is too long”的问题，以及临时 HTTP 400 后 mTLS 客户端证书失效问题。"
+      ],
+      "action_snippet": "claude --desktop",
+      "source_platform": "GitHub Releases (anthropics/claude-code)",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "metric_badge": "v2.1.334 · 目录级 REVIEW.md"
     },
     {
       "id": "ai-20261120-17",
