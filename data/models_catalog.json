@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T15:05:56.558897+00:00",
+  "updated_at": "2026-12-03T15:12:18.976827+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -113,7 +113,7 @@
       "vendor": "DeepSeek",
       "created_at": "2026-09-10T06:21:25+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.051,
+      "input_per_m": 0.0505,
       "output_per_m": 0.48,
       "is_free": false,
       "cache_read_per_m": 0.018,
@@ -143,11 +143,11 @@
       "vendor": "DeepSeek",
       "created_at": "2026-08-12T15:42:44+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.111,
-      "output_per_m": 4.3,
+      "input_per_m": 0.1485,
+      "output_per_m": 4.4,
       "is_free": false,
-      "cache_read_per_m": 0.097,
-      "max_completion_tokens": 943718,
+      "cache_read_per_m": 0.15,
+      "max_completion_tokens": 393216,
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro."
@@ -158,7 +158,7 @@
       "vendor": "DeepSeek",
       "created_at": "2026-07-31T06:21:48+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.0456,
+      "input_per_m": 0.045,
       "output_per_m": 0.27,
       "is_free": false,
       "cache_read_per_m": 0.035,
@@ -256,21 +256,6 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at..."
-    },
-    {
-      "id": "google/gemma-4-31b-it:free",
-      "name": "Google: Gemma 4 31B (free)",
-      "vendor": "Google",
-      "created_at": "2026-04-02T16:48:06+00:00",
-      "context_length": 262144,
-      "input_per_m": 0.0,
-      "output_per_m": 0.0,
-      "is_free": true,
-      "cache_read_per_m": null,
-      "max_completion_tokens": 32768,
-      "supports_tools": true,
-      "expiration_date": null,
-      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function..."
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -573,6 +558,21 @@
       "description": "GPT-6.1 Terra Pro is the same underlying model as [GPT-6.1 Terra](https://openrouter.ai/openai/gpt-6.1-terra), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more..."
     },
     {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "vendor": "Particle AI",
+      "created_at": "2026-10-28T17:18:13+00:00",
+      "context_length": 1048576,
+      "input_per_m": 0.0,
+      "output_per_m": 0.0,
+      "is_free": true,
+      "cache_read_per_m": null,
+      "max_completion_tokens": 943718,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data..."
+    },
+    {
       "id": "qwen/qwen4-max",
       "name": "Qwen: Qwen4 Max",
       "vendor": "Qwen",
@@ -648,10 +648,10 @@
       "description": "Qwen3.8 Flash is a multimodal reasoning model from Alibaba. It is suited for coding assistance, agentic workflows, visual understanding, document and codebase analysis, desktop interaction, chart analysis, and long-video analysis."
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
       "vendor": "Recursive",
-      "created_at": "2026-10-21T22:46:05+00:00",
+      "created_at": "2026-12-02T21:54:25+00:00",
       "context_length": 262144,
       "input_per_m": 0.0,
       "output_per_m": 0.0,
@@ -660,7 +660,7 @@
       "max_completion_tokens": 235929,
       "supports_tools": true,
       "expiration_date": null,
-      "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited..."
+      "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and..."
     },
     {
       "id": "scaledown/toolcall:free",
