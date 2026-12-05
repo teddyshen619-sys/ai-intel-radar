@@ -1,10 +1,10 @@
 # 教程更新线索
 
-采集时间 2026-12-05 12:31 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-12-05 13:57 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
 
-本轮部分来源降级 · GitHub · OpenHands/OpenHands（降级 · HTTPError: HTTP Error 403: rate limit exceeded）；GitHub · browser-use/browser-use（降级 · HTTPError: HTTP Error 403: rate limit exceeded）
+本轮部分来源降级 · Import AI（降级 · https://importai.substack.com/feed：HTTP Error 403: Forbidden）
 
 ## 地区、支付与订阅
 
@@ -30,8 +30,8 @@
 **[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功 · 无符合条件的条目
 
 
+- [\[Bug\] Fresh pip install openhands-ai is broken out of the box: import openhands.sdk crashes with No module named 'acp.helpers'](<https://github.com/OpenHands/OpenHands/issues/20315>) · GitHub · OpenHands/OpenHands · 2026-12-04 · 命中 install
 - [AsyncPostgresStore.setup() raises "Invalid index\_type for pgvector: flat" while PostgresStore.setup() works](<https://github.com/langchain-ai/langgraph/issues/10015>) · GitHub · langchain-ai/langgraph · 2026-12-04 · 命中 setup
-- [I quit big tech to build with AI](<https://drawsolve.com/blog/building-with-ai>) · Hacker News · 2026-12-04 · 命中 Author
 - [issue: built-in desktop / computer use exhausts the provider's per-request image limit within a few screenshots](<https://github.com/open-webui/open-webui/issues/35594>) · GitHub · open-webui/open-webui · 2026-12-03 · 命中 Installation
 
 编辑核查 · 核对各工具的安装命令、认证入口与 WSL 排障步骤；版本号变化本身不代表安装命令失效。
