@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:01:51.766803+00:00",
+  "updated_at": "2026-12-05T12:31:47.855681+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -18,6 +18,51 @@
       "description": "Claude Fable 5.2 is Anthropic's most capable model for the most demanding technical work, with gains over Fable 5.1 in coding, reasoning, and vision. In prerelease testing it completed otherwise-infeasible..."
     },
     {
+      "id": "anthropic/claude-mythos-5.2",
+      "name": "Anthropic: Claude Mythos 5.2",
+      "vendor": "Anthropic",
+      "created_at": "2026-11-09T01:56:55+00:00",
+      "context_length": 1000000,
+      "input_per_m": 8.0,
+      "output_per_m": 40.0,
+      "is_free": false,
+      "cache_read_per_m": 0.2,
+      "max_completion_tokens": 128000,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity..."
+    },
+    {
+      "id": "anthropic/claude-mythos-5",
+      "name": "Anthropic: Claude Mythos 5",
+      "vendor": "Anthropic",
+      "created_at": "2026-10-29T15:20:54+00:00",
+      "context_length": 1000000,
+      "input_per_m": 10.0,
+      "output_per_m": 50.0,
+      "is_free": false,
+      "cache_read_per_m": 1.0,
+      "max_completion_tokens": 128000,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity..."
+    },
+    {
+      "id": "anthropic/claude-mythos-5.1",
+      "name": "Anthropic: Claude Mythos 5.1",
+      "vendor": "Anthropic",
+      "created_at": "2026-10-29T15:20:52+00:00",
+      "context_length": 1000000,
+      "input_per_m": 10.0,
+      "output_per_m": 50.0,
+      "is_free": false,
+      "cache_read_per_m": 0.25,
+      "max_completion_tokens": 128000,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity..."
+    },
+    {
       "id": "anthropic/claude-haiku-5.5",
       "name": "Anthropic: Claude Haiku 5.5",
       "vendor": "Anthropic",
@@ -31,51 +76,6 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "Claude Haiku 5.5 is Anthropic's small, fast model for high-volume, cost-sensitive work such as summarization, subagents, and browser use. It succeeds Claude Haiku 4.5 with stronger coding, computer use, and..."
-    },
-    {
-      "id": "anthropic/claude-sonnet-5.5",
-      "name": "Anthropic: Claude Sonnet 5.5",
-      "vendor": "Anthropic",
-      "created_at": "2026-09-28T18:04:46+00:00",
-      "context_length": 1000000,
-      "input_per_m": 2.0,
-      "output_per_m": 10.0,
-      "is_free": false,
-      "cache_read_per_m": 0.1,
-      "max_completion_tokens": 128000,
-      "supports_tools": true,
-      "expiration_date": null,
-      "description": "Claude Sonnet 5.5 is Anthropic's Sonnet-class model for well-scoped everyday work, succeeding Claude Sonnet 5 as a direct upgrade. It is especially strong at building features, fixing bugs, and producing..."
-    },
-    {
-      "id": "anthropic/claude-opus-5.5",
-      "name": "Anthropic: Claude Opus 5.5",
-      "vendor": "Anthropic",
-      "created_at": "2026-09-22T16:32:12+00:00",
-      "context_length": 1000000,
-      "input_per_m": 4.0,
-      "output_per_m": 20.0,
-      "is_free": false,
-      "cache_read_per_m": 0.2,
-      "max_completion_tokens": 128000,
-      "supports_tools": true,
-      "expiration_date": null,
-      "description": "Claude Opus 5.5 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5. It is particularly strong at multi-step changes in large codebases, code..."
-    },
-    {
-      "id": "anthropic/claude-fable-5.1",
-      "name": "Anthropic: Claude Fable 5.1",
-      "vendor": "Anthropic",
-      "created_at": "2026-09-01T18:03:58+00:00",
-      "context_length": 1000000,
-      "input_per_m": 10.0,
-      "output_per_m": 50.0,
-      "is_free": false,
-      "cache_read_per_m": 0.25,
-      "max_completion_tokens": 128000,
-      "supports_tools": true,
-      "expiration_date": null,
-      "description": "Claude Fable 5.1 improves on Claude Fable 5 across the board, with the biggest gains in agentic coding, long-running agentic workflows, and knowledge work: long code refactors, front-end and visual..."
     },
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -143,10 +143,10 @@
       "vendor": "DeepSeek",
       "created_at": "2026-08-12T15:42:44+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.2245,
+      "input_per_m": 0.1307,
       "output_per_m": 4.4,
       "is_free": false,
-      "cache_read_per_m": 0.22,
+      "cache_read_per_m": 0.13,
       "max_completion_tokens": 393216,
       "supports_tools": true,
       "expiration_date": null,
@@ -241,21 +241,6 @@
       "supports_tools": false,
       "expiration_date": null,
       "description": "Gemini Omni 1.1 Flash is Google's native multimodal video generation and editing model, the generally available successor to Gemini Omni Flash Preview. It is suited for text-to-video, image-to-video, first and..."
-    },
-    {
-      "id": "google/gemma-4-26b-a4b-it:free",
-      "name": "Google: Gemma 4 26B A4B  (free)",
-      "vendor": "Google",
-      "created_at": "2026-04-03T14:53:09+00:00",
-      "context_length": 262144,
-      "input_per_m": 0.0,
-      "output_per_m": 0.0,
-      "is_free": true,
-      "cache_read_per_m": null,
-      "max_completion_tokens": 32768,
-      "supports_tools": true,
-      "expiration_date": null,
-      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at..."
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -543,19 +528,19 @@
       "description": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suited..."
     },
     {
-      "id": "openai/gpt-6.1-terra-pro",
-      "name": "OpenAI: GPT-6.1 Terra Pro",
+      "id": "openai/gpt-5.6-cyber",
+      "name": "OpenAI: GPT-5.6 Cyber",
       "vendor": "OpenAI",
-      "created_at": "2026-10-26T18:15:56+00:00",
-      "context_length": 1050000,
-      "input_per_m": 1.0,
-      "output_per_m": 5.0,
+      "created_at": "2026-10-29T15:20:56+00:00",
+      "context_length": 400000,
+      "input_per_m": 12.5,
+      "output_per_m": 75.0,
       "is_free": false,
-      "cache_read_per_m": 0.05,
+      "cache_read_per_m": 1.25,
       "max_completion_tokens": 128000,
       "supports_tools": true,
       "expiration_date": null,
-      "description": "GPT-6.1 Terra Pro is the same underlying model as [GPT-6.1 Terra](https://openrouter.ai/openai/gpt-6.1-terra), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more..."
+      "description": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It accepts text and image input, produces text, supports reasoning, and..."
     },
     {
       "id": "particle-ai/particle-1:free",
@@ -571,6 +556,21 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data..."
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "vendor": "Qwen",
+      "created_at": "2026-12-04T02:21:08+00:00",
+      "context_length": 1048576,
+      "input_per_m": 0.06,
+      "output_per_m": 0.36,
+      "is_free": false,
+      "cache_read_per_m": 0.003,
+      "max_completion_tokens": 65536,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and..."
     },
     {
       "id": "qwen/qwen4-max",
@@ -633,21 +633,6 @@
       "description": "Qwen3.8 Max 0902 is an updated snapshot of Qwen3.8 Max from Alibaba's Qwen team. It is a 2.4-trillion-parameter mixture-of-experts model that accepts text, image, and video input and returns text,..."
     },
     {
-      "id": "qwen/qwen3.8-flash",
-      "name": "Qwen: Qwen3.8 Flash",
-      "vendor": "Qwen",
-      "created_at": "2026-08-26T19:37:40+00:00",
-      "context_length": 1000000,
-      "input_per_m": 0.15,
-      "output_per_m": 0.47,
-      "is_free": false,
-      "cache_read_per_m": 0.016,
-      "max_completion_tokens": 131072,
-      "supports_tools": true,
-      "expiration_date": null,
-      "description": "Qwen3.8 Flash is a multimodal reasoning model from Alibaba. It is suited for coding assistance, agentic workflows, visual understanding, document and codebase analysis, desktop interaction, chart analysis, and long-video analysis."
-    },
-    {
       "id": "recursive/flint-v1.1:free",
       "name": "Recursive: Flint 1.1 (free)",
       "vendor": "Recursive",
@@ -676,6 +661,21 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool..."
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "vendor": "Stealth",
+      "created_at": "2026-12-04T02:40:12+00:00",
+      "context_length": 1048576,
+      "input_per_m": 0.0,
+      "output_per_m": 0.0,
+      "is_free": true,
+      "cache_read_per_m": null,
+      "max_completion_tokens": 943718,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,..."
     }
   ]
 }

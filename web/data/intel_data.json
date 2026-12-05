@@ -1,120 +1,96 @@
 {
-  "updated_at": "2026-12-03T00:05:10+08:00",
+  "updated_at": "2026-12-05T20:38:01+08:00",
   "items": [
     {
-      "id": "ai-20261202-01",
-      "date": "2026-12-02",
+      "id": "ai-20261205-01",
+      "date": "2026-12-05",
+      "channel": "INTEL",
+      "type": "POLICY",
+      "status": "URGENT",
+      "vendor": "美国政府 / 九大科技与 AI 巨头",
+      "priority": 97,
+      "impact": "全球金融政企 CISO、基础设施密码学团队、CA 证书与操作系统维护者",
+      "title": "美政府携九大科技与 AI 巨头罕见同发后量子加密最高迁移警报：敦促立即升级关键系统，OpenAI 首席科学家辟谣“并未证明 P=BQP”",
+      "value_tag": "九巨头联合声明 · 国家级密码迁移",
+      "tldr": "继前沿实验室向美国政府私下通报涉现行加密算法的最新研究进展后，美国国安局（NSA）、CISA 与白宫联合要求关键系统“立即加速”迁往 NIST 后量子密码标准，OpenAI、Anthropic、Google、Apple、Microsoft 等九大巨头同步联合背书；针对外网疯传的“AI 已证 P=BQP 并攻破椭圆曲线”流言，OpenAI 首席研究官 Mark Chen 于 12 月 5 日公开辟谣。",
+      "details": [
+        "国家级通报与九巨头罕见联署：美国 NSA、CISA 与白宫证实已收到多家前沿 AI 实验室关于现行密码学研究的私密披露，虽评估当前尚不构成“即时且广泛的现实威胁”，但要求国家安全与关键基础设施立即加速切换至 CNSA 2.0 及 NIST 后量子密码（PQC）标准（淘汰低于 AES-256 与 SHA-384/512 的通用配置）；Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 与 Oracle 九家巨头同日刊发一字不差的联合声明全力推进全网迁移。",
+        "独立于此前格密码论文的“后 AI 加密”警示：Cloudflare CEO Matthew Prince 透露，本次警报与几天前 Anthropic 公开的模格理论论文并非同一事件，并提议将这场升级改称为“后 AI（post-AI）密码迁移”；目前经由 Cloudflare 网络的人类流量已有 73% 启用后量子加密，但硬件固化根证书与老旧终端替换仍是硬骨头。",
+        "OpenAI 首席研究官亲自辟谣（12 月 5 日）：针对社交平台热传“OpenAI 已证明 P=BQP 或彻底攻破 256 位椭圆曲线离散对数”的传闻，OpenAI 首席研究官 Mark Chen（@markchen90）发文明确澄清“OpenAI 并未证明 P=BQP”，呼吁社区切勿让夸大传闻掩盖政府关于关键系统尽快升级后量子加密的严肃指引。"
+      ],
+      "action_snippet": "",
+      "source_platform": "Anthropic / OpenAI (@markchen90)",
+      "source_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "metric_badge": "九大巨头联署 · 辟谣 P=BQP",
+      "story": [
+        {
+          "heading": "极其罕见的政企同框：为什么九大竞争对手同日发出同一段声明",
+          "paragraphs": [
+            "在商业竞争白热化的 2026 年末，能让 OpenAI、Anthropic、Google、Meta、Apple、Microsoft、Amazon、Oracle 与 Cloudflare 九家巨头放下门户之见，在各自官网一字不差地同步贴出同一份安全声明，本身就释放了极不寻常的信号。触发这一动作的直接导火索，是多家前沿 AI 实验室近期向美国政府闭门提交了关于现行公钥密码体系的最新内部测试结果。",
+            "随后，美国国家安全局（NSA）、网络安全和基础设施安全局（CISA）与白宫发布联合评估：经与上述科技企业会商，目前超级智能演进尚不对现网加密构成迫在眉睫的大面积破解威胁，但能力演进斜率要求政企必须立刻行动，全面落实现有 NIST 后量子密码标准（ML-KEM 与 ML-DSA 等），并将对称加密与哈希基线拉齐至 AES-256 与 SHA-384/512 以上。"
+          ]
+        },
+        {
+          "heading": "“后量子”变身“后 AI”：与格密码论文无关，直指经典数学死角",
+          "paragraphs": [
+            "由于时间点紧挨着周初 Anthropic 发布的模格准多项式量子算法论文，外界起初普遍猜测两者系同一回事。但参与联合声明的 Cloudflare CEO Matthew Prince 公开澄清：本次国家级迁移督促与那篇格密码论文完全无关，甚至直言把这场升级称为“后 AI 加密迁移”比“后量子”更贴切——因为真正以超预期速度啃食数论与代数难题的并非远在天边的容错量子计算机，而是正在快速迭代的前沿推理模型。",
+            "密码学社区普遍将关注焦点投向传统 RSA 与广泛部署的 256 位椭圆曲线（ECC）实现细节。尽管 Cloudflare 披露其边缘网络承载的人类访问流量已有 73% 完成混合后量子握手改造，但对于内嵌硬件信任根的物联网设备、金融清结算专网与政企内网而言，证书链、操作系统与底层密码库的全栈替换往往以年为单位计，这正是监管层选择在真正破局发生前提前吹哨的原因。"
+          ]
+        },
+        {
+          "heading": "流言失控与官方降温：Mark Chen 出面否认“已证 P=BQP”",
+          "paragraphs": [
+            "由于官方通报刻意隐去了受影响的具体算法细节，X 与 Hacker News 上迅速掀起竞猜狂潮，甚至传出“前沿模型已找到椭圆曲线离散对数经典多项式解法”乃至“OpenAI 已向情报界通报证明 P=BQP（即经典计算机可高效模拟一切量子计算）”的惊悚流言。",
+            "北京时间 12 月 5 日，OpenAI 首席研究官 Mark Chen 亲自下场灭火，斩钉截铁地声明“OpenAI 没有证明 P=BQP”，并强调负责任的私密通报机制正在各实验室与政府间正常运转，呼吁工程界把注意力放回盘点遗留加密资产、推进关键系统后量子升级这一务实主线上。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-20261205-02",
+      "date": "2026-12-04",
       "channel": "INTEL",
       "type": "MODEL",
       "status": "URGENT",
-      "vendor": "Amazon / AWS",
-      "priority": 97,
-      "impact": "开源大模型部署团队、企业级编码 Agent 架构师与 AWS Bedrock 用户",
-      "title": "Amazon 在 re:Invent 发布万亿级开源权重编码模型 Amazon Ergo（1.1T MoE / 55B 激活）：1M 上下文登顶美系开源榜，Bedrock 定价 $1/$3",
-      "value_tag": "1.1T 开源权重 · $1/$3 低价",
-      "tldr": "亚马逊前沿模型研究团队（Amazon FMR）正式开源 1.1 万亿总参数、550 亿激活参数的 MoE 编码与智能体底座 Amazon Ergo，支持 1M 上下文与最高 128K 输出，DeepSWE 达 74.2%，并在 Bedrock 提供零数据留存托管与 $0.03/百万缓存读取。",
-      "details": [
-        "架构与开源规格：采用 1.1T 总参数、单 Token 激活 55B 参数的混合专家（MoE）架构，支持 1,048,576（1M）输入上下文与 131,072（128K）最大输出；以允许商用、微调与再分发的 Amazon Ergo Open-Weights License 在 Hugging Face 同步放出 MXFP4（626GB）、MXFP8（1.17TB）与 BF16（2.22TB）三套权重，首日原生适配 SGLang 与 vLLM。",
-        "编码与长程基准表现：DeepSWE pass@1 取得 74.2%，Terminal-Bench 4.0 达 46.2%，FrontierSWE v2 达 31.5%，内部工程基准 FMR-Bench AI SWE 跑出 65.4%（高于 Kimi K3.1 Pro 的 58.6% 与 GLM 5.3 的 44.3%）；第三方 Artificial Analysis 智能指数评定为 38 分，居美国开源权重模型首位、全球开源榜次席。",
-        "云端定价与极速推理：Amazon Bedrock 基于 Trainium3 实例提供零数据留存与 AWS Nitro 零运维人员访问保障，定价为每百万 Token 输入 $1.00、缓存读取 $0.03、输出 $3.00，常规输出吞吐超 400 tok/s；搭配专用 SRAM 加速芯片的限量预览 Turbo 模式最高可达 2,200 tok/s。",
-        "开发工具链即插即用：支持通过 Bedrock 跨区端点直接接入 Claude Code、Codex、OpenCode 与 Kiro 等主流终端编码代理，也可在 SageMaker AI 中开展私有代码库微调。"
-      ],
-      "action_snippet": "huggingface-cli download Amazon-FMR/Ergo",
-      "source_platform": "Hugging Face / Amazon FMR",
-      "source_url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "metric_badge": "1.1T/A55B · DeepSWE 74.2%",
-      "story": [
-        {
-          "heading": "亚马逊罕见杀入前沿开源战局：补齐美系万亿级 MoE 工程底座",
-          "paragraphs": [
-            "在 AWS re:Invent 2026 大会第四日，亚马逊前沿模型研究团队（Amazon FMR）出人意料地投下重磅炸弹——正式发布并开源 1.1 万亿总参数、550 亿激活参数的旗舰编码与智能体基础模型 Amazon Ergo，亚马逊创始人杰夫·贝索斯亦亲自发文站台。过去半年间，全球高参数开源权重榜单长期由国产万亿级模型主导，而美国头部闭源实验室大多仅开放中小型轻量权重。Ergo 的登场直接将美系可商用开源底座拉回万亿级 MoE 与百万上下文赛道。",
-            "第三方评测机构 Artificial Analysis 第一时间给出的独立跑分显示，Amazon Ergo 在综合智能指数上拿到 38 分，领先 Inkling 2 Small 达 7 分，一举拿下美国开源权重模型第一名，在全球开源阵营中仅次于榜首 Kimi K3.1 Pro，整体推理水平已追平中等推理档位的闭源模型 GPT-6.1 Terra。"
-          ]
-        },
-        {
-          "heading": "专为长程软件工程打磨：626GB 量化包首日跑通 vLLM 与 SGLang",
-          "paragraphs": [
-            "不同于兼顾闲聊与多模态的通用底座，Ergo 将算力预算高度集中于纯文本软件工程、终端工具操作与跨小时级多步 Agent 编排。在公开基准 DeepSWE（pass@1 74.2%）与 Terminal-Bench 4.0（46.2%）之外，其在亚马逊内部模拟超长周期真实仓库演进的 FMR-Bench Ultra Long Horizon 测试中拿到 20.5%，显著拉开与同类开源权重的差距。",
-            "为了降低企业私有化落地门槛，Amazon FMR 在 Hugging Face 一次性上传了 BF16（2.22TB）、MXFP8（1.17TB）以及压缩至 626GB 的 MXFP4 官方量化权重，允许自由商用、修改与二次分发，并在发布当天向 vLLM 与 SGLang 提交了完整推理配方，单台 8 卡高端企业服务器即可在完全断网的内网环境拉起满血服务。"
-          ]
-        },
-        {
-          "heading": "软硬一体亮剑：$0.03 缓存价与 2200 tok/s 极速模式直击 Agent 痛点",
-          "paragraphs": [
-            "在自建部署之外，亚马逊同步把 Ergo 变成了展示自研芯片实力的标杆样板。依托 AWS Trainium3 集群，Bedrock 上的托管版不仅默认启用零数据留存与 AWS Nitro 硬件隔离，还将每百万 Token 缓存读取单价压低至 $0.03（仅为 $1.00 标准输入价的 3%），精准迎合编码 Agent 反复重发长前缀的高频场景。",
-            "更受基础设施圈关注的是同步开启受邀预览的 Trainium3SR Turbo 模式：通过将模型生成热路径直接贴近大容量 SRAM 芯片，Ergo 的单路输出吞吐从常规的 400+ tok/s 暴涨至 2,200 tok/s 以上。对于需要并发跑数十轮编译验证与自动修补循环的企业研发流水线而言，等待延迟被压缩到了秒级。"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ai-20261202-09",
-      "date": "2026-12-02",
-      "channel": "INTEL",
-      "type": "PRODUCT",
-      "status": "URGENT",
-      "vendor": "OpenAI",
+      "vendor": "Alibaba Qwen (阿里千问)",
       "priority": 96,
-      "impact": "全球 ChatGPT Plus / 商业版订阅用户与自动化个人代理工作流使用者",
-      "title": "OpenAI 将主动型个人助理 Dots 下放至全球 $20/月 ChatGPT Plus（门槛直降 $80/月）：首发登陆欧洲，接入 1Password 与四大卡组织钱包",
-      "value_tag": "门槛直降 $80/月 · Plus 免费享",
-      "tldr": "OpenAI 宣布将原属高阶订阅专属的主动型常驻云端助理 Dots 免费扩容至全球 $20/月 ChatGPT Plus 与全系商业席位（企业版默认开启），同步首次向欧盟、英国及瑞士开放，并新增 1Password 密码库填充与四大金融机构联建的 ChatGPT Wallet 代结账能力。",
+      "impact": "本地私有化部署极客、高并发多模态 Agent 团队与低成本长上下文 API 用户",
+      "title": "阿里千问开源首款 Qwen4 多模态底座 Qwen4-35B-A3B（Apache 2.0）：单 Token 仅激活 3B 原生跑通 1M 上下文，API 低至 $0.06/$0.36",
+      "value_tag": "Apache 2.0 开源 · $0.06/M 地板价",
+      "tldr": "阿里千问正式以 Apache 2.0 协议开源新一代混合注意力多模态 MoE 模型 Qwen4-35B-A3B，单 Token 仅激活约 3B~3.8B 参数即支持文本、图像与视频输入及原生 1M 上下文，首日打通 llama.cpp、vLLM、SGLang 与 MLX，OpenRouter 定价仅 $0.06/$0.36。",
       "details": [
-        "订阅下放与欧洲破冰：自 12 月 2 日起，Dots 正式向全球 ChatGPT Plus（$20/月，较此前 Pro 门槛直降 $80/月）、Pro、Business Standard 与 Business Premium 全量开放，并在 ChatGPT Enterprise 工作区默认启用；同时结束合规等待，正式登陆欧洲经济区（EEA）、英国与瑞士。",
-        "1Password 登录与隐号代付：经用户逐笔确认授权后，运行在云端电脑上的 Dot 可直接调用个人 1Password 保险库或 ChatGPT 密码管理器自动登录目标网站，并通过联手 American Express、Chase、Mastercard 与 Visa 打造的 ChatGPT Wallet 完成结账（真实卡号对 Dot 与商户双向屏蔽，钱包功能首批面向美区 Plus 与 Pro 开放）。",
-        "全天候主动巡检场景：支持跨 Google、Microsoft 与 iCloud 邮箱日历及逾 10,000 款插件（含 Slack、Linear、Figma、HubSpot、Atlassian、OpenTable、Instacart、DoorDash 等）后台盯盘，自动捕捉账单暗涨、商品降价退差价、排期冲突与代码发版隐患并生成每日晨报。",
-        "多端触达与隐私中心：现支持在 ChatGPT、Slack、Apple CarPlay 车载通话及 Pro 专属 iMessage/RCS 短信中随时呼出，即将为每个 Dot 分配独立电子邮箱（支持转发报价单或抄送排期邮件）并切入实时会议纪要；同步上线 Dots Privacy Center 与新版移动端快捷底栏。"
+        "混合线性注意力与极小缓存开销：全网共 40 层，按 10 组“3 层 Gated DeltaNet 线性注意力 + 1 层 Qwen 稀疏注意力”交替堆叠，配 256 路由专家（每次激活 8 路由 + 1 共享专家，主干 35B / 激活约 3B~3.8B），外挂 20B 逐层 N-gram 词表嵌入与 2B 多词元预测（MTP）草稿头，在大幅压缩 KV Cache 显存的同时实现原生 1,048,576（1M）上下文。",
+        "原生图文视频多模态与四档思考开关：原生支持文本、图像与视频混合输入并强化长程知识办公、前端视觉编码及 3D/游戏工具调用能力；支持在推理时按需切换 xhigh、high、low 与 off 四档 reasoning_effort 思考深度以精控 Token 消耗。",
+        "首日全生态量化包齐备：以 Apache 2.0 商用友好协议在 Hugging Face 一次性放出 BF16、FP8、OMLX 与含 MTP 加速器的 GGUF 量化权重，发布当天即获 transformers、llama.cpp、vLLM、SGLang、MLX 与 TRL 零日原生支持。",
+        "地板级线上 API 定价：OpenRouter 已同步上线 qwen/qwen4-35b-a3b，每百万 Token 输入仅 $0.06、缓存读取低至 $0.003、输出 $0.36（同代闭源旗舰 qwen/qwen4-max 定价为输入 $1.425 / 缓存 $0.07125 / 输出 $4.275）。"
       ],
-      "action_snippet": "",
-      "source_platform": "OpenAI Official Blog",
-      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-      "metric_badge": "下放 $20 Plus · 接入 1Password",
+      "action_snippet": "huggingface-cli download Qwen/Qwen4-35B-A3B",
+      "source_platform": "Hugging Face / Alibaba Qwen",
+      "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "metric_badge": "35B/A3B · 1M 上下文 · $0.06/M",
       "story": [
         {
-          "heading": "从百元高阶尝鲜到全民标配：$20 档位正式跨入全天候后台代理时代",
+          "heading": "正式揭幕 Qwen4 开源世代：用 3B 激活算力撬动百万级原生多模态窗口",
           "paragraphs": [
-            "今年 9 月 OpenAI 初次推出主动型个人助理 Dots 时，高昂的订阅门槛曾将其限制在少数重度专业用户手中。北京时间 12 月 2 日深夜，OpenAI 正式宣布将 Dots 全面下放至全球 $20/月的 ChatGPT Plus 标准订阅及全部商业版席位，相当于把使用门槛一次性砍低了每月 $80，并在此前因数据监管暂缓的欧洲经济区（EEA）、英国与瑞士同步开闸。",
-            "不同于“你问一句、它答一句”的传统聊天框，每个用户的 Dot 都拥有独立的云端计算环境与长期记忆，能够在用户合上电脑后持续监控邮箱收据、日历变动、Slack 频道与外部网页——例如发现几周前网购的电视降价 $300 后自动核对价保条款并起草退差申请，或在团队发版前巡检 Linear 工单与测试流提前揪出阻塞性缺陷。"
+            "继此前在 Qwen3.8-Flash-Next 上小试牛刀验证新架构后，阿里千问团队于 12 月 4 日正式拉开了 Qwen4 开源家族的序幕——以无附加限制的 Apache 2.0 许可证发布首款生产级多模态混合专家模型 Qwen4-35B-A3B，并与 Hugging Face 团队联手完成了从苹果 Mac 端 MLX、个人显卡 llama.cpp 到数据中心 vLLM 与 SGLang 的首日全满贯适配。",
+            "在本地大模型玩家最敏感的显存账本上，Qwen4-35B-A3B 交出了一份极具巧思的答卷：模型将 40 层解码器拆分为十组循环，每组用三层无需膨胀历史 KV 缓存的 Gated DeltaNet 线性注意力搭配一层精准检索全局细节的 Qwen 稀疏注意力，从而让单 Token 仅消耗约 30 亿至 38 亿激活参数的轻量底座稳稳撑起了百万 Token 原生上下文与图文视频多模态理解。"
           ]
         },
         {
-          "heading": "打通最后两道真机卡点：1Password 授权填充与四大卡组织隐私钱包",
+          "heading": "把参数花在“免费查表”上：20B N-gram 嵌入与内建 MTP 投机解码",
           "paragraphs": [
-            "过去一年间，通用浏览器 Agent 在真实生活与办公场景中最常撞上的两堵墙便是“账号登录态”与“收银台付款”。此次更新中，OpenAI 直接引入个人 1Password 密码库与内置密码管理器支持，允许云端电脑在获得用户明确授权后安全填入站点凭证，彻底告别繁琐的手动接管扫码。",
-            "在支付闭环上，OpenAI 联合美国运通（American Express）、摩根大通大通银行（Chase）、万事达（Mastercard）与 Visa 四大支付巨头推出美区先行的 ChatGPT Wallet：每笔订单仍须本人审阅点击放行，但底层通过令牌化隔离确保无论是执行操作的 AI 代理还是收款商户都无法窥见用户的真实银行卡号。"
+            "细看 Hugging Face 技术卡片可以发现，除了 35B 主干网络外，该模型还额外携带了约 20B 的 N-gram 嵌入参数（含千万级二元与三元词组特征）。由于这类查找表参数在推理时只做稀疏索引而不参与稠密矩阵乘加，模型在不增加显卡算力负担的前提下显著提升了专业术语、代码语法与多语言常识保真度。",
+            "此外，官方在 GGUF 与 OMLX 端侧量化包中直接附带了训练期协同优化的 2B 多词元预测（MTP）草稿头，开启后无需外挂独立小模型即可在单卡消费级硬件或高配 MacBook 上跑出翻倍的投机解码吐字速度，并允许开发者通过 xhigh、high、low、off 四档开关在秒回指令与深度长考之间自由切换。"
           ]
         },
         {
-          "heading": "迈向独立数字同事：即将拥有专属邮箱并直接列席实时会议",
+          "heading": "线上托管卷穿地板价：百万输入 6 美分、缓存读取仅 0.3 美分",
           "paragraphs": [
-            "除了移动客户端改版支持将常用功能与后台运行看板直接钉在底栏外，OpenAI 还预告了下一阶段的交互形态演进：每个 Dot 即将获得专属电子邮箱地址，用户只需在多人外部邮件往来中顺手抄送（CC）自己的 Dot，即可让其自动协调各方空档或横向比对供应商报价单。",
-            "与此同时，针对企业与高频协作人群，OpenAI 正在内测让 Dot 直接列席实时音视频会议——在不打断讨论的前提下私聊回答背景追问、即时提示潜在风险，并在会议尚未结束时就提前在后台拉起后续跟进任务。"
+            "极致的架构稀疏度很快直接反映到了云端 API 价格牌上。根据 OpenRouter 最新同步的实时目录，qwen/qwen4-35b-a3b 的标准输入单价仅为 $0.06/百万 Token，输出 $0.36/百万 Token，而长程 Agent 最看重的提示词缓存读取单价更是被打到了惊人的 $0.003/百万 Token（即每读一亿缓存 Token 仅需 3 美分）。",
+            "对于需要全天候挂机盯盘文档库、解析长视频帧序列或并发跑海量分支试验的工程团队而言，这一档位提供了介于百亿级端侧小模型与昂贵闭源旗舰（如同系列定位超大规模稀疏智能体的 Qwen4-Max）之间的黄金性价比支点。"
           ]
         }
       ]
-    },
-    {
-      "id": "ai-20261202-03",
-      "date": "2026-12-02",
-      "channel": "RADAR",
-      "type": "DEAL",
-      "status": "URGENT",
-      "vendor": "OpenAI / AWS",
-      "priority": 93,
-      "impact": "金融、能源、医疗等关键行业安全团队与 AWS Bedrock 企业架构师",
-      "title": "OpenAI 联手 AWS 将红蓝对抗模型搬上 Bedrock：面向关键行业发放 $2,500 万安全补贴（单企可领 $5 万额度）",
-      "value_tag": "单企补 $50,000 · 限期申领",
-      "tldr": "OpenAI 与 AWS 在 re:Invent 宣布深化企业安全合作，将 Daybreak 红蓝对抗模型（GPT-6 Cyber 等）及托管 Agent 预览版引入 Amazon Bedrock，并由 OpenAI 出资提供总额最高 $2,500 万的专项算力补贴，符合条件的关键服务企业最高可领 $50,000。",
-      "details": [
-        "专项额度补贴细则：OpenAI 出资设立总额最高 $2,500 万的 AWS 安全专项抵扣金，面向关键服务行业（essential services industries）的合格 AWS 企业客户开放申请，单家企业可获 $50,000 额度用于调用 Bedrock 上的合格 Daybreak 模型，额度有效期至 2027 年 3 月 31 日。",
-        "红蓝双线专用模型：获批客户现可在 Bedrock 通过 Daybreak Red 调用 GPT-6 Cyber 开展渗透测试与可利用漏洞挖掘，通过 Daybreak Blue 调用 GPT-6 Sol 与 GPT-6 Luna 验证防御策略（摩根大通安全团队已率先投产试用）；Token 效率更高的 GPT-6.2 Cyber 亦即将登陆 Bedrock。",
-        "结合真实云环境排优：方案打通 AWS Continuum 代码漏洞态势感知与 Daybreak，自动结合 VPC 网络可达性与 IAM 权限证据区分“暴露在公网核心库前的高危漏洞”与“隔离测试环境不可达漏洞”，并在上线前验证补丁。",
-        "开发套件同步扩容：Amazon Bedrock Managed Agents for OpenAI 同步开启公开预览以支撑跨长周期上下文任务，企业亦可在 Bedrock 内直接运行 Astra 系列模型与 Codex。"
-      ],
-      "action_snippet": "",
-      "source_platform": "OpenAI Official Blog",
-      "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "metric_badge": "$2,500 万总额 · 单企 $5 万"
     },
     {
       "id": "ai-20261122-01",
@@ -513,6 +489,52 @@
       ]
     },
     {
+      "id": "ai-20261202-01",
+      "date": "2026-12-02",
+      "channel": "INTEL",
+      "type": "MODEL",
+      "status": "ACTIVE",
+      "vendor": "Amazon / AWS",
+      "priority": 97,
+      "impact": "开源大模型部署团队、企业级编码 Agent 架构师与 AWS Bedrock 用户",
+      "title": "Amazon 在 re:Invent 发布万亿级开源权重编码模型 Amazon Ergo（1.1T MoE / 55B 激活）：1M 上下文登顶美系开源榜，Bedrock 定价 $1/$3",
+      "value_tag": "1.1T 开源权重 · $1/$3 低价",
+      "tldr": "亚马逊前沿模型研究团队（Amazon FMR）正式开源 1.1 万亿总参数、550 亿激活参数的 MoE 编码与智能体底座 Amazon Ergo，支持 1M 上下文与最高 128K 输出，DeepSWE 达 74.2%，并在 Bedrock 提供零数据留存托管与 $0.03/百万缓存读取。",
+      "details": [
+        "架构与开源规格：采用 1.1T 总参数、单 Token 激活 55B 参数的混合专家（MoE）架构，支持 1,048,576（1M）输入上下文与 131,072（128K）最大输出；以允许商用、微调与再分发的 Amazon Ergo Open-Weights License 在 Hugging Face 同步放出 MXFP4（626GB）、MXFP8（1.17TB）与 BF16（2.22TB）三套权重，首日原生适配 SGLang 与 vLLM。",
+        "编码与长程基准表现：DeepSWE pass@1 取得 74.2%，Terminal-Bench 4.0 达 46.2%，FrontierSWE v2 达 31.5%，内部工程基准 FMR-Bench AI SWE 跑出 65.4%（高于 Kimi K3.1 Pro 的 58.6% 与 GLM 5.3 的 44.3%）；第三方 Artificial Analysis 智能指数评定为 38 分，居美国开源权重模型首位、全球开源榜次席。",
+        "云端定价与极速推理：Amazon Bedrock 基于 Trainium3 实例提供零数据留存与 AWS Nitro 零运维人员访问保障，定价为每百万 Token 输入 $1.00、缓存读取 $0.03、输出 $3.00，常规输出吞吐超 400 tok/s；搭配专用 SRAM 加速芯片的限量预览 Turbo 模式最高可达 2,200 tok/s。",
+        "开发工具链即插即用：支持通过 Bedrock 跨区端点直接接入 Claude Code、Codex、OpenCode 与 Kiro 等主流终端编码代理，也可在 SageMaker AI 中开展私有代码库微调。"
+      ],
+      "action_snippet": "huggingface-cli download Amazon-FMR/Ergo",
+      "source_platform": "Hugging Face / Amazon FMR",
+      "source_url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "metric_badge": "1.1T/A55B · DeepSWE 74.2%",
+      "story": [
+        {
+          "heading": "亚马逊罕见杀入前沿开源战局：补齐美系万亿级 MoE 工程底座",
+          "paragraphs": [
+            "在 AWS re:Invent 2026 大会第四日，亚马逊前沿模型研究团队（Amazon FMR）出人意料地投下重磅炸弹——正式发布并开源 1.1 万亿总参数、550 亿激活参数的旗舰编码与智能体基础模型 Amazon Ergo，亚马逊创始人杰夫·贝索斯亦亲自发文站台。过去半年间，全球高参数开源权重榜单长期由国产万亿级模型主导，而美国头部闭源实验室大多仅开放中小型轻量权重。Ergo 的登场直接将美系可商用开源底座拉回万亿级 MoE 与百万上下文赛道。",
+            "第三方评测机构 Artificial Analysis 第一时间给出的独立跑分显示，Amazon Ergo 在综合智能指数上拿到 38 分，领先 Inkling 2 Small 达 7 分，一举拿下美国开源权重模型第一名，在全球开源阵营中仅次于榜首 Kimi K3.1 Pro，整体推理水平已追平中等推理档位的闭源模型 GPT-6.1 Terra。"
+          ]
+        },
+        {
+          "heading": "专为长程软件工程打磨：626GB 量化包首日跑通 vLLM 与 SGLang",
+          "paragraphs": [
+            "不同于兼顾闲聊与多模态的通用底座，Ergo 将算力预算高度集中于纯文本软件工程、终端工具操作与跨小时级多步 Agent 编排。在公开基准 DeepSWE（pass@1 74.2%）与 Terminal-Bench 4.0（46.2%）之外，其在亚马逊内部模拟超长周期真实仓库演进的 FMR-Bench Ultra Long Horizon 测试中拿到 20.5%，显著拉开与同类开源权重的差距。",
+            "为了降低企业私有化落地门槛，Amazon FMR 在 Hugging Face 一次性上传了 BF16（2.22TB）、MXFP8（1.17TB）以及压缩至 626GB 的 MXFP4 官方量化权重，允许自由商用、修改与二次分发，并在发布当天向 vLLM 与 SGLang 提交了完整推理配方，单台 8 卡高端企业服务器即可在完全断网的内网环境拉起满血服务。"
+          ]
+        },
+        {
+          "heading": "软硬一体亮剑：$0.03 缓存价与 2200 tok/s 极速模式直击 Agent 痛点",
+          "paragraphs": [
+            "在自建部署之外，亚马逊同步把 Ergo 变成了展示自研芯片实力的标杆样板。依托 AWS Trainium3 集群，Bedrock 上的托管版不仅默认启用零数据留存与 AWS Nitro 硬件隔离，还将每百万 Token 缓存读取单价压低至 $0.03（仅为 $1.00 标准输入价的 3%），精准迎合编码 Agent 反复重发长前缀的高频场景。",
+            "更受基础设施圈关注的是同步开启受邀预览的 Trainium3SR Turbo 模式：通过将模型生成热路径直接贴近大容量 SRAM 芯片，Ergo 的单路输出吞吐从常规的 400+ tok/s 暴涨至 2,200 tok/s 以上。对于需要并发跑数十轮编译验证与自动修补循环的企业研发流水线而言，等待延迟被压缩到了秒级。"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ai-20261129-01",
       "date": "2026-11-29",
       "channel": "REVIEW",
@@ -737,6 +759,52 @@
           "paragraphs": [
             "这套“多代理头脑风暴 + 形式化机械验真”的组合拳在多条科学战线上交出了远超预期的成绩单：在激光驱动惯性约束核聚变燃料模拟上，新算法直接砍掉了 11.8 倍的计算开销，将所需纠错量子比特数从 5,650 个压减至 4,338 个；光敏分子模拟成本下降约 8 倍，药物研发核心靶点细胞色素 P450 酶模拟成本降低 2.5 倍；而在更底层的量子数学原语 arcsin 计算上，代理群甚至挖出了高达 290 倍的资源缩减方案。",
             "DeepMind 在博文中保持了清晰的科学克制：研究团队坦承这批数字属于严格的理论电路资源上界评估，距离在第一代容错量子计算机上直接点火运行仍有硬件代差。但通过将全套问题定义与经 Lean 验真的量子程序库悉数开源至 GitHub，这套范式无疑证明了一件事——凡是能够被形式化语言精确定义评判标准的硬核科学分支，都正在成为多智能体规模化接管的下一片沃土。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-20261202-09",
+      "date": "2026-12-02",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "OpenAI",
+      "priority": 96,
+      "impact": "全球 ChatGPT Plus / 商业版订阅用户与自动化个人代理工作流使用者",
+      "title": "OpenAI 将主动型个人助理 Dots 下放至全球 $20/月 ChatGPT Plus（门槛直降 $80/月）：首发登陆欧洲，接入 1Password 与四大卡组织钱包",
+      "value_tag": "门槛直降 $80/月 · Plus 免费享",
+      "tldr": "OpenAI 宣布将原属高阶订阅专属的主动型常驻云端助理 Dots 免费扩容至全球 $20/月 ChatGPT Plus 与全系商业席位（企业版默认开启），同步首次向欧盟、英国及瑞士开放，并新增 1Password 密码库填充与四大金融机构联建的 ChatGPT Wallet 代结账能力。",
+      "details": [
+        "订阅下放与欧洲破冰：自 12 月 2 日起，Dots 正式向全球 ChatGPT Plus（$20/月，较此前 Pro 门槛直降 $80/月）、Pro、Business Standard 与 Business Premium 全量开放，并在 ChatGPT Enterprise 工作区默认启用；同时结束合规等待，正式登陆欧洲经济区（EEA）、英国与瑞士。",
+        "1Password 登录与隐号代付：经用户逐笔确认授权后，运行在云端电脑上的 Dot 可直接调用个人 1Password 保险库或 ChatGPT 密码管理器自动登录目标网站，并通过联手 American Express、Chase、Mastercard 与 Visa 打造的 ChatGPT Wallet 完成结账（真实卡号对 Dot 与商户双向屏蔽，钱包功能首批面向美区 Plus 与 Pro 开放）。",
+        "全天候主动巡检场景：支持跨 Google、Microsoft 与 iCloud 邮箱日历及逾 10,000 款插件（含 Slack、Linear、Figma、HubSpot、Atlassian、OpenTable、Instacart、DoorDash 等）后台盯盘，自动捕捉账单暗涨、商品降价退差价、排期冲突与代码发版隐患并生成每日晨报。",
+        "多端触达与隐私中心：现支持在 ChatGPT、Slack、Apple CarPlay 车载通话及 Pro 专属 iMessage/RCS 短信中随时呼出，即将为每个 Dot 分配独立电子邮箱（支持转发报价单或抄送排期邮件）并切入实时会议纪要；同步上线 Dots Privacy Center 与新版移动端快捷底栏。"
+      ],
+      "action_snippet": "",
+      "source_platform": "OpenAI Official Blog",
+      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "metric_badge": "下放 $20 Plus · 接入 1Password",
+      "story": [
+        {
+          "heading": "从百元高阶尝鲜到全民标配：$20 档位正式跨入全天候后台代理时代",
+          "paragraphs": [
+            "今年 9 月 OpenAI 初次推出主动型个人助理 Dots 时，高昂的订阅门槛曾将其限制在少数重度专业用户手中。北京时间 12 月 2 日深夜，OpenAI 正式宣布将 Dots 全面下放至全球 $20/月的 ChatGPT Plus 标准订阅及全部商业版席位，相当于把使用门槛一次性砍低了每月 $80，并在此前因数据监管暂缓的欧洲经济区（EEA）、英国与瑞士同步开闸。",
+            "不同于“你问一句、它答一句”的传统聊天框，每个用户的 Dot 都拥有独立的云端计算环境与长期记忆，能够在用户合上电脑后持续监控邮箱收据、日历变动、Slack 频道与外部网页——例如发现几周前网购的电视降价 $300 后自动核对价保条款并起草退差申请，或在团队发版前巡检 Linear 工单与测试流提前揪出阻塞性缺陷。"
+          ]
+        },
+        {
+          "heading": "打通最后两道真机卡点：1Password 授权填充与四大卡组织隐私钱包",
+          "paragraphs": [
+            "过去一年间，通用浏览器 Agent 在真实生活与办公场景中最常撞上的两堵墙便是“账号登录态”与“收银台付款”。此次更新中，OpenAI 直接引入个人 1Password 密码库与内置密码管理器支持，允许云端电脑在获得用户明确授权后安全填入站点凭证，彻底告别繁琐的手动接管扫码。",
+            "在支付闭环上，OpenAI 联合美国运通（American Express）、摩根大通大通银行（Chase）、万事达（Mastercard）与 Visa 四大支付巨头推出美区先行的 ChatGPT Wallet：每笔订单仍须本人审阅点击放行，但底层通过令牌化隔离确保无论是执行操作的 AI 代理还是收款商户都无法窥见用户的真实银行卡号。"
+          ]
+        },
+        {
+          "heading": "迈向独立数字同事：即将拥有专属邮箱并直接列席实时会议",
+          "paragraphs": [
+            "除了移动客户端改版支持将常用功能与后台运行看板直接钉在底栏外，OpenAI 还预告了下一阶段的交互形态演进：每个 Dot 即将获得专属电子邮箱地址，用户只需在多人外部邮件往来中顺手抄送（CC）自己的 Dot，即可让其自动协调各方空档或横向比对供应商报价单。",
+            "与此同时，针对企业与高频协作人群，OpenAI 正在内测让 Dot 直接列席实时音视频会议——在不打断讨论的前提下私聊回答背景追问、即时提示潜在风险，并在会议尚未结束时就提前在后台拉起后续跟进任务。"
           ]
         }
       ]
@@ -1652,6 +1720,29 @@
       "source_url": "https://github.com/langgenius/dify/releases/tag/1.20.0"
     },
     {
+      "id": "ai-20261202-03",
+      "date": "2026-12-02",
+      "channel": "RADAR",
+      "type": "DEAL",
+      "status": "ACTIVE",
+      "vendor": "OpenAI / AWS",
+      "priority": 93,
+      "impact": "金融、能源、医疗等关键行业安全团队与 AWS Bedrock 企业架构师",
+      "title": "OpenAI 联手 AWS 将红蓝对抗模型搬上 Bedrock：面向关键行业发放 $2,500 万安全补贴（单企可领 $5 万额度）",
+      "value_tag": "单企补 $50,000 · 限期申领",
+      "tldr": "OpenAI 与 AWS 在 re:Invent 宣布深化企业安全合作，将 Daybreak 红蓝对抗模型（GPT-6 Cyber 等）及托管 Agent 预览版引入 Amazon Bedrock，并由 OpenAI 出资提供总额最高 $2,500 万的专项算力补贴，符合条件的关键服务企业最高可领 $50,000。",
+      "details": [
+        "专项额度补贴细则：OpenAI 出资设立总额最高 $2,500 万的 AWS 安全专项抵扣金，面向关键服务行业（essential services industries）的合格 AWS 企业客户开放申请，单家企业可获 $50,000 额度用于调用 Bedrock 上的合格 Daybreak 模型，额度有效期至 2027 年 3 月 31 日。",
+        "红蓝双线专用模型：获批客户现可在 Bedrock 通过 Daybreak Red 调用 GPT-6 Cyber 开展渗透测试与可利用漏洞挖掘，通过 Daybreak Blue 调用 GPT-6 Sol 与 GPT-6 Luna 验证防御策略（摩根大通安全团队已率先投产试用）；Token 效率更高的 GPT-6.2 Cyber 亦即将登陆 Bedrock。",
+        "结合真实云环境排优：方案打通 AWS Continuum 代码漏洞态势感知与 Daybreak，自动结合 VPC 网络可达性与 IAM 权限证据区分“暴露在公网核心库前的高危漏洞”与“隔离测试环境不可达漏洞”，并在上线前验证补丁。",
+        "开发套件同步扩容：Amazon Bedrock Managed Agents for OpenAI 同步开启公开预览以支撑跨长周期上下文任务，企业亦可在 Bedrock 内直接运行 Astra 系列模型与 Codex。"
+      ],
+      "action_snippet": "",
+      "source_platform": "OpenAI Official Blog",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "metric_badge": "$2,500 万总额 · 单企 $5 万"
+    },
+    {
       "id": "ai-20261130-08",
       "date": "2026-11-30",
       "channel": "REVIEW",
@@ -2070,6 +2161,28 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ai-20261205-03",
+      "date": "2026-12-03",
+      "channel": "INTEL",
+      "type": "POLICY",
+      "status": "ACTIVE",
+      "vendor": "DeepSeek",
+      "priority": 92,
+      "impact": "依赖开源权重私有化落地的企业技术负责人、安全审计团队与开源生态观察者",
+      "title": "DeepSeek 首次发布《AI 系统性风险管理政策》划定开源红线：设 L1~L3 三级裸模审查，触及前沿 L3 且无安全裕度将暂缓公开权重",
+      "value_tag": "首立开源闸门 · L1~L3 分级审查",
+      "tldr": "向来以 MIT 协议慷慨开源前沿权重著称的 DeepSeek 于 12 月 3 日正式公布 12 页《AI 系统性风险管理政策摘要》，首次为“公开下载权重”与“受控云端 API”建立双轨分级制度，明确规定达到前沿参考线（L3）的顶尖模型若未能证明内部安全裕度将不再直接放出权重。",
+      "details": [
+        "四大高危域与裸模去护栏测试：框架围绕网络攻击行动、生化核（CBRN）风险助推、有害操纵与 AI 失控四大领域逐项评级；所有拟开源权重候选模型一律剥离线上过滤护栏按“裸模型（bare model）”状态实测，以真实反映权重被第三方下载微调后的潜在风险。",
+        "L1~L3 三级放行硬门槛：低于现存最强开源同行者归入 L1 正常开源；介于最强开源与闭源前沿之间的 L2 须完成红线缓冲论证并经新建的至少 7 人“AI 科技伦理委员会”审批；达到或超越闭源前沿参考集的 L3 模型，除非红线分析在内部记录到明确安全裕度，否则严禁公开权重（仅限内部保留或通过 API 受控提供）。",
+        "开源路线风向信号：DeepSeek 强调该制度旨在管控发布风险而非放弃开源承诺，但这也意味着继此前自掏腰包聘请 Concordia AI 审计 V4 Pro 失控倾向后，其未来最顶级的旗舰底座存在仅发云端 API 或延后开放权重的现实可能。"
+      ],
+      "action_snippet": "",
+      "source_platform": "DeepSeek Policy Summary / Emergent",
+      "source_url": "https://emergent.sh/news/deepseek-risk-policy-may-block-open-weights",
+      "metric_badge": "L1~L3 分级 · L3 设开源红线"
     },
     {
       "id": "ai-20261129-19",
@@ -2737,6 +2850,28 @@
       "action_snippet": "",
       "source_platform": "GitHub Issues",
       "source_url": "https://github.com/open-webui/open-webui/issues/34646"
+    },
+    {
+      "id": "ai-20261205-04",
+      "date": "2026-12-03",
+      "channel": "RADAR",
+      "type": "HACK",
+      "status": "ACTIVE",
+      "vendor": "Google Gemini API",
+      "priority": 90,
+      "impact": "构建多步长会话 Agent、动态权限管控与按需挂载 MCP 工具集的后端开发者",
+      "title": "Gemini API 上线“会话中途动态指令”彻底根治改规则炸缓存顽疾：中途变更系统提示词与工具集仍 100% 保留前缀缓存",
+      "value_tag": "中途改工具不炸缓存 · 降本降延迟",
+      "tldr": "Google 在 Gemini Interactions API（v1beta）中推出会话中途更新系统指令与工具集预览功能，允许长程 Agent 在跑完数十轮后通过插入 system_input 步骤实时切换权限规则或增删可用工具，既享有最高系统指令优先级又完全不破坏此前已缓存的历史前缀。",
+      "details": [
+        "终结两难折中方案：此前长周期 Agent 若在中途修改顶层 system_instruction 或可用工具列表会立刻导致整段提示词缓存失效（被迫全量重算买单），而把新规则塞进普通 user 消息又会丧失系统级优先权并埋下提示词注入隐患。",
+        "system_input 原生增量机制：开发者现只需保持顶层 system_instruction 恒定不变，在后续轮次传入 previous_interaction_id 并在 user_input 之前插入一条 type 为 system_input 的增量步骤，即可下发具备同等最高权威的新系统规则或工具变更（如线上突遇封网冻结时即时将排障 Agent 切为只读模式）。",
+        "缓存与账单零额外损耗：每条 system_input 作为独立步骤追加在历史末尾并直接纳入后续轮次缓存，此前积累的数十万 Token 对话与工具输出前缀保持 100% 缓存命中，现已支持 gemini-4-neon 等主力模型。"
+      ],
+      "action_snippet": "{\"type\": \"system_input\", \"content\": [{\"type\": \"text\", \"text\": \"Deployment freeze active: read-only diagnostics only.\"}]}",
+      "source_platform": "Google Developers / AI Blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "metric_badge": "Interactions API · 保缓存改规则"
     },
     {
       "id": "ai-20261202-04",
@@ -3533,6 +3668,28 @@
       "source_url": "https://www.youtube.com/watch?v=PkAmyub12K8"
     },
     {
+      "id": "ai-20261205-05",
+      "date": "2026-12-05",
+      "channel": "RADAR",
+      "type": "DEAL",
+      "status": "ACTIVE",
+      "vendor": "OpenRouter / DeepSeek / Anthropic",
+      "priority": 88,
+      "impact": "高频调用 DeepSeek 旗舰 API 的研发团队与企业网安防御验证机构",
+      "title": "OpenRouter 最新调价与上新速报：DeepSeek V4 Pro 输入及缓存单价大降逾 41%（低至 $0.13/M），网安特供版 Claude Mythos 5.2 上架",
+      "value_tag": "V4 Pro 降价 41.8% · 输入 $0.13/M",
+      "tldr": "据 OpenRouter 实时模型目录监控，百万上下文旗舰 deepseek/deepseek-v4-pro-0813 输入与缓存读取单价双双下调超四成至约 $0.13/百万 Token；同时 Anthropic 面向认证网安防御机构开放的同源满血版 Claude Mythos 5.2（$8/$40）正式入列。",
+      "details": [
+        "DeepSeek V4 Pro 大幅让利：deepseek/deepseek-v4-pro-0813（1,048,576 上下文、支持工具调用）每百万 Token 输入价由 $0.2245 直降至 $0.1307（降幅达 41.78%），缓存读取价由 $0.22 降至 $0.13（降幅 40.91%），输出价维持 $4.40/M，长文档批量分析成本显著摊薄。",
+        "Claude Mythos 系列现身目录：平台新增 anthropic/claude-mythos-5.2（1M 上下文、最大输出 128K，定价输入 $8.00 / 缓存读取 $0.20 / 输出 $40.00）及 claude-mythos-5 / 5.1（$10/$50），官方说明其底层与 Claude Fable 5.2 完全同源，专供通过 Anthropic 网络安全验证计划（Cyber Verification Program）的防御团队调用。",
+        "大众端免费福利同步扩围：Google 同周宣布将定时自动化功能 Gemini Tasks 免费开放范围从首批 6 国一口气扩展至全球 190 个国家与地区（欧洲地区暂未包含在本轮首发内）。"
+      ],
+      "action_snippet": "deepseek/deepseek-v4-pro-0813",
+      "source_platform": "OpenRouter Models Catalog",
+      "source_url": "https://openrouter.ai/models?q=anthropic%2Fclaude-mythos-5.2",
+      "metric_badge": "输入直降 41.78% · 缓存 $0.13/M"
+    },
+    {
       "id": "ai-20261130-11",
       "date": "2026-11-30",
       "channel": "INTEL",
@@ -4178,6 +4335,28 @@
       "action_snippet": "",
       "source_platform": "YouTube · AI Engineer",
       "source_url": "https://www.youtube.com/watch?v=vlfCjWuv4es"
+    },
+    {
+      "id": "ai-20261205-06",
+      "date": "2026-12-03",
+      "channel": "INTEL",
+      "type": "MODEL",
+      "status": "ACTIVE",
+      "vendor": "Google DeepMind",
+      "priority": 86,
+      "impact": "实时多模态语音客服、同声传译硬件、智能眼镜与 AI Studio 开发者",
+      "title": "Google 发布新一代实时语音双模型 Gemini 4 Live 与 Live Translate：首包音频延迟锐减逾 3 倍，开放超 2,000 种音色与主动视频感知",
+      "value_tag": "首包延迟降 3 倍+ · 70+ 语种同传",
+      "tldr": "Google 正式推出接棒 3.8 Live 世代的实时交互模型 Gemini 4 Live 与同传专用模型 Gemini 4 Live Translate，将首字出声等待时间压缩超 3 倍，支持高阶思考档位、声音克隆与逾 2,000 款预设音色，并预告将搭载于 12 月 10 日发布的智能眼镜。",
+      "details": [
+        "Gemini 4 Live 核心跃升：相比前代 Gemini 3.8 Live 首字音频响应延迟缩短逾 3 倍，首次在实时语音流中引入可选“高思考档位（high thinking level）”以提升复杂多步任务完成率，并在 Google AI Studio 与 Gemini Live API 中开放超 2,000 款表现力预设音色、自定义音色复刻及主动视频画面感知（proactive video）。",
+        "70+ 语种极速同声传译：配套发布的 Gemini 4 Live Translate 专项压低跨语种实时口译启动延迟并改善语调自然度，覆盖超过 70 种语言。",
+        "全终端落地与新硬件剧透：两款模型即日起陆续铺开至 Gemini App、Google Search、Google Translate 与 Google Meet，官方博客同时确认其将直接内置于定档 12 月 10 日发布的全新智能眼镜产品。"
+      ],
+      "action_snippet": "",
+      "source_platform": "Google Official AI Blog",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "metric_badge": "延迟降 3x+ · 2000+ 预设音色"
     },
     {
       "id": "ai-20261202-06",
@@ -4895,6 +5074,28 @@
       "action_snippet": "",
       "source_platform": "9to5Google",
       "source_url": "https://9to5google.com/2026/11/18/google-ai-ultra-youtube-premium-family/"
+    },
+    {
+      "id": "ai-20261205-07",
+      "date": "2026-12-04",
+      "channel": "RADAR",
+      "type": "BUG",
+      "status": "ACTIVE",
+      "vendor": "Open WebUI",
+      "priority": 83,
+      "impact": "使用默认 SQLite 单容器部署 Open WebUI v0.13.5 的运维人员与自建团队",
+      "title": "Open WebUI v0.13.5 严重句柄泄漏故障（#35638）：管理后台每次保存连接即泄漏约 1000 个 SQLite 文件句柄，连点两三次即致全站 500 瘫痪",
+      "value_tag": "高危宕机预警 · 连存两次即崩",
+      "tldr": "用户定位并稳定复现确认，在采用默认 SQLite 数据库的 Open WebUI v0.13.5 Docker 容器中，管理员每在后台点击一次保存 API 连接，进程便永久泄漏约 1000 个未释放数据库句柄，连续保存 2~3 次即撞上默认 1024 上限引发全站 HTTP 500 拒绝服务。",
+      "details": [
+        "精确触发路径：在 ghcr.io/open-webui/open-webui:v0.13.5 默认单容器环境下，日常对话时进程文件描述符稳定维持在 35~40 个；但只要进入 Admin Settings -> Connections（OpenAI 兼容连接页）点击一次 Save（哪怕未改动任何配置且仅填 1 个模型 ID），进程便瞬间暴增约 1000 个指向 webui.db 与 webui.db-wal 的句柄且永不回收。",
+        "故障表现：管理员在调试多渠道网关时往往连续保存 2 到 3 次，此时容器立刻触顶默认 1024 文件句柄上限，后续所有用户请求全部抛出 OSError: [Errno 24] Too many open files 并返回 HTTP 500。",
+        "临时自救措施：修改连接配置后可立即重启一次容器将句柄重置回 35 左右，或在生产部署中改挂外部 PostgreSQL 数据库并适当调高容器 nofile 软硬限制以等待官方修复补丁。"
+      ],
+      "action_snippet": "docker restart open-webui",
+      "source_platform": "GitHub Issues (open-webui/open-webui)",
+      "source_url": "https://github.com/open-webui/open-webui/issues/35638",
+      "metric_badge": "v0.13.5 · Errno 24 全站 500"
     },
     {
       "id": "ai-20261202-14",
