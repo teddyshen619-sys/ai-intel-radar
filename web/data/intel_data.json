@@ -1,96 +1,119 @@
 {
-  "updated_at": "2026-12-05T20:38:01+08:00",
+  "updated_at": "2026-12-06T12:28:25+08:00",
   "items": [
     {
-      "id": "ai-20261205-01",
-      "date": "2026-12-05",
+      "id": "ai-20261206-01",
+      "date": "2026-12-06",
       "channel": "INTEL",
       "type": "POLICY",
       "status": "URGENT",
-      "vendor": "美国政府 / 九大科技与 AI 巨头",
+      "vendor": "Anthropic / OpenAI",
       "priority": 97,
-      "impact": "全球金融政企 CISO、基础设施密码学团队、CA 证书与操作系统维护者",
-      "title": "美政府携九大科技与 AI 巨头罕见同发后量子加密最高迁移警报：敦促立即升级关键系统，OpenAI 首席科学家辟谣“并未证明 P=BQP”",
-      "value_tag": "九巨头联合声明 · 国家级密码迁移",
-      "tldr": "继前沿实验室向美国政府私下通报涉现行加密算法的最新研究进展后，美国国安局（NSA）、CISA 与白宫联合要求关键系统“立即加速”迁往 NIST 后量子密码标准，OpenAI、Anthropic、Google、Apple、Microsoft 等九大巨头同步联合背书；针对外网疯传的“AI 已证 P=BQP 并攻破椭圆曲线”流言，OpenAI 首席研究官 Mark Chen 于 12 月 5 日公开辟谣。",
+      "impact": "全行业安全架构师、金融与云基础设施运维负责人、密码学与监管治理关注者",
+      "title": "Anthropic 与 OpenAI 罕见联合揭开加密警报谜底：两家测试未发布模型时各自独立挖出互联网底层数学弱点，自身系统提速至明年上半年完成迁移",
+      "value_tag": "两大死敌罕见联署 · 揭秘警报源头",
+      "tldr": "Anthropic 与 OpenAI 正式联合发布加密安全声明，首次公开证实美政府 12 月 2 日紧急后量子迁移通告的源头：两家实验室近月在内部测试未发布前沿模型时，各自独立发现了保护现行互联网的部分加密算法存在固有底层数学弱点；双方已封锁攻击方法并把自身核心基础设施的后量子迁移大幅提前至 2027 年上半年。",
       "details": [
-        "国家级通报与九巨头罕见联署：美国 NSA、CISA 与白宫证实已收到多家前沿 AI 实验室关于现行密码学研究的私密披露，虽评估当前尚不构成“即时且广泛的现实威胁”，但要求国家安全与关键基础设施立即加速切换至 CNSA 2.0 及 NIST 后量子密码（PQC）标准（淘汰低于 AES-256 与 SHA-384/512 的通用配置）；Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 与 Oracle 九家巨头同日刊发一字不差的联合声明全力推进全网迁移。",
-        "独立于此前格密码论文的“后 AI 加密”警示：Cloudflare CEO Matthew Prince 透露，本次警报与几天前 Anthropic 公开的模格理论论文并非同一事件，并提议将这场升级改称为“后 AI（post-AI）密码迁移”；目前经由 Cloudflare 网络的人类流量已有 73% 启用后量子加密，但硬件固化根证书与老旧终端替换仍是硬骨头。",
-        "OpenAI 首席研究官亲自辟谣（12 月 5 日）：针对社交平台热传“OpenAI 已证明 P=BQP 或彻底攻破 256 位椭圆曲线离散对数”的传闻，OpenAI 首席研究官 Mark Chen（@markchen90）发文明确澄清“OpenAI 并未证明 P=BQP”，呼吁社区切勿让夸大传闻掩盖政府关于关键系统尽快升级后量子加密的严肃指引。"
+        "警报源头首次水落石出：两家实验室证实，近几个月各自在对尚未公开发布的新一代模型开展能力评测时，分别独立发现了部分现行互联网加密体系中“原本就一直存在的底层数学弱点”，并第一时间上报美国政府——这正是 12 月 2 日 NSA 等机构发布紧急迁移指南的直接依据。",
+        "明确划清影响边界：声明强调，新发现的数学弱点与 Anthropic 周初发布的格密码（Lattice Cryptography）理论论文完全无关，不影响现行 NIST 后量子密码标准（后者建立在不同数学原理之上），且当前对普通公众尚不构成即时现实威胁。",
+        "自身基建迁移提前数年落地：Anthropic 与 OpenAI 宣布将两家公司内部系统的后量子密码迁移时间表从原定的“数年之后”激进提前至 2027 年上半年内完成（其中关键核心系统将更早切换完毕）。",
+        "严控外泄与商业护栏加码：双方已严格限制相关发现的知悉范围、加固最强大内部模型的安全防线，绝不公开具体攻击路径与发现时间线，并同步升级商用与内部模型拦截护栏以防被用于辅助开发针对现行主流加密的新攻击。"
       ],
       "action_snippet": "",
-      "source_platform": "Anthropic / OpenAI (@markchen90)",
-      "source_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "metric_badge": "九大巨头联署 · 辟谣 P=BQP",
+      "source_platform": "Anthropic & OpenAI Official News",
+      "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "metric_badge": "两巨头独立发现 · 2027H1 完成自迁",
       "story": [
         {
-          "heading": "极其罕见的政企同框：为什么九大竞争对手同日发出同一段声明",
+          "heading": "两家头号对手首次单独联署：揭开悬了四天的“密码学黑箱”",
           "paragraphs": [
-            "在商业竞争白热化的 2026 年末，能让 OpenAI、Anthropic、Google、Meta、Apple、Microsoft、Amazon、Oracle 与 Cloudflare 九家巨头放下门户之见，在各自官网一字不差地同步贴出同一份安全声明，本身就释放了极不寻常的信号。触发这一动作的直接导火索，是多家前沿 AI 实验室近期向美国政府闭门提交了关于现行公钥密码体系的最新内部测试结果。",
-            "随后，美国国家安全局（NSA）、网络安全和基础设施安全局（CISA）与白宫发布联合评估：经与上述科技企业会商，目前超级智能演进尚不对现网加密构成迫在眉睫的大面积破解威胁，但能力演进斜率要求政企必须立刻行动，全面落实现有 NIST 后量子密码标准（ML-KEM 与 ML-DSA 等），并将对称加密与哈希基线拉齐至 AES-256 与 SHA-384/512 以上。"
+            "过去四天里，从美国国安局（NSA）与九大科技巨头罕见齐发后量子迁移通告，到外网疯传“P=BQP 被证”引发首席科学家亲自辟谣，整个安全圈都在追问同一个问题：前沿 AI 实验室究竟在内部看到了什么？北京时间 12 月 6 日，向来针锋相对的 Anthropic 与 OpenAI 破天荒单独联名发布《关于近期密码学进展的联合声明》，第一次把谜底摆上了台面。",
+            "声明证实，在过去几个月的内部红队评测中，Anthropic 与 OpenAI 的研究人员在测试各自尚未发布的下一代前沿模型时，互不通气却殊途同归地独立挖出了守护现行互联网的部分传统加密算法中潜藏已久的底层数学弱点。两家公司随即启动国家级负责任披露程序上报美国政府，直接促成了 12 月 2 日官方迁移号令的出台。"
           ]
         },
         {
-          "heading": "“后量子”变身“后 AI”：与格密码论文无关，直指经典数学死角",
+          "heading": "两家独立撞线意味着什么：放慢单家研发已挡不住数学窗户纸被捅破",
           "paragraphs": [
-            "由于时间点紧挨着周初 Anthropic 发布的模格准多项式量子算法论文，外界起初普遍猜测两者系同一回事。但参与联合声明的 Cloudflare CEO Matthew Prince 公开澄清：本次国家级迁移督促与那篇格密码论文完全无关，甚至直言把这场升级称为“后 AI 加密迁移”比“后量子”更贴切——因为真正以超预期速度啃食数论与代数难题的并非远在天边的容错量子计算机，而是正在快速迭代的前沿推理模型。",
-            "密码学社区普遍将关注焦点投向传统 RSA 与广泛部署的 256 位椭圆曲线（ECC）实现细节。尽管 Cloudflare 披露其边缘网络承载的人类访问流量已有 73% 完成混合后量子握手改造，但对于内嵌硬件信任根的物联网设备、金融清结算专网与政企内网而言，证书链、操作系统与底层密码库的全栈替换往往以年为单位计，这正是监管层选择在真正破局发生前提前吹哨的原因。"
+            "比起单一实验室偶然撞大运，两家技术路线与训练配方各异的顶尖实验室在同一时间窗口内“各自独立发现”同一类底层数学弱点，在科学史上释放的信号要强烈得多——这意味着当代前沿推理模型跨过某道算力与强化学习阈值后，自动嗅探经典数论与代数薄弱环节已成为一种可复现的涌现能力。",
+            "两家公司在声明中特别援引图灵奖得主、现代密码学奠基人 Shafi Goldwasser 本周发表的观点指出：“人为放慢合法合规实验室的研究步伐，并不能阻止外部对手做出同样的发现。”换言之，既然数学弱点客观存在且全球不止美国拥有顶尖实验室，唯一有效的防御策略就是在攻击门槛进一步坍塌前抢出全网升级窗口。"
           ]
         },
         {
-          "heading": "流言失控与官方降温：Mark Chen 出面否认“已证 P=BQP”",
+          "heading": "身体力行砍掉数年缓冲期：2027 上半年全线切入后量子底座",
           "paragraphs": [
-            "由于官方通报刻意隐去了受影响的具体算法细节，X 与 Hacker News 上迅速掀起竞猜狂潮，甚至传出“前沿模型已找到椭圆曲线离散对数经典多项式解法”乃至“OpenAI 已向情报界通报证明 P=BQP（即经典计算机可高效模拟一切量子计算）”的惊悚流言。",
-            "北京时间 12 月 5 日，OpenAI 首席研究官 Mark Chen 亲自下场灭火，斩钉截铁地声明“OpenAI 没有证明 P=BQP”，并强调负责任的私密通报机制正在各实验室与政府间正常运转，呼吁工程界把注意力放回盘点遗留加密资产、推进关键系统后量子升级这一务实主线上。"
+            "为了给外界吃下定心丸，声明明确给出了三颗技术锚点：第一，该弱点与 Anthropic 早前公开的模格理论论文毫无关联；第二，现行 NIST 后量子密码标准（如 ML-KEM 与 ML-DSA）依赖截然不同的数学难题，完全免疫此次发现的弱点；第三，双方绝不公布具体攻击构造与时间表，并已在商用 API 与内部模型上加装专项防滥用护栏。",
+            "最让企业基础设施负责人震动的则是两家巨头给自己立下的军令状：Anthropic 与 OpenAI 已将原本排期在数年之后的内部全系统后量子迁移计划大幅提速至 2027 年上半年收官，核心生产系统更将率先完成替换。对于仍在观望迁移排期的金融与互联网企业而言，2027 年上半年无疑已成为新的行业安全基准线。"
           ]
         }
       ]
     },
     {
-      "id": "ai-20261205-02",
-      "date": "2026-12-04",
+      "id": "ai-20261206-02",
+      "date": "2026-12-05",
       "channel": "INTEL",
       "type": "MODEL",
       "status": "URGENT",
-      "vendor": "Alibaba Qwen (阿里千问)",
-      "priority": 96,
-      "impact": "本地私有化部署极客、高并发多模态 Agent 团队与低成本长上下文 API 用户",
-      "title": "阿里千问开源首款 Qwen4 多模态底座 Qwen4-35B-A3B（Apache 2.0）：单 Token 仅激活 3B 原生跑通 1M 上下文，API 低至 $0.06/$0.36",
-      "value_tag": "Apache 2.0 开源 · $0.06/M 地板价",
-      "tldr": "阿里千问正式以 Apache 2.0 协议开源新一代混合注意力多模态 MoE 模型 Qwen4-35B-A3B，单 Token 仅激活约 3B~3.8B 参数即支持文本、图像与视频输入及原生 1M 上下文，首日打通 llama.cpp、vLLM、SGLang 与 MLX，OpenRouter 定价仅 $0.06/$0.36。",
+      "vendor": "MiniMax",
+      "priority": 95,
+      "impact": "长周期编码 Agent 研发团队、国产算力集群架构师与多模态 API 开发者",
+      "title": "MiniMax 发布 2.74 万亿参数多模态旗舰 MiniMax-M4（66B 激活 / 1M 上下文）：支持将 KV 缓存直卸 SSD，昇腾 950DT 吞吐反超 GB300 小模型",
+      "value_tag": "2.74T/A66B · KV 直卸 SSD",
+      "tldr": "MiniMax 正式推出 2.74 万亿总参数、单 Token 激活 660 亿参数的原生多模态旗舰底座 MiniMax-M4（支持 1M 上下文并即将开放权重），首创 MSA2 稀疏注意力与 MFlashKV 硬盘卸载技术突破显存瓶颈，在华为昇腾 950DT 上跑出超越部分 GB300 竞品的推理吞吐。",
       "details": [
-        "混合线性注意力与极小缓存开销：全网共 40 层，按 10 组“3 层 Gated DeltaNet 线性注意力 + 1 层 Qwen 稀疏注意力”交替堆叠，配 256 路由专家（每次激活 8 路由 + 1 共享专家，主干 35B / 激活约 3B~3.8B），外挂 20B 逐层 N-gram 词表嵌入与 2B 多词元预测（MTP）草稿头，在大幅压缩 KV Cache 显存的同时实现原生 1,048,576（1M）上下文。",
-        "原生图文视频多模态与四档思考开关：原生支持文本、图像与视频混合输入并强化长程知识办公、前端视觉编码及 3D/游戏工具调用能力；支持在推理时按需切换 xhigh、high、low 与 off 四档 reasoning_effort 思考深度以精控 Token 消耗。",
-        "首日全生态量化包齐备：以 Apache 2.0 商用友好协议在 Hugging Face 一次性放出 BF16、FP8、OMLX 与含 MTP 加速器的 GGUF 量化权重，发布当天即获 transformers、llama.cpp、vLLM、SGLang、MLX 与 TRL 零日原生支持。",
-        "地板级线上 API 定价：OpenRouter 已同步上线 qwen/qwen4-35b-a3b，每百万 Token 输入仅 $0.06、缓存读取低至 $0.003、输出 $0.36（同代闭源旗舰 qwen/qwen4-max 定价为输入 $1.425 / 缓存 $0.07125 / 输出 $4.275）。"
+        "超大规模 MoE 与多师蒸馏训练：总参数高达 2.74T、每 Token 激活 66B，原生支持文本、图像与视频多模态理解及 1,000,000（1M）上下文；训练端采用“先横向扩群专精强化学习（Forge V2.0）、再经多教师在线策略蒸馏（MOPD）纵向合一”范式，重点攻坚长程软件工程、芯片设计、Computer Use 与 3D/游戏制作。",
+        "破解 HBM 显存墙黑科技：针对异构算力集群的高带宽显存容量掣肘，M4 引入 MiniMax Sparse Attention 2（MSA2）搭配 MFlashKV 架构，支持在不牺牲响应延迟的前提下将运行时长文本 KV Cache 直接卸载至高速 SSD。",
+        "国产算力硬核实测表现：依托模型与底层系统深度协同设计，官方技术报告披露 M4 在华为昇腾 950DT 加速器上实现了极高硬件利用率，单卡推理吞吐与延迟表现甚至优于多款运行在英伟达 GB300 上的更小尺寸开源权重模型。",
+        "双协议 API 即刻可用与开源预告：模型现已上线 MiniMax API（模型 ID 为 MiniMax-M4，官方首推兼容思维链块的 Anthropic 格式端点 https://api.minimax.io/anthropic，亦兼容 OpenAI 格式，海外参考价约 $0.80/M 输入、$0.05/M 缓存、$3.10/M 输出）、M Plan 与 MiniMax Code，GitHub 仓库确认开源权重即将放出。"
       ],
-      "action_snippet": "huggingface-cli download Qwen/Qwen4-35B-A3B",
-      "source_platform": "Hugging Face / Alibaba Qwen",
-      "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "metric_badge": "35B/A3B · 1M 上下文 · $0.06/M",
+      "action_snippet": "https://api.minimax.io/anthropic",
+      "source_platform": "GitHub / MiniMax Official Docs",
+      "source_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "metric_badge": "2.74T/A66B · 昇腾 950DT 极速推理",
       "story": [
         {
-          "heading": "正式揭幕 Qwen4 开源世代：用 3B 激活算力撬动百万级原生多模态窗口",
+          "heading": "算力受限时代的暴力美学：把开源预备役推上 2.74 万亿参数新量级",
           "paragraphs": [
-            "继此前在 Qwen3.8-Flash-Next 上小试牛刀验证新架构后，阿里千问团队于 12 月 4 日正式拉开了 Qwen4 开源家族的序幕——以无附加限制的 Apache 2.0 许可证发布首款生产级多模态混合专家模型 Qwen4-35B-A3B，并与 Hugging Face 团队联手完成了从苹果 Mac 端 MLX、个人显卡 llama.cpp 到数据中心 vLLM 与 SGLang 的首日全满贯适配。",
-            "在本地大模型玩家最敏感的显存账本上，Qwen4-35B-A3B 交出了一份极具巧思的答卷：模型将 40 层解码器拆分为十组循环，每组用三层无需膨胀历史 KV 缓存的 Gated DeltaNet 线性注意力搭配一层精准检索全局细节的 Qwen 稀疏注意力，从而让单 Token 仅消耗约 30 亿至 38 亿激活参数的轻量底座稳稳撑起了百万 Token 原生上下文与图文视频多模态理解。"
+            "当行业普遍以为受限于高端芯片出口管制，国产大模型参数规模将收敛于万亿以内时，MiniMax 给出了截然相反的破局答卷——正式亮出总参数高达 2.74 万亿、单 Token 激活 660 亿参数的原生多模态混合专家旗舰 MiniMax-M4，并明确将其定位为即将开放权重的开源前沿模型。",
+            "为了在不依赖单一海外顶配算力卡的前提下训透如此庞大的稀疏网络，研发团队在万卡级强化学习平台 Forge V2.0 上采用了“先分后合（scale-out-then-scale-in）”策略：先在多组独立算力集群上联合各领域专家并行训练专精模型，随后通过多教师在线策略蒸馏（MOPD）将长程编码、芯片设计、金融分析与视觉三维创作能力无损熔铸进单一底座。"
           ]
         },
         {
-          "heading": "把参数花在“免费查表”上：20B N-gram 嵌入与内建 MTP 投机解码",
+          "heading": "MFlashKV 把百万上下文塞进固态硬盘：昇腾 950DT 跑赢跨代竞品",
           "paragraphs": [
-            "细看 Hugging Face 技术卡片可以发现，除了 35B 主干网络外，该模型还额外携带了约 20B 的 N-gram 嵌入参数（含千万级二元与三元词组特征）。由于这类查找表参数在推理时只做稀疏索引而不参与稠密矩阵乘加，模型在不增加显卡算力负担的前提下显著提升了专业术语、代码语法与多语言常识保真度。",
-            "此外，官方在 GGUF 与 OMLX 端侧量化包中直接附带了训练期协同优化的 2B 多词元预测（MTP）草稿头，开启后无需外挂独立小模型即可在单卡消费级硬件或高配 MacBook 上跑出翻倍的投机解码吐字速度，并允许开发者通过 xhigh、high、low、off 四档开关在秒回指令与深度长考之间自由切换。"
+            "在百万 Token 长程 Agent 实战中，真正卡脖子的往往不是算力峰值，而是昂贵且紧缺的 HBM 高带宽显存被暴涨的 KV 缓存塞满。MiniMax-M4 给出的系统级解法是将第二代稀疏注意力（MSA2）与自研 MFlashKV 存储引擎深度耦合，直接把运行期历史 KV 缓存异步卸载至大容量 NVMe SSD，同时把预取开销彻底掩盖在计算流水线之下。",
+            "这一软硬协同设计直接改写了国产算力卡的推理性价比曲线：据官方技术报告披露，MiniMax-M4 在华为昇腾 950DT 上的实际解码吞吐与首字延迟不仅大幅领先同类巨型 MoE，甚至跑赢了不少部署在英伟达最新一代 GB300 服务器上的中小尺寸开源模型。"
           ]
         },
         {
-          "heading": "线上托管卷穿地板价：百万输入 6 美分、缓存读取仅 0.3 美分",
+          "heading": "全面拥抱 Anthropic 接口生态：原生交错思考直通终端编码流",
           "paragraphs": [
-            "极致的架构稀疏度很快直接反映到了云端 API 价格牌上。根据 OpenRouter 最新同步的实时目录，qwen/qwen4-35b-a3b 的标准输入单价仅为 $0.06/百万 Token，输出 $0.36/百万 Token，而长程 Agent 最看重的提示词缓存读取单价更是被打到了惊人的 $0.003/百万 Token（即每读一亿缓存 Token 仅需 3 美分）。",
-            "对于需要全天候挂机盯盘文档库、解析长视频帧序列或并发跑海量分支试验的工程团队而言，这一档位提供了介于百亿级端侧小模型与昂贵闭源旗舰（如同系列定位超大规模稀疏智能体的 Qwen4-Max）之间的黄金性价比支点。"
+            "值得一线开发者留意的是，MiniMax 在官方文档中首次将 Anthropic 兼容接口（api.minimax.io/anthropic）列为默认首选调用通道，原生支持 thinking 思考块回传、工具调用交错思考（interleaved thinking）以及通过 output_config.effort 动态调节推理深度。",
+            "这意味着正在使用 Claude Code 等原生遵循 Messages API 协议工具链的工程师，只需替换一行 Base URL 与密钥即可零改造切入 MiniMax-M4 的百万上下文编码环境；待后续完整模型权重按计划开源上架后，企业内网也将迎来一款针对国产算力深度调优的超大型底座。"
           ]
         }
       ]
+    },
+    {
+      "id": "ai-20261206-03",
+      "date": "2026-12-06",
+      "channel": "RADAR",
+      "type": "DEAL",
+      "status": "URGENT",
+      "vendor": "xAI / ZCode / DeepSeek",
+      "priority": 91,
+      "impact": "独立开发者、开源仓库维护者与高频测试编程大模型的工程师",
+      "title": "周末开发者福利三连：xAI 开放免费申领 $200/月 Grok Ultra 全家桶，ZCode 派送 1 亿 GLM-5.4 免费额度（明早 9 点截止）",
+      "value_tag": "免 $200/月 Ultra · 1 亿免费额度",
+      "tldr": "xAI 正式启动面向工程师与开源维护者的 Grok for Builders 计划，入选即可免费获赠价值 $200/月的 Grok Ultra 订阅（通吃 Grok Build、API 与 Grok Bot）；同时编程工具 ZCode 周末限时派发单号 1 亿 GLM-5.4 免费 Token（北京时间 12 月 7 日 09:00 截止使用），OpenRouter 上的 DeepSeek V4 Flash 缓存价亦暴降 57%。",
+      "details": [
+        "xAI 免费送 $200/月 Ultra 席位：开发者与开源项目维护者现可登录 grok.com/builders 提交滚动申请，通过后无需支付零售月费即可直接解锁顶配 Grok Ultra 订阅（享 Plus 基础档 50 倍共享用量池，覆盖原名 Cursor 的 Grok Build、Grok API、云端代理 Grok Bot），并获早期未发布模型内测权与工程团队直连通道。",
+        "ZCode 单号白送 1 亿 GLM-5.4 Token（明早截止）：更新至最新版 ZCode 后点击应用内弹窗即可单账号免费领取 100M（1 亿）智谱最新循环架构旗舰 GLM-5.4（1M 上下文，零售价 $1.40/$4.40/M）额度，切换至 Start Plan 即可消耗，可用窗口截至 UTC 时间 12 月 7 日 01:00（北京时间周一早 09:00），先到先得。",
+        "OpenRouter 同步下调 DeepSeek 闪速版价格：实时目录监控显示 deepseek/deepseek-v4-flash-0731 缓存读取单价由 $0.035/M 大砍 57.14% 至 $0.015/M，输出单价由 $0.27/M 下调 33.33% 至 $0.18/M（输入微调至 $0.06/M）。"
+      ],
+      "action_snippet": "grok.com/builders",
+      "source_platform": "X (@zcode_ai) / xAI Builders",
+      "source_url": "https://x.com/zcode_ai/status/2128838589165531483",
+      "metric_badge": "Ultra 免费申领 · 1 亿 Token 限免"
     },
     {
       "id": "ai-20261122-01",
@@ -489,6 +512,51 @@
       ]
     },
     {
+      "id": "ai-20261205-01",
+      "date": "2026-12-05",
+      "channel": "INTEL",
+      "type": "POLICY",
+      "status": "ACTIVE",
+      "vendor": "美国政府 / 九大科技与 AI 巨头",
+      "priority": 97,
+      "impact": "全球金融政企 CISO、基础设施密码学团队、CA 证书与操作系统维护者",
+      "title": "美政府携九大科技与 AI 巨头罕见同发后量子加密最高迁移警报：敦促立即升级关键系统，OpenAI 首席科学家辟谣“并未证明 P=BQP”",
+      "value_tag": "九巨头联合声明 · 国家级密码迁移",
+      "tldr": "继前沿实验室向美国政府私下通报涉现行加密算法的最新研究进展后，美国国安局（NSA）、CISA 与白宫联合要求关键系统“立即加速”迁往 NIST 后量子密码标准，OpenAI、Anthropic、Google、Apple、Microsoft 等九大巨头同步联合背书；针对外网疯传的“AI 已证 P=BQP 并攻破椭圆曲线”流言，OpenAI 首席研究官 Mark Chen 于 12 月 5 日公开辟谣。",
+      "details": [
+        "国家级通报与九巨头罕见联署：美国 NSA、CISA 与白宫证实已收到多家前沿 AI 实验室关于现行密码学研究的私密披露，虽评估当前尚不构成“即时且广泛的现实威胁”，但要求国家安全与关键基础设施立即加速切换至 CNSA 2.0 及 NIST 后量子密码（PQC）标准（淘汰低于 AES-256 与 SHA-384/512 的通用配置）；Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 与 Oracle 九家巨头同日刊发一字不差的联合声明全力推进全网迁移。",
+        "独立于此前格密码论文的“后 AI 加密”警示：Cloudflare CEO Matthew Prince 透露，本次警报与几天前 Anthropic 公开的模格理论论文并非同一事件，并提议将这场升级改称为“后 AI（post-AI）密码迁移”；目前经由 Cloudflare 网络的人类流量已有 73% 启用后量子加密，但硬件固化根证书与老旧终端替换仍是硬骨头。",
+        "OpenAI 首席研究官亲自辟谣（12 月 5 日）：针对社交平台热传“OpenAI 已证明 P=BQP 或彻底攻破 256 位椭圆曲线离散对数”的传闻，OpenAI 首席研究官 Mark Chen（@markchen90）发文明确澄清“OpenAI 并未证明 P=BQP”，呼吁社区切勿让夸大传闻掩盖政府关于关键系统尽快升级后量子加密的严肃指引。"
+      ],
+      "action_snippet": "",
+      "source_platform": "Anthropic / OpenAI (@markchen90)",
+      "source_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "metric_badge": "九大巨头联署 · 辟谣 P=BQP",
+      "story": [
+        {
+          "heading": "极其罕见的政企同框：为什么九大竞争对手同日发出同一段声明",
+          "paragraphs": [
+            "在商业竞争白热化的 2026 年末，能让 OpenAI、Anthropic、Google、Meta、Apple、Microsoft、Amazon、Oracle 与 Cloudflare 九家巨头放下门户之见，在各自官网一字不差地同步贴出同一份安全声明，本身就释放了极不寻常的信号。触发这一动作的直接导火索，是多家前沿 AI 实验室近期向美国政府闭门提交了关于现行公钥密码体系的最新内部测试结果。",
+            "随后，美国国家安全局（NSA）、网络安全和基础设施安全局（CISA）与白宫发布联合评估：经与上述科技企业会商，目前超级智能演进尚不对现网加密构成迫在眉睫的大面积破解威胁，但能力演进斜率要求政企必须立刻行动，全面落实现有 NIST 后量子密码标准（ML-KEM 与 ML-DSA 等），并将对称加密与哈希基线拉齐至 AES-256 与 SHA-384/512 以上。"
+          ]
+        },
+        {
+          "heading": "“后量子”变身“后 AI”：与格密码论文无关，直指经典数学死角",
+          "paragraphs": [
+            "由于时间点紧挨着周初 Anthropic 发布的模格准多项式量子算法论文，外界起初普遍猜测两者系同一回事。但参与联合声明的 Cloudflare CEO Matthew Prince 公开澄清：本次国家级迁移督促与那篇格密码论文完全无关，甚至直言把这场升级称为“后 AI 加密迁移”比“后量子”更贴切——因为真正以超预期速度啃食数论与代数难题的并非远在天边的容错量子计算机，而是正在快速迭代的前沿推理模型。",
+            "密码学社区普遍将关注焦点投向传统 RSA 与广泛部署的 256 位椭圆曲线（ECC）实现细节。尽管 Cloudflare 披露其边缘网络承载的人类访问流量已有 73% 完成混合后量子握手改造，但对于内嵌硬件信任根的物联网设备、金融清结算专网与政企内网而言，证书链、操作系统与底层密码库的全栈替换往往以年为单位计，这正是监管层选择在真正破局发生前提前吹哨的原因。"
+          ]
+        },
+        {
+          "heading": "流言失控与官方降温：Mark Chen 出面否认“已证 P=BQP”",
+          "paragraphs": [
+            "由于官方通报刻意隐去了受影响的具体算法细节，X 与 Hacker News 上迅速掀起竞猜狂潮，甚至传出“前沿模型已找到椭圆曲线离散对数经典多项式解法”乃至“OpenAI 已向情报界通报证明 P=BQP（即经典计算机可高效模拟一切量子计算）”的惊悚流言。",
+            "北京时间 12 月 5 日，OpenAI 首席研究官 Mark Chen 亲自下场灭火，斩钉截铁地声明“OpenAI 没有证明 P=BQP”，并强调负责任的私密通报机制正在各实验室与政府间正常运转，呼吁工程界把注意力放回盘点遗留加密资产、推进关键系统后量子升级这一务实主线上。"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ai-20261202-01",
       "date": "2026-12-02",
       "channel": "INTEL",
@@ -759,6 +827,52 @@
           "paragraphs": [
             "这套“多代理头脑风暴 + 形式化机械验真”的组合拳在多条科学战线上交出了远超预期的成绩单：在激光驱动惯性约束核聚变燃料模拟上，新算法直接砍掉了 11.8 倍的计算开销，将所需纠错量子比特数从 5,650 个压减至 4,338 个；光敏分子模拟成本下降约 8 倍，药物研发核心靶点细胞色素 P450 酶模拟成本降低 2.5 倍；而在更底层的量子数学原语 arcsin 计算上，代理群甚至挖出了高达 290 倍的资源缩减方案。",
             "DeepMind 在博文中保持了清晰的科学克制：研究团队坦承这批数字属于严格的理论电路资源上界评估，距离在第一代容错量子计算机上直接点火运行仍有硬件代差。但通过将全套问题定义与经 Lean 验真的量子程序库悉数开源至 GitHub，这套范式无疑证明了一件事——凡是能够被形式化语言精确定义评判标准的硬核科学分支，都正在成为多智能体规模化接管的下一片沃土。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-20261205-02",
+      "date": "2026-12-04",
+      "channel": "INTEL",
+      "type": "MODEL",
+      "status": "ACTIVE",
+      "vendor": "Alibaba Qwen (阿里千问)",
+      "priority": 96,
+      "impact": "本地私有化部署极客、高并发多模态 Agent 团队与低成本长上下文 API 用户",
+      "title": "阿里千问开源首款 Qwen4 多模态底座 Qwen4-35B-A3B（Apache 2.0）：单 Token 仅激活 3B 原生跑通 1M 上下文，API 低至 $0.06/$0.36",
+      "value_tag": "Apache 2.0 开源 · $0.06/M 地板价",
+      "tldr": "阿里千问正式以 Apache 2.0 协议开源新一代混合注意力多模态 MoE 模型 Qwen4-35B-A3B，单 Token 仅激活约 3B~3.8B 参数即支持文本、图像与视频输入及原生 1M 上下文，首日打通 llama.cpp、vLLM、SGLang 与 MLX，OpenRouter 定价仅 $0.06/$0.36。",
+      "details": [
+        "混合线性注意力与极小缓存开销：全网共 40 层，按 10 组“3 层 Gated DeltaNet 线性注意力 + 1 层 Qwen 稀疏注意力”交替堆叠，配 256 路由专家（每次激活 8 路由 + 1 共享专家，主干 35B / 激活约 3B~3.8B），外挂 20B 逐层 N-gram 词表嵌入与 2B 多词元预测（MTP）草稿头，在大幅压缩 KV Cache 显存的同时实现原生 1,048,576（1M）上下文。",
+        "原生图文视频多模态与四档思考开关：原生支持文本、图像与视频混合输入并强化长程知识办公、前端视觉编码及 3D/游戏工具调用能力；支持在推理时按需切换 xhigh、high、low 与 off 四档 reasoning_effort 思考深度以精控 Token 消耗。",
+        "首日全生态量化包齐备：以 Apache 2.0 商用友好协议在 Hugging Face 一次性放出 BF16、FP8、OMLX 与含 MTP 加速器的 GGUF 量化权重，发布当天即获 transformers、llama.cpp、vLLM、SGLang、MLX 与 TRL 零日原生支持。",
+        "地板级线上 API 定价：OpenRouter 已同步上线 qwen/qwen4-35b-a3b，每百万 Token 输入仅 $0.06、缓存读取低至 $0.003、输出 $0.36（同代闭源旗舰 qwen/qwen4-max 定价为输入 $1.425 / 缓存 $0.07125 / 输出 $4.275）。"
+      ],
+      "action_snippet": "huggingface-cli download Qwen/Qwen4-35B-A3B",
+      "source_platform": "Hugging Face / Alibaba Qwen",
+      "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "metric_badge": "35B/A3B · 1M 上下文 · $0.06/M",
+      "story": [
+        {
+          "heading": "正式揭幕 Qwen4 开源世代：用 3B 激活算力撬动百万级原生多模态窗口",
+          "paragraphs": [
+            "继此前在 Qwen3.8-Flash-Next 上小试牛刀验证新架构后，阿里千问团队于 12 月 4 日正式拉开了 Qwen4 开源家族的序幕——以无附加限制的 Apache 2.0 许可证发布首款生产级多模态混合专家模型 Qwen4-35B-A3B，并与 Hugging Face 团队联手完成了从苹果 Mac 端 MLX、个人显卡 llama.cpp 到数据中心 vLLM 与 SGLang 的首日全满贯适配。",
+            "在本地大模型玩家最敏感的显存账本上，Qwen4-35B-A3B 交出了一份极具巧思的答卷：模型将 40 层解码器拆分为十组循环，每组用三层无需膨胀历史 KV 缓存的 Gated DeltaNet 线性注意力搭配一层精准检索全局细节的 Qwen 稀疏注意力，从而让单 Token 仅消耗约 30 亿至 38 亿激活参数的轻量底座稳稳撑起了百万 Token 原生上下文与图文视频多模态理解。"
+          ]
+        },
+        {
+          "heading": "把参数花在“免费查表”上：20B N-gram 嵌入与内建 MTP 投机解码",
+          "paragraphs": [
+            "细看 Hugging Face 技术卡片可以发现，除了 35B 主干网络外，该模型还额外携带了约 20B 的 N-gram 嵌入参数（含千万级二元与三元词组特征）。由于这类查找表参数在推理时只做稀疏索引而不参与稠密矩阵乘加，模型在不增加显卡算力负担的前提下显著提升了专业术语、代码语法与多语言常识保真度。",
+            "此外，官方在 GGUF 与 OMLX 端侧量化包中直接附带了训练期协同优化的 2B 多词元预测（MTP）草稿头，开启后无需外挂独立小模型即可在单卡消费级硬件或高配 MacBook 上跑出翻倍的投机解码吐字速度，并允许开发者通过 xhigh、high、low、off 四档开关在秒回指令与深度长考之间自由切换。"
+          ]
+        },
+        {
+          "heading": "线上托管卷穿地板价：百万输入 6 美分、缓存读取仅 0.3 美分",
+          "paragraphs": [
+            "极致的架构稀疏度很快直接反映到了云端 API 价格牌上。根据 OpenRouter 最新同步的实时目录，qwen/qwen4-35b-a3b 的标准输入单价仅为 $0.06/百万 Token，输出 $0.36/百万 Token，而长程 Agent 最看重的提示词缓存读取单价更是被打到了惊人的 $0.003/百万 Token（即每读一亿缓存 Token 仅需 3 美分）。",
+            "对于需要全天候挂机盯盘文档库、解析长视频帧序列或并发跑海量分支试验的工程团队而言，这一档位提供了介于百亿级端侧小模型与昂贵闭源旗舰（如同系列定位超大规模稀疏智能体的 Qwen4-Max）之间的黄金性价比支点。"
           ]
         }
       ]
@@ -4337,6 +4451,28 @@
       "source_url": "https://www.youtube.com/watch?v=vlfCjWuv4es"
     },
     {
+      "id": "ai-20261206-04",
+      "date": "2026-12-05",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "Anthropic",
+      "priority": 86,
+      "impact": "Claude Code 终端与桌面版重度用户、企业插件生态维护者",
+      "title": "Claude Code 发布 v2.1.337：新增终端一行命令从任意 Git 地址直装插件、技能后台异步运行与长 Diff 卡死修复",
+      "value_tag": "Git 地址秒装插件 · 技能后台跑",
+      "tldr": "Anthropic 推送 Claude Code v2.1.337 更新，支持直接在终端通过 /plugin install 粘贴任意 Git 仓库地址一键安装并立即启用插件，为 Desktop、云端与远程会话新增技能“转入后台运行”开关，并集中修复十余项会话分叉与大仓库压缩顽疾。",
+      "details": [
+        "零门槛 Git 插件安装与后台技能：终端新增 /plugin install <git address> 命令，直接输入 git@、https:// 或 owner/repo 简写即可拉取安装插件并即时生效；在官方第一方 Desktop、云端及 Remote Control 会话中支持将运行中 Skill 一键切入后台执行（Frontmatter 设 background: false 可强制留在前台）。",
+        "终端 UI 与安全钩子升级：Mod 面板新增 overflowY=\"scroll\" 滚动、可点击 Markdown 文件路径及图文混排按钮控件；Hooks 接收的 MCP 服务元数据新增 built_in 布尔标记，便于安全钩子精准识别 Claude Desktop 内置命令执行与电脑操控服务。",
+        "高频痛点集中修复：彻底修复大目录 git status 较慢时上下文压缩后丢失当前分支与状态的问题、修复关闭语法高亮浏览含大量小块或制表符的长 Diff 时界面假死、修复分叉仍打开的会话导致 /loop 定时任务重复执行两遍，以及子代理拒绝执行含 tests/eval 等斜杠分支或路径命令的 Bug。"
+      ],
+      "action_snippet": "/plugin install owner/repo",
+      "source_platform": "GitHub Releases (anthropics/claude-code)",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "metric_badge": "v2.1.337 · Git 直装插件"
+    },
+    {
       "id": "ai-20261205-06",
       "date": "2026-12-03",
       "channel": "INTEL",
@@ -5141,6 +5277,28 @@
       "source_url": "https://shop.sheerid.com/offers/50-off-perplexity-pro-for-students-and-educators/"
     },
     {
+      "id": "ai-20261206-05",
+      "date": "2026-12-05",
+      "channel": "INTEL",
+      "type": "POLICY",
+      "status": "ACTIVE",
+      "vendor": "OpenAI",
+      "priority": 82,
+      "impact": "政务信息化团队、SaaS 政企采购顾问与企业级 AI 商业竞争观察者",
+      "title": "OpenAI 面向加州各级公共机构推出破冰补贴：免除 ChatGPT Enterprise 按人头平台月费，全线用量直接打五折",
+      "value_tag": "免席位月费 · 用量统一 5 折",
+      "tldr": "OpenAI 正式宣布面向美国加利福尼亚州符合条件的州级与地方政府部门推出专项普及方案，全额免除 ChatGPT Enterprise 的每用户每月固定平台席位费，并对实际消耗额度统一给予 50% 折扣。",
+      "details": [
+        "零固定月租切入政务市场：打破以往企业版高昂的按人头保底年框门槛，加州合格州立厅局与市政机构申请接入 ChatGPT Enterprise 时享受每用户零月度平台费（no monthly platform fee per user），外加实际用量账单直接减免 50%。",
+        "合规与数据隔离配套：政务工作区完整继承企业版零训练留存承诺、SSO 单点登录管控与细粒度审计日志，并默认解锁最新上线的全天候主动助理 Dots。",
+        "剑指公有部门标准席位争夺：继此前 Anthropic 借 GSA 合作打入美国联邦与多级政府采购目录后，OpenAI 此次在大本营加州祭出“免月租 + 半价流量”组合拳，意在加速将市政审批、政务问答与内部协同锁定在自有生态内。"
+      ],
+      "action_snippet": "",
+      "source_platform": "OpenAI Official Blog",
+      "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+      "metric_badge": "免平台月费 · 用量 50% 折扣"
+    },
+    {
       "id": "ai-20261202-08",
       "date": "2026-12-02",
       "channel": "RADAR",
@@ -5203,6 +5361,28 @@
       "action_snippet": "",
       "source_platform": "Product Hunt / Wispr Flow",
       "source_url": "https://wisprflow.ai/notetaker"
+    },
+    {
+      "id": "ai-20261206-06",
+      "date": "2026-12-05",
+      "channel": "REVIEW",
+      "type": "BENCHMARK",
+      "status": "ACTIVE",
+      "vendor": "独立硬件实测 / Anthropic",
+      "priority": 80,
+      "impact": "具身智能与无人机极客、边缘端物理 AI 开发者",
+      "title": "HN 热议硬件实测《我把一台 $100 无人机交给 Claude 控制》：仅靠纯 UDP 文本指令与单目画面跑通室内自主巡航原型",
+      "value_tag": "$100 低成本复现 · 拆解空域瓶颈",
+      "tldr": "独立开发者分享用百美元入门级无人机 Ryze Tello 直连 Claude 的硬核实验：在机身无任何激光雷达与避障传感器的极简条件下，仅凭 Wi-Fi 纯 UDP 字符串命令与前置单目图传完成自主操控验证，并深入剖析云端大模型落地上天的两大物理死穴。",
+      "details": [
+        "极简低成本实验配置：选用市售约 $100 的大疆系教育无人机 Ryze Tello（全身仅配一颗前视摄像头与下视定高传感器，零原生避障能力），通过内置 Wi-Fi 热点向 UDP 8889 端口直接收发 takeoff、forward 50、cw 90 等明文控制指令并回传遥测视频流。",
+        "通用多模态零微调验证：实测证明通用前沿模型无需专门机器人微调，即可结合单目回传画面理解室内空间布局并自主编排多步探查动作，展现了灾后废墟搜救与农田巡检的低成本可行性。",
+        "量产落地两大物理瓶颈：作者指出“空域智能（Aerial Intelligence）”想走出实验室必须跨过两道硬门槛——毫秒级姿态纠偏实时性（无法容忍云端秒级思考停顿）以及严苛的机载尺寸、重量与功耗（SWaP）边缘算力限制。"
+      ],
+      "action_snippet": "",
+      "source_platform": "Oleksandr Gorpynich Blog (HN)",
+      "source_url": "https://oleksgorpynich.com/blog/claude-drone",
+      "metric_badge": "$100 Tello 实测 · 纯 UDP 闭环"
     },
     {
       "id": "ai-20261117-01",
