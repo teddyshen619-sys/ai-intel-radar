@@ -1,8 +1,10 @@
 # 教程更新线索
 
-采集时间 2026-12-06 04:23 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-12-06 13:53 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
+
+本轮部分来源降级 · Import AI（降级 · https://importai.substack.com/feed：HTTP Error 403: Forbidden）
 
 ## 地区、支付与订阅
 
@@ -29,8 +31,6 @@
 
 
 - [datasette-llm 0.2a0](<https://simonwillison.net/2026/Dec/5/datasette-llm/>) · Simon Willison · 2026-12-05 · 命中 Installing
-- [\[Bug\] Fresh pip install openhands-ai is broken out of the box: import openhands.sdk crashes with No module named 'acp.helpers'](<https://github.com/OpenHands/OpenHands/issues/20315>) · GitHub · OpenHands/OpenHands · 2026-12-04 · 命中 install
-- [AsyncPostgresStore.setup() raises "Invalid index\_type for pgvector: flat" while PostgresStore.setup() works](<https://github.com/langchain-ai/langgraph/issues/10015>) · GitHub · langchain-ai/langgraph · 2026-12-04 · 命中 setup
 
 编辑核查 · 核对各工具的安装命令、认证入口与 WSL 排障步骤；版本号变化本身不代表安装命令失效。
 
@@ -56,7 +56,6 @@
 - [Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained](<https://www.youtube.com/watch?v=QMtY2ZVLyUY>) · YouTube · AI Engineer · 2026-12-05 · 命中 sandboxes
 - [November sponsors-only newsletter](<https://simonwillison.net/2026/Dec/4/november/>) · Simon Willison · 2026-12-04 · 命中 sandboxing
 - [Sierra completes 3 months of work in 2 days with Codex](<https://openai.com/business/customer-stories/sierra-internal-ai-codex>) · OpenAI News · 2026-12-04 · 命中 Codex
-- [Capies](<https://www.producthunt.com/products/capies>) · Product Hunt · 2026-12-03 · 命中 workflow
 - [Intuit and OpenAI build NightFalcon to secure complex workflows](<https://openai.com/business/customer-stories/intuit>) · OpenAI News · 2026-12-03 · 命中 workflows
 
 编辑核查 · 核对沙盒、审批、审查及自动执行示例；区分各工具的适用条件与行为差异。
