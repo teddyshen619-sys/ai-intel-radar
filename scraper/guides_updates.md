@@ -1,10 +1,8 @@
 # 教程更新线索
 
-采集时间 2026-12-06 13:53 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-12-07 14:17 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
-
-本轮部分来源降级 · Import AI（降级 · https://importai.substack.com/feed：HTTP Error 403: Forbidden）
 
 ## 地区、支付与订阅
 
@@ -12,8 +10,6 @@
 
 - [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](<https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/>) · TechCrunch AI · 2026-12-05 · 命中 subscription
 - [OpenAI’s annualized revenue reportedly hovers at $50B](<https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/>) · TechCrunch AI · 2026-12-05 · 命中 billing
-- [Connect tools to your Site \| Getting Started with ChatGPT Sites · Ep. 3](<https://www.youtube.com/watch?v=Y0TCFh57s2A>) · YouTube · OpenAI · 2026-12-04 · 命中 payments
-- [Add AI to your Site \| Getting Started with ChatGPT Sites · Ep. 4](<https://www.youtube.com/watch?v=7WAElql7uJM>) · YouTube · OpenAI · 2026-12-04 · 命中 billing
 
 编辑核查 · 核对服务地区、付款入口及续费条件；涉及账户的反馈先找厂商依据。
 
@@ -44,18 +40,17 @@
 **[anthropics/claude-code 官方发布](https://github.com/anthropics/claude-code/releases.atom)** · 成功
 
 - [anthropics/claude-code · v2.1.337](<https://github.com/anthropics/claude-code/releases/tag/v2.1.337>) · 订阅更新时间 2026-12-04 19:25 UTC。What's changed Added overflowY="scroll" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin…
-- [anthropics/claude-code · v2.1.336](<https://github.com/anthropics/claude-code/releases/tag/v2.1.336>) · 订阅更新时间 2026-12-03 20:16 UTC。What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already…
 
 **[cline/cline 官方发布](https://github.com/cline/cline/releases.atom)** · 成功 · 无符合条件的条目
 
 
 **[OpenHands/OpenHands 官方发布](https://github.com/OpenHands/OpenHands/releases.atom)** · 成功
 
+- [OpenHands/OpenHands · v1.50.0](<https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0>) · 订阅更新时间 2026-12-07 10:23 UTC。1.50.0 (2026-12-07) What's Changed Features feat(settings): show running OpenHands package versions by @niebloomj in #19977 Bug Fixes fix(chat): skip Web Speech dictation in the…
 - [OpenHands/OpenHands · v1.49.0](<https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0>) · 订阅更新时间 2026-12-05 02:22 UTC。1.49.0 (2026-12-03) What's Changed Features feat(automations): select multiple events with searchable provider labels by @ak684 in #19462 Bug Fixes fix(settings): stop combobox…
 
+- [Opaline](<https://www.producthunt.com/products/rudel>) · Product Hunt · 2026-12-06 · 命中 Codex
 - [Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained](<https://www.youtube.com/watch?v=QMtY2ZVLyUY>) · YouTube · AI Engineer · 2026-12-05 · 命中 sandboxes
 - [November sponsors-only newsletter](<https://simonwillison.net/2026/Dec/4/november/>) · Simon Willison · 2026-12-04 · 命中 sandboxing
-- [Sierra completes 3 months of work in 2 days with Codex](<https://openai.com/business/customer-stories/sierra-internal-ai-codex>) · OpenAI News · 2026-12-04 · 命中 Codex
-- [Intuit and OpenAI build NightFalcon to secure complex workflows](<https://openai.com/business/customer-stories/intuit>) · OpenAI News · 2026-12-03 · 命中 workflows
 
 编辑核查 · 核对沙盒、审批、审查及自动执行示例；区分各工具的适用条件与行为差异。
