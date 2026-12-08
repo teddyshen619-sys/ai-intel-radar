@@ -1,25 +1,36 @@
 {
-  "updated_at": "2026-12-07T14:17:06.100630+00:00",
-  "previous_updated_at": "2026-12-06T04:23:23.896475+00:00",
+  "updated_at": "2026-12-08T14:05:40.497642+00:00",
+  "previous_updated_at": "2026-12-07T14:17:06.100630+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
-  "new_free": [
-    "google/gemma-4-26b-a4b-it:free"
-  ],
+  "new_free": [],
   "price_changes": [
     {
-      "id": "deepseek/deepseek-v4-pro-0813",
+      "id": "deepseek/deepseek-v4-flash-0731",
       "field": "input_per_m",
-      "old": 0.1307,
-      "new": 0.2173,
-      "change_pct": 66.26
+      "old": 0.06,
+      "new": 0.0458,
+      "change_pct": -23.67
     },
     {
-      "id": "deepseek/deepseek-v4-pro-0813",
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "field": "output_per_m",
+      "old": 0.18,
+      "new": 0.27,
+      "change_pct": 50.0
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash-0731",
       "field": "cache_read_per_m",
-      "old": 0.13,
-      "new": 0.22,
-      "change_pct": 69.23
+      "old": 0.015,
+      "new": 0.035,
+      "change_pct": 133.33
     }
   ],
-  "expiring": []
+  "expiring": [
+    {
+      "id": "stealth/tinsel-alpha",
+      "expiration_date": "2026-12-08",
+      "days_remaining": 0
+    }
+  ]
 }

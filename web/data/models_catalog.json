@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:17:06.100630+00:00",
+  "updated_at": "2026-12-08T14:05:40.497642+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -98,7 +98,7 @@
       "vendor": "DeepSeek",
       "created_at": "2026-09-10T06:21:25+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.0503,
+      "input_per_m": 0.05,
       "output_per_m": 0.48,
       "is_free": false,
       "cache_read_per_m": 0.018,
@@ -128,10 +128,10 @@
       "vendor": "DeepSeek",
       "created_at": "2026-08-12T15:42:44+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.2173,
+      "input_per_m": 0.1948,
       "output_per_m": 4.4,
       "is_free": false,
-      "cache_read_per_m": 0.22,
+      "cache_read_per_m": 0.19,
       "max_completion_tokens": 393216,
       "supports_tools": true,
       "expiration_date": null,
@@ -143,11 +143,11 @@
       "vendor": "DeepSeek",
       "created_at": "2026-07-31T06:21:48+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.06,
-      "output_per_m": 0.18,
+      "input_per_m": 0.0458,
+      "output_per_m": 0.27,
       "is_free": false,
-      "cache_read_per_m": 0.015,
-      "max_completion_tokens": 384000,
+      "cache_read_per_m": 0.035,
+      "max_completion_tokens": 943718,
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows...."
@@ -374,7 +374,7 @@
       "cache_read_per_m": null,
       "max_completion_tokens": 209715,
       "supports_tools": true,
-      "expiration_date": "2027-01-31",
+      "expiration_date": null,
       "description": "Mistral Medium 3.5 is a dense 128B instruction-following model from Mistral AI. It supports text and image inputs with text output, and is designed for agentic workflows, coding, and complex..."
     },
     {
@@ -674,7 +674,7 @@
       "cache_read_per_m": null,
       "max_completion_tokens": 943718,
       "supports_tools": true,
-      "expiration_date": null,
+      "expiration_date": "2026-12-08",
       "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,..."
     }
   ]
