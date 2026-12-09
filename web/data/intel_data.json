@@ -1,119 +1,96 @@
 {
-  "updated_at": "2026-12-06T12:28:25+08:00",
+  "updated_at": "2026-12-10T00:57:30+08:00",
   "items": [
     {
-      "id": "ai-20261206-01",
-      "date": "2026-12-06",
+      "id": "ai-20261210-01",
+      "date": "2026-12-09",
       "channel": "INTEL",
       "type": "POLICY",
       "status": "URGENT",
-      "vendor": "Anthropic / OpenAI",
+      "vendor": "Anthropic",
       "priority": 97,
-      "impact": "全行业安全架构师、金融与云基础设施运维负责人、密码学与监管治理关注者",
-      "title": "Anthropic 与 OpenAI 罕见联合揭开加密警报谜底：两家测试未发布模型时各自独立挖出互联网底层数学弱点，自身系统提速至明年上半年完成迁移",
-      "value_tag": "两大死敌罕见联署 · 揭秘警报源头",
-      "tldr": "Anthropic 与 OpenAI 正式联合发布加密安全声明，首次公开证实美政府 12 月 2 日紧急后量子迁移通告的源头：两家实验室近月在内部测试未发布前沿模型时，各自独立发现了保护现行互联网的部分加密算法存在固有底层数学弱点；双方已封锁攻击方法并把自身核心基础设施的后量子迁移大幅提前至 2027 年上半年。",
+      "impact": "密码学与安全研究人员、金融及区块链基础设施工程师、Claude 全系 API 用户",
+      "title": "Anthropic 正式颁布密码破解禁令：全面拦截 Claude 研究现行及后量子加密攻击与底层数学难题，承认或误伤合法数学科研",
+      "value_tag": "全系封禁密码破解 · 含 Mythos 5.2",
+      "tldr": "继证实未发布模型挖出互联网加密底层数学弱点后，Anthropic 正式修订使用政策并为 Claude Opus 5.5、Fable 5.2 与网安特供版 Mythos 5.2 实装新拦截护栏，严禁利用 Claude 开发或改进破解主流加密及后量子标准的方法，以及求解其安全性所依赖的底层数学问题。",
       "details": [
-        "警报源头首次水落石出：两家实验室证实，近几个月各自在对尚未公开发布的新一代模型开展能力评测时，分别独立发现了部分现行互联网加密体系中“原本就一直存在的底层数学弱点”，并第一时间上报美国政府——这正是 12 月 2 日 NSA 等机构发布紧急迁移指南的直接依据。",
-        "明确划清影响边界：声明强调，新发现的数学弱点与 Anthropic 周初发布的格密码（Lattice Cryptography）理论论文完全无关，不影响现行 NIST 后量子密码标准（后者建立在不同数学原理之上），且当前对普通公众尚不构成即时现实威胁。",
-        "自身基建迁移提前数年落地：Anthropic 与 OpenAI 宣布将两家公司内部系统的后量子密码迁移时间表从原定的“数年之后”激进提前至 2027 年上半年内完成（其中关键核心系统将更早切换完毕）。",
-        "严控外泄与商业护栏加码：双方已严格限制相关发现的知悉范围、加固最强大内部模型的安全防线，绝不公开具体攻击路径与发现时间线，并同步升级商用与内部模型拦截护栏以防被用于辅助开发针对现行主流加密的新攻击。"
+        "使用条款硬性红线：新规自 12 月 8 日起正式生效，明确禁止用户利用 Claude“开发新型或改进型方法以攻破广泛使用的密码体系，或求解其安全性所依赖的数学难题”，覆盖现行标准公钥/对称算法、NIST 后量子替代算法以及安全通信协议设计。",
+        "连网安认证通道一并受限：联合创始人 Sam McCandlish 确认，扩容后的实时密码分析拦截护栏同步作用于 Claude Opus 5.5、Fable 5.2 以及原本专供认证防御团队使用的最高权限型号 Mythos 5.2。",
+        "豁免范围与官方承认误伤：日常在业务代码中集成标准加密库、开发非密码学用途的量子算法以及排查加密实现代码中的普通工程 Bug 不在禁令之列；但 Anthropic 坦言现有分类器可能连带拦截“设计新型防御密码方案”或纯数论研究等合规工作，将根据反馈持续调优。",
+        "学界反弹与攻防失衡争议：密歇根大学密码学学者在 Hacker News 发文强烈质疑，指出随着高能力开源权重模型扩散，单向封锁合法白帽与高校学者的 AI 密码审计工具，反而可能削弱防守方提前发现脆弱参数的能力。"
       ],
       "action_snippet": "",
-      "source_platform": "Anthropic & OpenAI Official News",
-      "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "metric_badge": "两巨头独立发现 · 2027H1 完成自迁",
+      "source_platform": "The Verge / Anthropic (@Sam_McCandlish)",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "metric_badge": "封禁密码分析 · 覆盖三大主力模型",
       "story": [
         {
-          "heading": "两家头号对手首次单独联署：揭开悬了四天的“密码学黑箱”",
+          "heading": "从联合吹哨到直接拔电源：首次把“特定数学难题”写进大模型禁令",
           "paragraphs": [
-            "过去四天里，从美国国安局（NSA）与九大科技巨头罕见齐发后量子迁移通告，到外网疯传“P=BQP 被证”引发首席科学家亲自辟谣，整个安全圈都在追问同一个问题：前沿 AI 实验室究竟在内部看到了什么？北京时间 12 月 6 日，向来针锋相对的 Anthropic 与 OpenAI 破天荒单独联名发布《关于近期密码学进展的联合声明》，第一次把谜底摆上了台面。",
-            "声明证实，在过去几个月的内部红队评测中，Anthropic 与 OpenAI 的研究人员在测试各自尚未发布的下一代前沿模型时，互不通气却殊途同归地独立挖出了守护现行互联网的部分传统加密算法中潜藏已久的底层数学弱点。两家公司随即启动国家级负责任披露程序上报美国政府，直接促成了 12 月 2 日官方迁移号令的出台。"
+            "就在与 OpenAI 联合披露“未发布模型独立挖出互联网底层加密数学弱点”三天后，Anthropic 迈出了大模型安全治理史上极具争议的一步。北京时间 12 月 9 日凌晨，Anthropic 正式更新《使用政策（Usage Policy）》，由联合创始人 Sam McCandlish 同步宣布在 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 三款核心模型上实装针对密码分析（Cryptanalysis）的专项拦截护栏。",
+            "与以往仅拦截恶意木马编写或社会工程学钓鱼的常规网安护栏不同，本次新规直接将禁区延伸到了基础数学层——不仅禁止寻找针对现行标准加密及后量子替代算法的攻击路径，甚至明文禁止要求 Claude“求解这些密码体系安全性所依赖的底层数学问题”。值得关注的是，就连原本专为通过资质审核的安全机构开放的网安特供版 Claude Mythos 5.2 也被纳入了同一拦截网。"
           ]
         },
         {
-          "heading": "两家独立撞线意味着什么：放慢单家研发已挡不住数学窗户纸被捅破",
+          "heading": "合规开发与越界研究如何切分：官方坦承纯数论与新算法设计恐遭误拦",
           "paragraphs": [
-            "比起单一实验室偶然撞大运，两家技术路线与训练配方各异的顶尖实验室在同一时间窗口内“各自独立发现”同一类底层数学弱点，在科学史上释放的信号要强烈得多——这意味着当代前沿推理模型跨过某道算力与强化学习阈值后，自动嗅探经典数论与代数薄弱环节已成为一种可复现的涌现能力。",
-            "两家公司在声明中特别援引图灵奖得主、现代密码学奠基人 Shafi Goldwasser 本周发表的观点指出：“人为放慢合法合规实验室的研究步伐，并不能阻止外部对手做出同样的发现。”换言之，既然数学弱点客观存在且全球不止美国拥有顶尖实验室，唯一有效的防御策略就是在攻击门槛进一步坍塌前抢出全网升级窗口。"
+            "为了避免正常软件研发秩序受损，Anthropic 在公告中划出了三条白名单边界：第一，在应用程序中调用或集成成熟加密组件不受影响；第二，与破解密码无关的通用量子算法研究继续放行；第三，审计加密库工程实现层面的普通代码漏洞（如内存越界或证书校验遗漏）依然合规。",
+            "然而在数学层面上，“验证一套新加密方案是否足够坚固”与“构造一种攻破该数学结构的新方法”往往是一体两面。Anthropic 在说明中罕见地提前承认，新上线的自动化护栏在初期不可避免会误伤部分非违规用途——尤其是正在探索下一代防御性密码原语的设计者，以及研究代数数论、格论与椭圆曲线的纯数学学者。"
           ]
         },
         {
-          "heading": "身体力行砍掉数年缓冲期：2027 上半年全线切入后量子底座",
+          "heading": "密码学界激烈交锋：给合法研究者蒙上眼睛能否挡住风暴",
           "paragraphs": [
-            "为了给外界吃下定心丸，声明明确给出了三颗技术锚点：第一，该弱点与 Anthropic 早前公开的模格理论论文毫无关联；第二，现行 NIST 后量子密码标准（如 ML-KEM 与 ML-DSA）依赖截然不同的数学难题，完全免疫此次发现的弱点；第三，双方绝不公布具体攻击构造与时间表，并已在商用 API 与内部模型上加装专项防滥用护栏。",
-            "最让企业基础设施负责人震动的则是两家巨头给自己立下的军令状：Anthropic 与 OpenAI 已将原本排期在数年之后的内部全系统后量子迁移计划大幅提速至 2027 年上半年收官，核心生产系统更将率先完成替换。对于仍在观望迁移排期的金融与互联网企业而言，2027 年上半年无疑已成为新的行业安全基准线。"
+            "禁令一出迅速在 Hacker News 与密码学社区引发两极激辩。支持者认为，在全网基础设施完成 2027 年后量子迁移之前，前沿闭源实验室有义务防止百万级并发 API 变成自动化零日数学武器的流水线，为根证书与硬件替换争取宝贵缓冲期。",
+            "但以密歇根大学学者撰文《Un cri de Coeur chiffre》为代表的反对声音则直指这一策略的致命悖论：密码系统的可信度从来只建立在经受住公开、反复的高强度攻击检验之上；当开源权重模型在网络攻防靶场中迅速逼近一年前的闭源前沿水平时，禁止大学与防御团队使用最强商业模型做压力测试，无异于在攻防竞速中单方面解除守方武装。"
           ]
         }
       ]
     },
     {
-      "id": "ai-20261206-02",
-      "date": "2026-12-05",
-      "channel": "INTEL",
-      "type": "MODEL",
-      "status": "URGENT",
-      "vendor": "MiniMax",
-      "priority": 95,
-      "impact": "长周期编码 Agent 研发团队、国产算力集群架构师与多模态 API 开发者",
-      "title": "MiniMax 发布 2.74 万亿参数多模态旗舰 MiniMax-M4（66B 激活 / 1M 上下文）：支持将 KV 缓存直卸 SSD，昇腾 950DT 吞吐反超 GB300 小模型",
-      "value_tag": "2.74T/A66B · KV 直卸 SSD",
-      "tldr": "MiniMax 正式推出 2.74 万亿总参数、单 Token 激活 660 亿参数的原生多模态旗舰底座 MiniMax-M4（支持 1M 上下文并即将开放权重），首创 MSA2 稀疏注意力与 MFlashKV 硬盘卸载技术突破显存瓶颈，在华为昇腾 950DT 上跑出超越部分 GB300 竞品的推理吞吐。",
-      "details": [
-        "超大规模 MoE 与多师蒸馏训练：总参数高达 2.74T、每 Token 激活 66B，原生支持文本、图像与视频多模态理解及 1,000,000（1M）上下文；训练端采用“先横向扩群专精强化学习（Forge V2.0）、再经多教师在线策略蒸馏（MOPD）纵向合一”范式，重点攻坚长程软件工程、芯片设计、Computer Use 与 3D/游戏制作。",
-        "破解 HBM 显存墙黑科技：针对异构算力集群的高带宽显存容量掣肘，M4 引入 MiniMax Sparse Attention 2（MSA2）搭配 MFlashKV 架构，支持在不牺牲响应延迟的前提下将运行时长文本 KV Cache 直接卸载至高速 SSD。",
-        "国产算力硬核实测表现：依托模型与底层系统深度协同设计，官方技术报告披露 M4 在华为昇腾 950DT 加速器上实现了极高硬件利用率，单卡推理吞吐与延迟表现甚至优于多款运行在英伟达 GB300 上的更小尺寸开源权重模型。",
-        "双协议 API 即刻可用与开源预告：模型现已上线 MiniMax API（模型 ID 为 MiniMax-M4，官方首推兼容思维链块的 Anthropic 格式端点 https://api.minimax.io/anthropic，亦兼容 OpenAI 格式，海外参考价约 $0.80/M 输入、$0.05/M 缓存、$3.10/M 输出）、M Plan 与 MiniMax Code，GitHub 仓库确认开源权重即将放出。"
-      ],
-      "action_snippet": "https://api.minimax.io/anthropic",
-      "source_platform": "GitHub / MiniMax Official Docs",
-      "source_url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "metric_badge": "2.74T/A66B · 昇腾 950DT 极速推理",
-      "story": [
-        {
-          "heading": "算力受限时代的暴力美学：把开源预备役推上 2.74 万亿参数新量级",
-          "paragraphs": [
-            "当行业普遍以为受限于高端芯片出口管制，国产大模型参数规模将收敛于万亿以内时，MiniMax 给出了截然相反的破局答卷——正式亮出总参数高达 2.74 万亿、单 Token 激活 660 亿参数的原生多模态混合专家旗舰 MiniMax-M4，并明确将其定位为即将开放权重的开源前沿模型。",
-            "为了在不依赖单一海外顶配算力卡的前提下训透如此庞大的稀疏网络，研发团队在万卡级强化学习平台 Forge V2.0 上采用了“先分后合（scale-out-then-scale-in）”策略：先在多组独立算力集群上联合各领域专家并行训练专精模型，随后通过多教师在线策略蒸馏（MOPD）将长程编码、芯片设计、金融分析与视觉三维创作能力无损熔铸进单一底座。"
-          ]
-        },
-        {
-          "heading": "MFlashKV 把百万上下文塞进固态硬盘：昇腾 950DT 跑赢跨代竞品",
-          "paragraphs": [
-            "在百万 Token 长程 Agent 实战中，真正卡脖子的往往不是算力峰值，而是昂贵且紧缺的 HBM 高带宽显存被暴涨的 KV 缓存塞满。MiniMax-M4 给出的系统级解法是将第二代稀疏注意力（MSA2）与自研 MFlashKV 存储引擎深度耦合，直接把运行期历史 KV 缓存异步卸载至大容量 NVMe SSD，同时把预取开销彻底掩盖在计算流水线之下。",
-            "这一软硬协同设计直接改写了国产算力卡的推理性价比曲线：据官方技术报告披露，MiniMax-M4 在华为昇腾 950DT 上的实际解码吞吐与首字延迟不仅大幅领先同类巨型 MoE，甚至跑赢了不少部署在英伟达最新一代 GB300 服务器上的中小尺寸开源模型。"
-          ]
-        },
-        {
-          "heading": "全面拥抱 Anthropic 接口生态：原生交错思考直通终端编码流",
-          "paragraphs": [
-            "值得一线开发者留意的是，MiniMax 在官方文档中首次将 Anthropic 兼容接口（api.minimax.io/anthropic）列为默认首选调用通道，原生支持 thinking 思考块回传、工具调用交错思考（interleaved thinking）以及通过 output_config.effort 动态调节推理深度。",
-            "这意味着正在使用 Claude Code 等原生遵循 Messages API 协议工具链的工程师，只需替换一行 Base URL 与密钥即可零改造切入 MiniMax-M4 的百万上下文编码环境；待后续完整模型权重按计划开源上架后，企业内网也将迎来一款针对国产算力深度调优的超大型底座。"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ai-20261206-03",
-      "date": "2026-12-06",
+      "id": "ai-20261210-02",
+      "date": "2026-12-09",
       "channel": "RADAR",
       "type": "DEAL",
       "status": "URGENT",
-      "vendor": "xAI / ZCode / DeepSeek",
-      "priority": 91,
-      "impact": "独立开发者、开源仓库维护者与高频测试编程大模型的工程师",
-      "title": "周末开发者福利三连：xAI 开放免费申领 $200/月 Grok Ultra 全家桶，ZCode 派送 1 亿 GLM-5.4 免费额度（明早 9 点截止）",
-      "value_tag": "免 $200/月 Ultra · 1 亿免费额度",
-      "tldr": "xAI 正式启动面向工程师与开源维护者的 Grok for Builders 计划，入选即可免费获赠价值 $200/月的 Grok Ultra 订阅（通吃 Grok Build、API 与 Grok Bot）；同时编程工具 ZCode 周末限时派发单号 1 亿 GLM-5.4 免费 Token（北京时间 12 月 7 日 09:00 截止使用），OpenRouter 上的 DeepSeek V4 Flash 缓存价亦暴降 57%。",
+      "vendor": "OpenRouter / Meta / DeepSeek / Qwen",
+      "priority": 95,
+      "impact": "高频调用 API 的编码 Agent 开发者、个人零成本实验用户与多模型网关团队",
+      "title": "OpenRouter 算力大礼包：上新 Meta Muse Ember 1.1（1M 上下文）与 Gemma 4 26B 双免费模型，DeepSeek V4.1 Flash 输入暴降逾 90% 至 $0.0019/M",
+      "value_tag": "新增 2 款免费模型 · 输入 $0.0019/M",
+      "tldr": "OpenRouter 近三日连续上新两款支持工具调用的零成本模型 Meta Muse Ember 1.1（1M 上下文 / 512K 输出）与 Google Gemma 4 26B A4B；同时 DeepSeek V4.1 Flash 系列输入单价断崖式下砍超 90% 至 $0.0019/百万 Token，千问 Qwen4-35B-A3B 全档位再降 60%。",
       "details": [
-        "xAI 免费送 $200/月 Ultra 席位：开发者与开源项目维护者现可登录 grok.com/builders 提交滚动申请，通过后无需支付零售月费即可直接解锁顶配 Grok Ultra 订阅（享 Plus 基础档 50 倍共享用量池，覆盖原名 Cursor 的 Grok Build、Grok API、云端代理 Grok Bot），并获早期未发布模型内测权与工程团队直连通道。",
-        "ZCode 单号白送 1 亿 GLM-5.4 Token（明早截止）：更新至最新版 ZCode 后点击应用内弹窗即可单账号免费领取 100M（1 亿）智谱最新循环架构旗舰 GLM-5.4（1M 上下文，零售价 $1.40/$4.40/M）额度，切换至 Start Plan 即可消耗，可用窗口截至 UTC 时间 12 月 7 日 01:00（北京时间周一早 09:00），先到先得。",
-        "OpenRouter 同步下调 DeepSeek 闪速版价格：实时目录监控显示 deepseek/deepseek-v4-flash-0731 缓存读取单价由 $0.035/M 大砍 57.14% 至 $0.015/M，输出单价由 $0.27/M 下调 33.33% 至 $0.18/M（输入微调至 $0.06/M）。"
+        "两款高规格免费模型入库：新增 meta/muse-ember-1.1:free（1,048,576 上下文、高达 524,288 最大输出、支持工具调用，专为高吞吐编码子任务与文档处理打造）以及 google/gemma-4-26b-a4b-it:free（262,144 上下文、25.2B 总参 / 3.8B 激活 MoE、支持工具调用），输入与输出均为 $0。",
+        "DeepSeek V4.1 Flash 输入击穿十分之一美分：deepseek/deepseek-v4.1-flash（1M 上下文、最大输出扩至 943,718）输入单价从 $0.12/M 狂降 98.42% 至 $0.0019/M（缓存读取同为 $0.0019/M，输出 $0.50/M）；快照版 deepseek-v4.1-flash-1017 输入亦大降 90.5% 至 $0.0019/M（输出回调至 $0.33/M）。",
+        "Qwen4-35B-A3B 发布数日再砍六成：qwen/qwen4-35b-a3b（1M 上下文）在首发地板价基础上全线再降 60%，最新定价低至每百万 Token 输入 $0.024、缓存读取 $0.0012、输出 $0.144。",
+        "目录汰换提醒：此前限免的 baidu/ernie-5.5-flash-preview:free 与匿名测试模型 stealth/tinsel-alpha 已从精选免费池下架，建议脚本绑定上述两款新免费型号替代。"
       ],
-      "action_snippet": "grok.com/builders",
-      "source_platform": "X (@zcode_ai) / xAI Builders",
-      "source_url": "https://x.com/zcode_ai/status/2128838589165531483",
-      "metric_badge": "Ultra 免费申领 · 1 亿 Token 限免"
+      "action_snippet": "meta/muse-ember-1.1:free",
+      "source_platform": "OpenRouter Models Catalog",
+      "source_url": "https://openrouter.ai/models?q=meta%2Fmuse-ember-1.1%3Afree",
+      "metric_badge": "1M 免费模型 + 输入 $0.0019/M"
+    },
+    {
+      "id": "ai-20261210-05",
+      "date": "2026-12-09",
+      "channel": "RADAR",
+      "type": "BUG",
+      "status": "URGENT",
+      "vendor": "Microsoft / OpenAI",
+      "priority": 92,
+      "impact": "所有自建 Microsoft Exchange、SharePoint 及 Windows .NET Framework 服务的企业运维与安全团队",
+      "title": "高危补丁预警：OpenAI Codex 与 Daybreak 挖出微软 .NET 远程代码执行漏洞链 NemesIIS（CVE-2026-142748，CVSS 9.8），可未授权攻陷 Exchange",
+      "value_tag": "CVSS 9.8 满分高危 · 速打微软补丁",
+      "tldr": "安全机构 Searchlight Cyber 借助 OpenAI Codex 与 Daybreak 挖出潜伏于 Windows .NET Framework 运行时编译管线的严重逻辑漏洞链 NemesIIS（CVE-2026-142748，CVSS 9.8），实测可在无需登录情况下远程执行代码接管 Exchange 服务器；微软已发布紧急安全更新，请立即排查修复。",
+      "details": [
+        "漏洞危害与受影响边界：编号 CVE-2026-142748（CVSS 3.1 评分高达 9.8），根源位于 ASP.NET 运行时编译管线（.NET Framework 受影响，现代 .NET 5+ 与 .NET Core 免疫）；OpenAI 实验室用 Codex 对二进制文件做跨产品追踪证实，攻击者可在未登录状态下对 Microsoft Exchange Server 实现远程代码执行（RCE），在 SharePoint Server 上仅需普通内容编辑权限即可触发 RCE，且波及依赖该管线的第三方 Windows 应用。",
+        "AI 辅助协同响应闭环：漏洞由 Searchlight Cyber 研究员 Adam Kues 利用 Codex 与 Daybreak 发现，OpenAI 随即协助完成跨版本边界核验、在补丁出炉前用 Codex 构造验证临时防护规则，并联合上报微软与美国 CISA，赶在野利用发生前完成补丁交付。",
+        "紧急处置建议与防御扩容：请各企业立即盘点所有运行 Windows .NET Framework（尤其是暴露公网的 Exchange 与 SharePoint 节点）的生产主机并安装微软最新安全补丁；OpenAI 同时宣布向开源维护者与关键行业安全团队进一步开放 Daybreak 及联手 Trail of Bits 打造的 Patch the Planet 计划。"
+      ],
+      "action_snippet": "CVE-2026-142748",
+      "source_platform": "OpenAI Security Blog / Microsoft",
+      "source_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "metric_badge": "CVE-2026-142748 · Exchange 未授权 RCE"
     },
     {
       "id": "ai-20261122-01",
@@ -507,6 +484,52 @@
             "抛开官方博客的亮眼榜单，第一批深度测试者也迅速摸清了 Neon 的真实脾气。在 Vals 的代码迁移测试中，Neon 平均只需 160 轮交互即可收工（显著快于 Carbon 的 234 轮与 Hydrogen 的 574 轮），不过最终得分略低于两者；而在 GDP.pdf 评测中，high 档（33.4%）甚至出现了反超 xhigh 档（28.0%）的现象，提醒工程团队并非越贵越好。",
             "真实生产并发同样经受着发布首日的压力考验。测试者 Kimmonismus 记录了 13 轮 Antigravity 重度编码会话中的 762 次工具调用：Neon 展现出极强的指令服从性与缓存友好度——明确禁止使用终端时真的执行了 0 次 Shell 命令，且输入缓存命中率高达 93%；但日志里也实打实录得了 57 次容量报错（capacity errors）与 4 次卡死停摆。",
             "在开发者社区的日常选型投票中，风向也在微妙分化。知名开发者 Theo 开始把 Neon 用于文案生成、Fable 5.2 用于工程实现、Astra 用于玩法试错；fast.ai 创始人 Jeremy Howard 称赞 Neon 的同时将旗下 Solveit 服务的 Astra/Sol 默认选项回退至 6.2 之前版本。不过 Hacker News 上也有重度 Claude 用户指出，尽管 Neon 跑分紧咬甚至超越 Opus 5.5，但在持续数天的复杂工程会话中，Opus 仍更像一位能记住全局的“人类同事”，而部分用户依然吐槽 Antigravity 对谷歌工作区（Workspace）账号与个人账号的开通路径过于绕弯。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-20261206-01",
+      "date": "2026-12-06",
+      "channel": "INTEL",
+      "type": "POLICY",
+      "status": "ACTIVE",
+      "vendor": "Anthropic / OpenAI",
+      "priority": 97,
+      "impact": "全行业安全架构师、金融与云基础设施运维负责人、密码学与监管治理关注者",
+      "title": "Anthropic 与 OpenAI 罕见联合揭开加密警报谜底：两家测试未发布模型时各自独立挖出互联网底层数学弱点，自身系统提速至明年上半年完成迁移",
+      "value_tag": "两大死敌罕见联署 · 揭秘警报源头",
+      "tldr": "Anthropic 与 OpenAI 正式联合发布加密安全声明，首次公开证实美政府 12 月 2 日紧急后量子迁移通告的源头：两家实验室近月在内部测试未发布前沿模型时，各自独立发现了保护现行互联网的部分加密算法存在固有底层数学弱点；双方已封锁攻击方法并把自身核心基础设施的后量子迁移大幅提前至 2027 年上半年。",
+      "details": [
+        "警报源头首次水落石出：两家实验室证实，近几个月各自在对尚未公开发布的新一代模型开展能力评测时，分别独立发现了部分现行互联网加密体系中“原本就一直存在的底层数学弱点”，并第一时间上报美国政府——这正是 12 月 2 日 NSA 等机构发布紧急迁移指南的直接依据。",
+        "明确划清影响边界：声明强调，新发现的数学弱点与 Anthropic 周初发布的格密码（Lattice Cryptography）理论论文完全无关，不影响现行 NIST 后量子密码标准（后者建立在不同数学原理之上），且当前对普通公众尚不构成即时现实威胁。",
+        "自身基建迁移提前数年落地：Anthropic 与 OpenAI 宣布将两家公司内部系统的后量子密码迁移时间表从原定的“数年之后”激进提前至 2027 年上半年内完成（其中关键核心系统将更早切换完毕）。",
+        "严控外泄与商业护栏加码：双方已严格限制相关发现的知悉范围、加固最强大内部模型的安全防线，绝不公开具体攻击路径与发现时间线，并同步升级商用与内部模型拦截护栏以防被用于辅助开发针对现行主流加密的新攻击。"
+      ],
+      "action_snippet": "",
+      "source_platform": "Anthropic & OpenAI Official News",
+      "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "metric_badge": "两巨头独立发现 · 2027H1 完成自迁",
+      "story": [
+        {
+          "heading": "两家头号对手首次单独联署：揭开悬了四天的“密码学黑箱”",
+          "paragraphs": [
+            "过去四天里，从美国国安局（NSA）与九大科技巨头罕见齐发后量子迁移通告，到外网疯传“P=BQP 被证”引发首席科学家亲自辟谣，整个安全圈都在追问同一个问题：前沿 AI 实验室究竟在内部看到了什么？北京时间 12 月 6 日，向来针锋相对的 Anthropic 与 OpenAI 破天荒单独联名发布《关于近期密码学进展的联合声明》，第一次把谜底摆上了台面。",
+            "声明证实，在过去几个月的内部红队评测中，Anthropic 与 OpenAI 的研究人员在测试各自尚未发布的下一代前沿模型时，互不通气却殊途同归地独立挖出了守护现行互联网的部分传统加密算法中潜藏已久的底层数学弱点。两家公司随即启动国家级负责任披露程序上报美国政府，直接促成了 12 月 2 日官方迁移号令的出台。"
+          ]
+        },
+        {
+          "heading": "两家独立撞线意味着什么：放慢单家研发已挡不住数学窗户纸被捅破",
+          "paragraphs": [
+            "比起单一实验室偶然撞大运，两家技术路线与训练配方各异的顶尖实验室在同一时间窗口内“各自独立发现”同一类底层数学弱点，在科学史上释放的信号要强烈得多——这意味着当代前沿推理模型跨过某道算力与强化学习阈值后，自动嗅探经典数论与代数薄弱环节已成为一种可复现的涌现能力。",
+            "两家公司在声明中特别援引图灵奖得主、现代密码学奠基人 Shafi Goldwasser 本周发表的观点指出：“人为放慢合法合规实验室的研究步伐，并不能阻止外部对手做出同样的发现。”换言之，既然数学弱点客观存在且全球不止美国拥有顶尖实验室，唯一有效的防御策略就是在攻击门槛进一步坍塌前抢出全网升级窗口。"
+          ]
+        },
+        {
+          "heading": "身体力行砍掉数年缓冲期：2027 上半年全线切入后量子底座",
+          "paragraphs": [
+            "为了给外界吃下定心丸，声明明确给出了三颗技术锚点：第一，该弱点与 Anthropic 早前公开的模格理论论文毫无关联；第二，现行 NIST 后量子密码标准（如 ML-KEM 与 ML-DSA）依赖截然不同的数学难题，完全免疫此次发现的弱点；第三，双方绝不公布具体攻击构造与时间表，并已在商用 API 与内部模型上加装专项防滥用护栏。",
+            "最让企业基础设施负责人震动的则是两家巨头给自己立下的军令状：Anthropic 与 OpenAI 已将原本排期在数年之后的内部全系统后量子迁移计划大幅提速至 2027 年上半年收官，核心生产系统更将率先完成替换。对于仍在观望迁移排期的金融与互联网企业而言，2027 年上半年无疑已成为新的行业安全基准线。"
           ]
         }
       ]
@@ -1182,6 +1205,52 @@
       "source_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
     },
     {
+      "id": "ai-20261206-02",
+      "date": "2026-12-05",
+      "channel": "INTEL",
+      "type": "MODEL",
+      "status": "ACTIVE",
+      "vendor": "MiniMax",
+      "priority": 95,
+      "impact": "长周期编码 Agent 研发团队、国产算力集群架构师与多模态 API 开发者",
+      "title": "MiniMax 发布 2.74 万亿参数多模态旗舰 MiniMax-M4（66B 激活 / 1M 上下文）：支持将 KV 缓存直卸 SSD，昇腾 950DT 吞吐反超 GB300 小模型",
+      "value_tag": "2.74T/A66B · KV 直卸 SSD",
+      "tldr": "MiniMax 正式推出 2.74 万亿总参数、单 Token 激活 660 亿参数的原生多模态旗舰底座 MiniMax-M4（支持 1M 上下文并即将开放权重），首创 MSA2 稀疏注意力与 MFlashKV 硬盘卸载技术突破显存瓶颈，在华为昇腾 950DT 上跑出超越部分 GB300 竞品的推理吞吐。",
+      "details": [
+        "超大规模 MoE 与多师蒸馏训练：总参数高达 2.74T、每 Token 激活 66B，原生支持文本、图像与视频多模态理解及 1,000,000（1M）上下文；训练端采用“先横向扩群专精强化学习（Forge V2.0）、再经多教师在线策略蒸馏（MOPD）纵向合一”范式，重点攻坚长程软件工程、芯片设计、Computer Use 与 3D/游戏制作。",
+        "破解 HBM 显存墙黑科技：针对异构算力集群的高带宽显存容量掣肘，M4 引入 MiniMax Sparse Attention 2（MSA2）搭配 MFlashKV 架构，支持在不牺牲响应延迟的前提下将运行时长文本 KV Cache 直接卸载至高速 SSD。",
+        "国产算力硬核实测表现：依托模型与底层系统深度协同设计，官方技术报告披露 M4 在华为昇腾 950DT 加速器上实现了极高硬件利用率，单卡推理吞吐与延迟表现甚至优于多款运行在英伟达 GB300 上的更小尺寸开源权重模型。",
+        "双协议 API 即刻可用与开源预告：模型现已上线 MiniMax API（模型 ID 为 MiniMax-M4，官方首推兼容思维链块的 Anthropic 格式端点 https://api.minimax.io/anthropic，亦兼容 OpenAI 格式，海外参考价约 $0.80/M 输入、$0.05/M 缓存、$3.10/M 输出）、M Plan 与 MiniMax Code，GitHub 仓库确认开源权重即将放出。"
+      ],
+      "action_snippet": "https://api.minimax.io/anthropic",
+      "source_platform": "GitHub / MiniMax Official Docs",
+      "source_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "metric_badge": "2.74T/A66B · 昇腾 950DT 极速推理",
+      "story": [
+        {
+          "heading": "算力受限时代的暴力美学：把开源预备役推上 2.74 万亿参数新量级",
+          "paragraphs": [
+            "当行业普遍以为受限于高端芯片出口管制，国产大模型参数规模将收敛于万亿以内时，MiniMax 给出了截然相反的破局答卷——正式亮出总参数高达 2.74 万亿、单 Token 激活 660 亿参数的原生多模态混合专家旗舰 MiniMax-M4，并明确将其定位为即将开放权重的开源前沿模型。",
+            "为了在不依赖单一海外顶配算力卡的前提下训透如此庞大的稀疏网络，研发团队在万卡级强化学习平台 Forge V2.0 上采用了“先分后合（scale-out-then-scale-in）”策略：先在多组独立算力集群上联合各领域专家并行训练专精模型，随后通过多教师在线策略蒸馏（MOPD）将长程编码、芯片设计、金融分析与视觉三维创作能力无损熔铸进单一底座。"
+          ]
+        },
+        {
+          "heading": "MFlashKV 把百万上下文塞进固态硬盘：昇腾 950DT 跑赢跨代竞品",
+          "paragraphs": [
+            "在百万 Token 长程 Agent 实战中，真正卡脖子的往往不是算力峰值，而是昂贵且紧缺的 HBM 高带宽显存被暴涨的 KV 缓存塞满。MiniMax-M4 给出的系统级解法是将第二代稀疏注意力（MSA2）与自研 MFlashKV 存储引擎深度耦合，直接把运行期历史 KV 缓存异步卸载至大容量 NVMe SSD，同时把预取开销彻底掩盖在计算流水线之下。",
+            "这一软硬协同设计直接改写了国产算力卡的推理性价比曲线：据官方技术报告披露，MiniMax-M4 在华为昇腾 950DT 上的实际解码吞吐与首字延迟不仅大幅领先同类巨型 MoE，甚至跑赢了不少部署在英伟达最新一代 GB300 服务器上的中小尺寸开源模型。"
+          ]
+        },
+        {
+          "heading": "全面拥抱 Anthropic 接口生态：原生交错思考直通终端编码流",
+          "paragraphs": [
+            "值得一线开发者留意的是，MiniMax 在官方文档中首次将 Anthropic 兼容接口（api.minimax.io/anthropic）列为默认首选调用通道，原生支持 thinking 思考块回传、工具调用交错思考（interleaved thinking）以及通过 output_config.effort 动态调节推理深度。",
+            "这意味着正在使用 Claude Code 等原生遵循 Messages API 协议工具链的工程师，只需替换一行 Base URL 与密钥即可零改造切入 MiniMax-M4 的百万上下文编码环境；待后续完整模型权重按计划开源上架后，企业内网也将迎来一款针对国产算力深度调优的超大型底座。"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ai-20261202-02",
       "date": "2026-12-01",
       "channel": "INTEL",
@@ -1397,6 +1466,45 @@
       "action_snippet": "",
       "source_platform": "OpenAI News",
       "source_url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers"
+    },
+    {
+      "id": "ai-20261210-03",
+      "date": "2026-12-09",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "Google Cloud / Workspace",
+      "priority": 94,
+      "impact": "Google Workspace 企业订阅客户、跨生态 SaaS 办公管理员与企业 IT 架构师",
+      "title": "Google 面向全球企业推开通用办公代理 Gemini Agent 与数字同事 Minis：打破门户壁垒，原生支持在 Workspace 内调用 Claude 与 OpenAI",
+      "value_tag": "全球企业上线 · 原生兼容三大厂模型",
+      "tldr": "Google 宣布结束内测，面向全球 Google Workspace 商业与企业客户分批上线通用办公代理 Gemini Agent 及可一句话定制的专项数字同事 Minis，并罕见打破模型绑定，允许企业在统一安全控制平面内直接选用 Anthropic Claude 与 OpenAI 模型。",
+      "details": [
+        "深度嵌入全家桶协作流：Gemini Agent 原生进驻 Gmail 与 Google Chat（承接来件指派并在对外发信前请求人工审批）、Docs/Sheets/Slides（作为团队与 AI 实时协同编辑提案、台账与演示文稿的画布），并以 Google Drive 作为全局组织记忆库；首批面向 Business Starter、Standard 与 Plus 新自服务客户上线，数周内覆盖全系企业版。",
+        "一句话捏出专项同事 Minis：同步推出针对固定岗位或长期项目的轻量化代理 Minis（如新客入职引导、每周销售漏斗周报），支持直接在邮件线程、Google Chat @提及与文档评论区呼出；今日率先开放个人版 Personal Minis，跨团队共享版 Team Minis 即将跟进。",
+        "罕见纳管死敌旗舰底座：除自家 Gemini 4 系列外，企业管理员可在全新 IT 实时控制台中授权 Gemini Agent 直接调用 Anthropic Claude（Opus 5.5 / Sonnet 5.5）及 OpenAI 模型，在同一数据围栏内统一管控模型权限、Agent 行为与实时账单消耗。",
+        "企业插件生态扩容：同日宣布深化与 Salesforce 的跨平台工作流互通，并首批上线来自 GitHub、Atlassian、Box 等厂商的逾 20 款官方 MCP 合作伙伴插件。"
+      ],
+      "action_snippet": "",
+      "source_platform": "9to5Google / Google Cloud",
+      "source_url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
+      "metric_badge": "Workspace 全量铺开 · 兼容 Claude/OpenAI",
+      "story": [
+        {
+          "heading": "正面迎击 OpenAI Dots：把二十亿人的日常办公套件变成多智能体工位",
+          "paragraphs": [
+            "就在 OpenAI 将主动型个人助理 Dots 下放至 $20/月 Plus 档位并积极渗透企业工作区一周后，坐拥庞大企业邮箱与文档基本盘的 Google 于 12 月 9 日正式发起全面反击——宣布今年 10 月亮相的企业通用代理 Gemini Agent 结束封闭测试开启全球铺开，同时祭出对标竞品的定制化小助手形态“Minis”。",
+            "在分工设计上，Google 没有把所有任务塞进单一聊天侧边栏，而是按真实职场习惯拆成了两层：全局 Gemini Agent 负责跨 Gmail、Drive 与四大文档套件统筹调度；而员工用自然语言几秒钟就能捏出来的 Minis 则像一个个专职实习生，带着独立头像驻守在具体项目里，团队成员只需在 Google Chat 里顺手 @ 一下或在 Docs 批注里点名，就能让它自动拉取最新数据更新周报表格。"
+          ]
+        },
+        {
+          "heading": "最务实的战略退让：宁可放 Claude 与 OpenAI 进门，绝不丢掉入口控制权",
+          "paragraphs": [
+            "整场发布最令企业架构师意外的转折，在于 Google 彻底放弃了“自家办公软件只准跑自家大模型”的封闭执念。新版 Gemini Agent 原生支持客户在后台直接勾选接入竞争对手 Anthropic 的 Claude 系列以及 OpenAI 模型，与 Gemini 4 并列运行在 Google Workspace 的同一套权限与审计体系之下。",
+            "这一取舍折射出 2026 年末企业 AI 战场的核心逻辑剧变：许多大型客户在编码审查偏好 Claude、在通用文档检索青睐 Gemini 4、在特定业务流又依赖 GPT 系列。Google 敏锐地意识到，与其因为模型绑定逼着员工把机密文档导出到第三方平台，不如主动敞开底座把竞品模型变成自家控制平面下的“可插拔算力”，从而牢牢锁死企业身份认证、Drive 组织记忆与 20 余款 MCP 核心插件的总入口。"
+          ]
+        }
+      ]
     },
     {
       "id": "ai-20261202-10",
@@ -1832,6 +1940,28 @@
       "action_snippet": "",
       "source_platform": "GitHub Releases",
       "source_url": "https://github.com/langgenius/dify/releases/tag/1.20.0"
+    },
+    {
+      "id": "ai-20261210-04",
+      "date": "2026-12-08",
+      "channel": "INTEL",
+      "type": "MODEL",
+      "status": "ACTIVE",
+      "vendor": "Google DeepMind",
+      "priority": 93,
+      "impact": "视觉设计师、前端与游戏美术流水线、Gemini API 多模态开发者",
+      "title": "Google DeepMind 发布生图与精修模型 Nano Banana 3：支持图像自动拆解可编辑图层、单物体隔离重绘与 8K 超分，API 定价 $1.5/$7.5",
+      "value_tag": "原图自动拆图层 · 直出 8K 与透明底",
+      "tldr": "Google DeepMind 正式推出接棒 2.1 世代的旗舰视觉生成与编辑模型 Nano Banana 3，主打将单张画面自动拆分为独立可编辑图层、零破坏单物体局部修改、原生透明背景与最高 8K 放大，同步登陆 Gemini 全家桶、Adobe、Figma 及开发者 API。",
+      "details": [
+        "图层级非破坏性精修：突破以往“改一处毁全局”的整图重绘痛点，Nano Banana 3 可精准识别场景内独立物体并将图像拆分为多个可编辑图层，支持单独改色、替换文字、抠出原生透明通道背景而保持其余像素纹丝不动。",
+        "多轮角色一致性与 8K 输出：显著增强跨多轮对话追改时的人物五官、服饰与自定义画风锁定能力（同步为 Android 版 Gemini Notebook 带来多格漫画生成功能），并原生支持最高 8K 分辨率高清放大。",
+        "全渠道即刻上线与 API 定价：即日起全面接入 Gemini App、Google Search、Google Flow、Google AI Studio 以及第三方设计工具 Adobe 与 Figma；OpenRouter 与官方 API（google/gemini-nano-banana-3，支持 131K 上下文与工具调用）定价为每百万 Token 输入 $1.50、输出 $7.50。"
+      ],
+      "action_snippet": "google/gemini-nano-banana-3",
+      "source_platform": "Google Official AI Blog",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "metric_badge": "自动拆图层 · 8K 超分 · $1.5/$7.5"
     },
     {
       "id": "ai-20261202-03",
@@ -2634,6 +2764,28 @@
       "source_url": "https://github.com/OpenHands/OpenHands/issues/19823"
     },
     {
+      "id": "ai-20261206-03",
+      "date": "2026-12-06",
+      "channel": "RADAR",
+      "type": "DEAL",
+      "status": "ACTIVE",
+      "vendor": "xAI / ZCode / DeepSeek",
+      "priority": 91,
+      "impact": "独立开发者、开源仓库维护者与高频测试编程大模型的工程师",
+      "title": "周末开发者福利三连：xAI 开放免费申领 $200/月 Grok Ultra 全家桶，ZCode 派送 1 亿 GLM-5.4 免费额度（明早 9 点截止）",
+      "value_tag": "免 $200/月 Ultra · 1 亿免费额度",
+      "tldr": "xAI 正式启动面向工程师与开源维护者的 Grok for Builders 计划，入选即可免费获赠价值 $200/月的 Grok Ultra 订阅（通吃 Grok Build、API 与 Grok Bot）；同时编程工具 ZCode 周末限时派发单号 1 亿 GLM-5.4 免费 Token（北京时间 12 月 7 日 09:00 截止使用），OpenRouter 上的 DeepSeek V4 Flash 缓存价亦暴降 57%。",
+      "details": [
+        "xAI 免费送 $200/月 Ultra 席位：开发者与开源项目维护者现可登录 grok.com/builders 提交滚动申请，通过后无需支付零售月费即可直接解锁顶配 Grok Ultra 订阅（享 Plus 基础档 50 倍共享用量池，覆盖原名 Cursor 的 Grok Build、Grok API、云端代理 Grok Bot），并获早期未发布模型内测权与工程团队直连通道。",
+        "ZCode 单号白送 1 亿 GLM-5.4 Token（明早截止）：更新至最新版 ZCode 后点击应用内弹窗即可单账号免费领取 100M（1 亿）智谱最新循环架构旗舰 GLM-5.4（1M 上下文，零售价 $1.40/$4.40/M）额度，切换至 Start Plan 即可消耗，可用窗口截至 UTC 时间 12 月 7 日 01:00（北京时间周一早 09:00），先到先得。",
+        "OpenRouter 同步下调 DeepSeek 闪速版价格：实时目录监控显示 deepseek/deepseek-v4-flash-0731 缓存读取单价由 $0.035/M 大砍 57.14% 至 $0.015/M，输出单价由 $0.27/M 下调 33.33% 至 $0.18/M（输入微调至 $0.06/M）。"
+      ],
+      "action_snippet": "grok.com/builders",
+      "source_platform": "X (@zcode_ai) / xAI Builders",
+      "source_url": "https://x.com/zcode_ai/status/2128838589165531483",
+      "metric_badge": "Ultra 免费申领 · 1 亿 Token 限免"
+    },
+    {
       "id": "ai-20261202-11",
       "date": "2026-12-02",
       "channel": "INTEL",
@@ -2964,6 +3116,28 @@
       "action_snippet": "",
       "source_platform": "GitHub Issues",
       "source_url": "https://github.com/open-webui/open-webui/issues/34646"
+    },
+    {
+      "id": "ai-20261210-06",
+      "date": "2026-12-09",
+      "channel": "REVIEW",
+      "type": "BENCHMARK",
+      "status": "ACTIVE",
+      "vendor": "英国 AI 安全研究所 (AISI) / Moonshot AI",
+      "priority": 90,
+      "impact": "企业蓝军防御团队、开源模型安全评估机构与政企风险合规负责人",
+      "title": "英国 AI 安全研究所（AISI）实测报告：月之暗面开源模型 Kimi K3.1 Pro 自主网络攻防能力已追平美国严格受限版 Claude Mythos",
+      "value_tag": "开源首追平受限闭源 · 6 个月代差抹平",
+      "tldr": "英国 AI 安全研究所（AISI）于 12 月 9 日发布评测报告指出，月之暗面今秋开源的 Kimi K3.1 Pro 在模拟企业内网与脆弱网站自主渗透靶场中，实战表现已与美国严格限制准入的 Anthropic Claude Mythos 持平，标志着今年 6 月的前沿网安攻击能力现已可通过公开权重免费下载运行。",
+      "details": [
+        "开源底座首次追平特许闭源防线：在配备基础安全控制与实时杀毒软件的仿真商业网络靶场中，Kimi K3.1 Pro 能够自主绕过实时防病毒拦截并完成网站与内网渗透，整体成功率追平今年 6 月因威力过强曾一度受美方出口管控、至今仅向白名单机构开放的 Claude Mythos。",
+        "本地去护栏不可撤回特性：报告特别指出，与运行在云厂商机房内、可随时追加密码分析禁令的闭源模型不同，Kimi K3.1 Pro 作为公开权重模型在靶场测试中对研究人员的渗透指令零拒绝，且一旦发布下载便无法从外部远程召回或强加在线过滤。",
+        "企业安全水位线被迫全面抬升：AISI 总结称“2026 年 6 月处于最前沿的网安能力如今已完全公开可得”，安全厂商 ESET 专家亦警告常规自动化漏洞利用已零门槛扩散，政企机构不能再寄希望于上游模型商的 API 封禁，必须依靠自动化打补丁与内网零信任隔离自保。"
+      ],
+      "action_snippet": "",
+      "source_platform": "The Guardian / UK AISI Report",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+      "metric_badge": "追平 Claude Mythos · 绕过实时杀软"
     },
     {
       "id": "ai-20261205-04",
@@ -4451,6 +4625,28 @@
       "source_url": "https://www.youtube.com/watch?v=vlfCjWuv4es"
     },
     {
+      "id": "ai-20261210-07",
+      "date": "2026-12-08",
+      "channel": "INTEL",
+      "type": "MODEL",
+      "status": "ACTIVE",
+      "vendor": "数论学界动态 / Anthropic (尚未验证)",
+      "priority": 86,
+      "impact": "数学与形式化验证研究者、AI 科学发现追踪者",
+      "title": "作者单方宣称（尚未验证 / 待学界独立复核）：数学家 Alpöge 称重度借助 Claude 攻克 ABC 猜想、有效 Mordell 与 Vojta 猜想（HN 770 赞）",
+      "value_tag": "作者单方宣称 · 待论文与同行复核",
+      "tldr": "数论学者 Levent Alpöge 在 X 发文单方宣称，其与一位暂未具名的合作者在重度使用 Claude 的辅助下，拿下了包含数域一致 ABC 猜想、有效 Roth 定理、有效 Mordell 猜想与 Vojta 猜想在内的多项现代数论皇冠级难题；该声明目前尚未附带公开论文或形式化证明代码，亟待数学界独立严格核查。",
+      "details": [
+        "单方宣称清单（HN 770 赞 / 745 评）：账号 @__alpoge__ 发文称，在广义黎曼猜想（GRH）相关工作数日后，其团队重度依赖 Claude 连续取得四项结果：数域上一致且一阶最优的 ABC 猜想（含 Szpiro 猜想）、有效 Roth 定理（含子空间定理）、有效 Mordell 猜想（含 Shafarevich 猜想）以及高维丢番图核心 Vojta 猜想。",
+        "确定性严格分级提示（尚未验证）：截至发稿，作者仅在社交平台贴出结论目录，尚未上传完整预印本手稿，亦未放出可供计算机自动核验的 Lean 4 形式化证明仓库，全部宣称均处于“个人单方声明、零同行评审验证”状态。",
+        "学界审慎观望原因：ABC 猜想与 Vojta 猜想历史上曾多次出现轰动性证明宣称但最终在漫长同行审查中暴露出细微逻辑裂痕的先例，技术社区普遍呼吁在完整手稿公开并通过顶尖数论专家或形式化证明器逐行检验前保持高度审慎。"
+      ],
+      "action_snippet": "",
+      "source_platform": "X (@__alpoge__, HN 770 pts)",
+      "source_url": "https://x.com/__alpoge__/status/2130080183470411888",
+      "metric_badge": "HN 770 赞 · 作者宣称待独立复核"
+    },
+    {
       "id": "ai-20261206-04",
       "date": "2026-12-05",
       "channel": "INTEL",
@@ -4864,6 +5060,28 @@
       "action_snippet": "",
       "source_platform": "Hacker News",
       "source_url": "https://www.cs.cmu.edu/learn/"
+    },
+    {
+      "id": "ai-20261210-08",
+      "date": "2026-12-09",
+      "channel": "RADAR",
+      "type": "HACK",
+      "status": "ACTIVE",
+      "vendor": "端侧推理社区 / Qwen / Google",
+      "priority": 85,
+      "impact": "端侧 NPU 推理工程师、移动端离线大模型极客与 C/C++ 系统程序员",
+      "title": "极客用 Gemini 4 Neon 从零手搓纯 C 引擎在折叠屏手机 NPU 直跑 Qwen4-35B-A3B：仅占 6GB 内存，预填充达 520 tok/s、生成 22 tok/s",
+      "value_tag": "12GB 手机跑 35B+20B · 22 tok/s",
+      "tldr": "开发者 Paolo Rosson 分享硬核端侧实践：借助 Gemini 4 Neon 从零编写不依赖 llama.cpp 与高通 QNN 的裸金属纯 C 推理引擎，在 12GB 内存的三星 Galaxy Z Fold 8 手机 NPU 上仅用 6GB 内存即跑通 Qwen4-35B-A3B（外加 20B 词表嵌入），自测阅读达 520 tok/s、输出达 22 tok/s。",
+      "details": [
+        "极致单芯片专精策略：完全抛弃通用推理框架包袱（零 llama.cpp、零厂商黑盒 QNN 封装），由 Gemini 4 Neon 辅助专门针对单一芯片（Galaxy Z Fold 8 NPU）与单一模型结构（Qwen4-35B-A3B + 20B N-gram 查表层）手写底层纯 C 执行引擎。",
+        "作者自测手机端吞吐指标：在总内存 12GB 的量产折叠屏手机上将运行内存压进 6GB 以内，跑出约 520 tok/s 的提示词预填充阅读速度与约 22 tok/s 的实时解码吐字速度，达到流畅离线交互水准。",
+        "架构红利验证：该实测直观印证了 Qwen4“3B 极低激活 MoE + 线性注意力省 KV 缓存 + 20B 磁盘/内存稀疏查表不占算力”架构对手机与轻薄本离线部署的降维跨代优势。"
+      ],
+      "action_snippet": "",
+      "source_platform": "X (@redp314, Show HN)",
+      "source_url": "https://x.com/redp314/status/2130027338125721705",
+      "metric_badge": "6GB 内存跑 35B · 520/22 tok/s"
     },
     {
       "id": "ai-20261202-13",
