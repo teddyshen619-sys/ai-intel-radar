@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:05:40.497642+00:00",
+  "updated_at": "2026-12-09T14:41:05.076530+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -98,11 +98,11 @@
       "vendor": "DeepSeek",
       "created_at": "2026-09-10T06:21:25+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.05,
+      "input_per_m": 0.12,
       "output_per_m": 0.48,
       "is_free": false,
-      "cache_read_per_m": 0.018,
-      "max_completion_tokens": 943718,
+      "cache_read_per_m": 0.0024,
+      "max_completion_tokens": 393216,
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on..."
@@ -128,10 +128,10 @@
       "vendor": "DeepSeek",
       "created_at": "2026-08-12T15:42:44+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.1948,
+      "input_per_m": 0.1294,
       "output_per_m": 4.4,
       "is_free": false,
-      "cache_read_per_m": 0.19,
+      "cache_read_per_m": 0.13,
       "max_completion_tokens": 393216,
       "supports_tools": true,
       "expiration_date": null,
@@ -151,6 +151,21 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows...."
+    },
+    {
+      "id": "google/gemini-nano-banana-3",
+      "name": "Google: Nano Banana 3",
+      "vendor": "Google",
+      "created_at": "2026-12-08T17:02:46+00:00",
+      "context_length": 131072,
+      "input_per_m": 1.5,
+      "output_per_m": 7.5,
+      "is_free": false,
+      "cache_read_per_m": null,
+      "max_completion_tokens": 65536,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text...."
     },
     {
       "id": "google/gemini-4-neon",
@@ -213,21 +228,6 @@
       "description": "Gemini Omni 1.2 Flash is Google's native multimodal video generation and editing model, the successor to Gemini Omni 1.1 Flash. It generates clips up to 15 seconds long with native..."
     },
     {
-      "id": "google/gemini-omni-1.1-flash",
-      "name": "Google: Gemini Omni 1.1 Flash",
-      "vendor": "Google",
-      "created_at": "2026-11-04T20:54:28+00:00",
-      "context_length": 131072,
-      "input_per_m": 1.5,
-      "output_per_m": 9.0,
-      "is_free": false,
-      "cache_read_per_m": null,
-      "max_completion_tokens": 65536,
-      "supports_tools": false,
-      "expiration_date": null,
-      "description": "Gemini Omni 1.1 Flash is Google's native multimodal video generation and editing model, the generally available successor to Gemini Omni Flash Preview. It is suited for text-to-video, image-to-video, first and..."
-    },
-    {
       "id": "google/gemma-4-26b-a4b-it:free",
       "name": "Google: Gemma 4 26B A4B  (free)",
       "vendor": "Google",
@@ -256,6 +256,21 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used..."
+    },
+    {
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "vendor": "Meta",
+      "created_at": "2026-12-08T14:53:55+00:00",
+      "context_length": 1048576,
+      "input_per_m": 0.0,
+      "output_per_m": 0.0,
+      "is_free": true,
+      "cache_read_per_m": null,
+      "max_completion_tokens": 524288,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document..."
     },
     {
       "id": "meta-llama/llama-guard-4-12b",
@@ -563,10 +578,10 @@
       "vendor": "Qwen",
       "created_at": "2026-12-04T02:21:08+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.06,
-      "output_per_m": 0.36,
+      "input_per_m": 0.024,
+      "output_per_m": 0.144,
       "is_free": false,
-      "cache_read_per_m": 0.003,
+      "cache_read_per_m": 0.0012,
       "max_completion_tokens": 65536,
       "supports_tools": true,
       "expiration_date": null,
@@ -661,21 +676,6 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool..."
-    },
-    {
-      "id": "stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
-      "vendor": "Stealth",
-      "created_at": "2026-12-04T02:40:12+00:00",
-      "context_length": 1048576,
-      "input_per_m": 0.0,
-      "output_per_m": 0.0,
-      "is_free": true,
-      "cache_read_per_m": null,
-      "max_completion_tokens": 943718,
-      "supports_tools": true,
-      "expiration_date": "2026-12-08",
-      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,..."
     }
   ]
 }

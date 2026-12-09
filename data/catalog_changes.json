@@ -1,36 +1,60 @@
 {
-  "updated_at": "2026-12-08T14:05:40.497642+00:00",
-  "previous_updated_at": "2026-12-07T14:17:06.100630+00:00",
+  "updated_at": "2026-12-09T14:41:05.076530+00:00",
+  "previous_updated_at": "2026-12-08T14:05:40.497642+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
-  "new_free": [],
+  "new_free": [
+    "meta/muse-ember-1.1:free"
+  ],
   "price_changes": [
     {
-      "id": "deepseek/deepseek-v4-flash-0731",
+      "id": "deepseek/deepseek-v4.1-flash",
+      "field": "input_per_m",
+      "old": 0.05,
+      "new": 0.12,
+      "change_pct": 140.0
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "field": "cache_read_per_m",
+      "old": 0.018,
+      "new": 0.0024,
+      "change_pct": -86.67
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "field": "input_per_m",
+      "old": 0.1948,
+      "new": 0.1294,
+      "change_pct": -33.57
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "field": "cache_read_per_m",
+      "old": 0.19,
+      "new": 0.13,
+      "change_pct": -31.58
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
       "field": "input_per_m",
       "old": 0.06,
-      "new": 0.0458,
-      "change_pct": -23.67
+      "new": 0.024,
+      "change_pct": -60.0
     },
     {
-      "id": "deepseek/deepseek-v4-flash-0731",
+      "id": "qwen/qwen4-35b-a3b",
       "field": "output_per_m",
-      "old": 0.18,
-      "new": 0.27,
-      "change_pct": 50.0
+      "old": 0.36,
+      "new": 0.144,
+      "change_pct": -60.0
     },
     {
-      "id": "deepseek/deepseek-v4-flash-0731",
+      "id": "qwen/qwen4-35b-a3b",
       "field": "cache_read_per_m",
-      "old": 0.015,
-      "new": 0.035,
-      "change_pct": 133.33
+      "old": 0.003,
+      "new": 0.0012,
+      "change_pct": -60.0
     }
   ],
-  "expiring": [
-    {
-      "id": "stealth/tinsel-alpha",
-      "expiration_date": "2026-12-08",
-      "days_remaining": 0
-    }
-  ]
+  "expiring": []
 }
