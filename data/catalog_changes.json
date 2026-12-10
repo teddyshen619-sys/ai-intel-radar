@@ -1,64 +1,59 @@
 {
-  "updated_at": "2026-12-09T16:51:24.949455+00:00",
-  "previous_updated_at": "2026-12-09T14:41:05.076530+00:00",
+  "updated_at": "2026-12-10T08:57:10.485784+00:00",
+  "previous_updated_at": "2026-12-09T16:51:24.949455+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
-  "new_free": [],
+  "new_free": [
+    "google/gemma-4-31b-it:free"
+  ],
   "price_changes": [
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "field": "input_per_m",
-      "old": 0.02,
-      "new": 0.0019,
-      "change_pct": -90.5
+      "old": 0.0019,
+      "new": 0.045,
+      "change_pct": 2268.42
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "field": "output_per_m",
-      "old": 0.2,
-      "new": 0.33,
-      "change_pct": 65.0
+      "old": 0.33,
+      "new": 0.25,
+      "change_pct": -24.24
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "field": "cache_read_per_m",
-      "old": 0.001,
-      "new": 0.0019,
-      "change_pct": 90.0
+      "old": 0.0019,
+      "new": 0.0025,
+      "change_pct": 31.58
     },
     {
       "id": "deepseek/deepseek-v4.1-flash",
       "field": "input_per_m",
-      "old": 0.12,
-      "new": 0.0019,
-      "change_pct": -98.42
+      "old": 0.0019,
+      "new": 0.12,
+      "change_pct": 6215.79
     },
     {
       "id": "deepseek/deepseek-v4.1-flash",
       "field": "cache_read_per_m",
-      "old": 0.0024,
-      "new": 0.0019,
-      "change_pct": -20.83
+      "old": 0.0019,
+      "new": 0.0024,
+      "change_pct": 26.32
     },
     {
-      "id": "deepseek/deepseek-v4-flash-0731",
+      "id": "deepseek/deepseek-v4-pro-0813",
       "field": "input_per_m",
-      "old": 0.0458,
-      "new": 0.06,
-      "change_pct": 31.0
+      "old": 0.1294,
+      "new": 0.2985,
+      "change_pct": 130.68
     },
     {
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "field": "output_per_m",
-      "old": 0.27,
-      "new": 0.18,
-      "change_pct": -33.33
-    },
-    {
-      "id": "deepseek/deepseek-v4-flash-0731",
+      "id": "deepseek/deepseek-v4-pro-0813",
       "field": "cache_read_per_m",
-      "old": 0.035,
-      "new": 0.015,
-      "change_pct": -57.14
+      "old": 0.13,
+      "new": 0.3,
+      "change_pct": 130.77
     }
   ],
   "expiring": []

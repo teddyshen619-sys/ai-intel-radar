@@ -1,47 +1,47 @@
 # 每日开源与厂商情报雷达
 
-北京时间 2026-12-10 00:51 · 去重后 **221** 条
+北京时间 2026-12-10 16:57 · 去重后 **238** 条
 
 ## 模型价格与免费额度异动速报
 
-精选目录新增免费型号 **0** 个 · 显著调价 **3** 个模型 · 30 天内到期 **0** 个
+精选目录新增免费型号 **1** 个 · 显著调价 **3** 个模型 · 30 天内到期 **0** 个
 
-- **输入调价** · [deepseek/deepseek-v4.1-flash-1017](https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4.1-flash-1017) · 0.02 → 0.0019 美元 / 百万 token（-90.5%）
-- **输出调价** · [deepseek/deepseek-v4.1-flash-1017](https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4.1-flash-1017) · 0.2 → 0.33 美元 / 百万 token（+65%）
-- **缓存读取调价** · [deepseek/deepseek-v4.1-flash-1017](https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4.1-flash-1017) · 0.001 → 0.0019 美元 / 百万 token（+90%）
-- **输入调价** · [deepseek/deepseek-v4.1-flash](https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4.1-flash) · 0.12 → 0.0019 美元 / 百万 token（-98.42%）
-- **缓存读取调价** · [deepseek/deepseek-v4.1-flash](https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4.1-flash) · 0.0024 → 0.0019 美元 / 百万 token（-20.83%）
-- **输入调价** · [deepseek/deepseek-v4-flash-0731](https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4-flash-0731) · 0.0458 → 0.06 美元 / 百万 token（+31%）
-- **输出调价** · [deepseek/deepseek-v4-flash-0731](https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4-flash-0731) · 0.27 → 0.18 美元 / 百万 token（-33.33%）
-- **缓存读取调价** · [deepseek/deepseek-v4-flash-0731](https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4-flash-0731) · 0.035 → 0.015 美元 / 百万 token（-57.14%）
+- **新增免费** · [google/gemma-4-31b-it:free](https://openrouter.ai/models?q=google%2Fgemma-4-31b-it%3Afree)
+- **输入调价** · [deepseek/deepseek-v4.1-flash-1017](https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4.1-flash-1017) · 0.0019 → 0.045 美元 / 百万 token（+2268.42%）
+- **输出调价** · [deepseek/deepseek-v4.1-flash-1017](https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4.1-flash-1017) · 0.33 → 0.25 美元 / 百万 token（-24.24%）
+- **缓存读取调价** · [deepseek/deepseek-v4.1-flash-1017](https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4.1-flash-1017) · 0.0019 → 0.0025 美元 / 百万 token（+31.58%）
+- **输入调价** · [deepseek/deepseek-v4.1-flash](https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4.1-flash) · 0.0019 → 0.12 美元 / 百万 token（+6215.79%）
+- **缓存读取调价** · [deepseek/deepseek-v4.1-flash](https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4.1-flash) · 0.0019 → 0.0024 美元 / 百万 token（+26.32%）
+- **输入调价** · [deepseek/deepseek-v4-pro-0813](https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4-pro-0813) · 0.1294 → 0.2985 美元 / 百万 token（+130.68%）
+- **缓存读取调价** · [deepseek/deepseek-v4-pro-0813](https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4-pro-0813) · 0.13 → 0.3 美元 / 百万 token（+130.77%）
 
 ## 采集情况
 
 | 来源 | 检查条目 | 入选（去重前） | 状态 |
 | --- | ---: | ---: | --- |
-| GitHub · langgenius/dify | 10 | 2 | 成功 |
-| GitHub · langchain-ai/langgraph | 5 | 1 | 成功 |
-| GitHub · open-webui/open-webui | 10 | 1 | 成功 |
+| GitHub · langgenius/dify | 10 | 1 | 成功 |
+| GitHub · langchain-ai/langgraph | 7 | 2 | 成功 |
+| GitHub · open-webui/open-webui | 10 | 2 | 成功 |
 | GitHub · cline/cline | 10 | 0 | 成功 · 无符合条件的条目 |
-| GitHub · OpenHands/OpenHands | 10 | 1 | 成功 |
-| GitHub · browser-use/browser-use | 2 | 0 | 成功 · 无符合条件的条目 |
-| Hacker News | 80 | 8 | 成功 |
+| GitHub · OpenHands/OpenHands | 10 | 2 | 成功 |
+| GitHub · browser-use/browser-use | 1 | 0 | 成功 · 无符合条件的条目 |
+| Hacker News | 80 | 10 | 成功 |
 | X · 热门推文与官号动态 | 50 | 15 | 成功 |
-| OpenAI News | 1451 | 12 | 成功 |
+| OpenAI News | 1453 | 11 | 成功 |
 | Google DeepMind | 100 | 1 | 成功 |
-| Google AI Blog | 20 | 6 | 成功 |
+| Google AI Blog | 20 | 8 | 成功 |
 | Google Gemini | 20 | 8 | 成功 |
 | The Verge AI | 10 | 10 | 成功 |
 | TechCrunch AI | 20 | 20 | 成功 |
 | The Rundown AI | 20 | 5 | 成功 |
 | Ben's Bites | 20 | 1 | 成功 |
-| 9to5Google | 100 | 14 | 成功 |
-| Product Hunt | 50 | 19 | 成功 |
-| Hugging Face Blog | 931 | 7 | 成功 |
+| 9to5Google | 100 | 17 | 成功 |
+| Product Hunt | 50 | 25 | 成功 |
+| Hugging Face Blog | 932 | 8 | 成功 |
 | Anthropic News（社区镜像） | 87 | 1 | 成功 |
-| Cloudflare Blog | 20 | 1 | 成功 |
+| Cloudflare Blog | 20 | 2 | 成功 |
 | Hugging Face Daily Papers | 50 | 8 | 成功 |
-| Release · anthropics/claude-code | 10 | 2 | 成功 |
+| Release · anthropics/claude-code | 10 | 3 | 成功 |
 | Release · openai/codex | 10 | 1 | 成功 |
 | Release · openai/openai-python | 10 | 1 | 成功 |
 | Release · google-gemini/generative-ai-python | 10 | 0 | 成功 · 无符合条件的条目 |
@@ -56,29 +56,29 @@
 | YouTube · Andrej Karpathy | 15 | 0 | 成功 · 无符合条件的条目 |
 | YouTube · Matthew Berman | 15 | 15 | 成功 |
 | YouTube · AI Engineer | 15 | 15 | 成功 |
-| Simon Willison | 30 | 12 | 成功 |
-| Latent Space | 20 | 14 | 成功 |
+| Simon Willison | 30 | 15 | 成功 |
+| Latent Space | 20 | 13 | 成功 |
 | Import AI | 20 | 1 | 成功 |
-| OpenRouter 模型目录（独立 JSON） | 475 | 45 | 成功 |
+| OpenRouter 模型目录（独立 JSON） | 474 | 45 | 成功 |
 
 ## 大众实用与免费福利精选
 
+- [建议: INTEL] [AI Search Console by Writesonic](<https://www.producthunt.com/products/writesonic-2>) · Product Hunt
+  > Search Console for ChatGPT: from mention to conversion Discussion \| Link
 - [建议: INTEL] [Anthropic blocks Claude from cybersecurity research that could crack encryption](<https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research>) · The Verge AI
   > Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its ann
-- [建议: INTEL] [‘Gemini agent’ and ‘minis’ for business are coming to Google Workspace](<https://9to5google.com/2026/12/09/gemini-agent-google-workspace/>) · 9to5Google
-  > Google Cloud in October announced “Gemini agent” as a universal enterprise agent. After customer testing, it’s now seeing a global rollout,
-- [建议: INTEL] [Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work](<https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/>) · TechCrunch AI
-  > Google has launched its own breed of cute little AI helpers.
-- [建议: INTEL] [Google is rolling out its Gemini AI agent for work](<https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis>) · The Verge AI
-  > Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and
 - [建议: INTEL] [Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats](<https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/>) · 9to5Google
   > It’s abundantly clear that Google’s Gemini 4 Neon model has struck a chord across the industry, but it also comes at a time when things feel
-- [建议: RADAR] [Google rolling out free access to Gemini Tasks around the world](<https://9to5google.com/2026/12/02/gemini-tasks-free-world/>) · 9to5Google
-  > Following last month’s expansion to six countries, Google is making Gemini Tasks available for free “across 190 countries and territories.”
-- [建议: RADAR] [Career Visibility Report by Trove](<https://www.producthunt.com/products/career-visibility-report-by-trove>) · Product Hunt
-  > See what AI tells people about you for free Discussion \| Link
-- [建议: INTEL] [Gemini Notebook for Android gets Neural Expressive redesign &amp; ‘Comics’ generation](<https://9to5google.com/2026/12/08/gemini-notebook-redesign/>) · 9to5Google
-  > Gemini Notebook on Android has been redesigned with Neural Expressive to match the Gemini app, while Nano Banana 3 today brings a comics gen
+- [建议: INTEL] [The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, &amp; more](<https://9to5google.com/2026/12/09/gemini-lab-best-buy/>) · 9to5Google
+  > Best Buy announced yesterday that it is adding new “dedicated in-store spaces” for hardware with Google Gemini. more…
+- [建议: INTEL] [OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others](<https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations>) · The Verge AI
+  > OpenAI detailed new safeguards in ChatGPT to intervene in conversations that "show persistent and concerning interest in violence," includin
+- [建议: INTEL] [New Google Home update fixes ‘Live video unavailable’ errors, lets Gemini remember your dog’s name](<https://9to5google.com/2026/12/09/google-home-update-gemini-memory-live-video-errors/>) · 9to5Google
+  > The latest Google Home update is now rolling out with more Gemini, Nest, and app updates, with two notable inclusions being saved informatio
+- [建议: INTEL] [Claude’s new explore page will let you find artifacts created by your colleagues](<https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/>) · TechCrunch AI
+  > Anthropic is also releasing a curated page of public artifacts.
+- [建议: INTEL] [Gemini app streamlines side panel, getting new ‘Live’ icon &amp; ‘Search Google’ tool](<https://9to5google.com/2026/12/09/gemini-side-panel-chat/>) · 9to5Google
+  > Besides the new Nano Banana 3 image editor , the Gemini app is getting a handful of tweaks this week. more…
 
 ## 价值排行
 
@@ -86,17 +86,47 @@
 
 ### 1. Anthropic bans cryptography research using Claude
 
-**价值分 97** · [建议: INTEL] · X · @AndrewCurran_
+**价值分 94** · [建议: INTEL] · X · @AndrewCurran_
 
-发布时间 2026-12-09 04:59（北京） · Andrew Curran (@AndrewCurran\_) · HN 30 分 · 9 条评论
+发布时间 2026-12-09 04:59（北京） · Andrew Curran (@AndrewCurran\_) · HN 33 分 · 9 条评论
 
 原始 URL · <https://x.com/AndrewCurran_/status/2130349842480402538>
 
 > Anthropic has updated their usage policy: 'Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.' https://t.co/9eTTymaF2I
 
-### 2. Anthropic blocks Claude from cybersecurity research that could crack encryption
+### 2. Anthropic tries to block Claude from being used to crack security systems
 
-**价值分 90** · [建议: INTEL] · The Verge AI
+**价值分 90** · [建议: INTEL] · Hacker News
+
+发布时间 2026-12-10 01:06（北京） · 224 分 · 199 条评论
+
+原始 URL · <https://www.bbc.com/news/articles/cmg46px4gee7o>
+
+> 来源未提供正文。
+
+### 3. AI Search Console by Writesonic
+
+**价值分 87** · [建议: INTEL] · Product Hunt
+
+发布时间 2026-12-10 14:01（北京）
+
+原始 URL · <https://www.producthunt.com/products/writesonic-2>
+
+> Search Console for ChatGPT: from mention to conversion Discussion \| Link
+
+### 4. Matthew Prince’s security warning has turned X into crypto vs. Cloudflare
+
+**价值分 86** · [建议: REVIEW] · The Verge AI
+
+发布时间 2026-12-10 02:20（北京）
+
+原始 URL · <https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare>
+
+> Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the thr
+
+### 5. Anthropic blocks Claude from cybersecurity research that could crack encryption
+
+**价值分 86** · [建议: INTEL] · The Verge AI
 
 发布时间 2026-12-09 05:31（北京）
 
@@ -104,57 +134,7 @@
 
 > Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguar
 
-### 3. Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine
-
-**价值分 89** · [建议: INTEL] · X · @redp314
-
-发布时间 2026-12-09 17:55（北京） · Paolo Rosson (@redp314) · HN 19 分 · 0 条评论
-
-原始 URL · <https://x.com/redp314/status/2130027338125721705>
-
-> i used google gemini neon to write an LLM engine from scratch in C that runs exactly one model on exactly one chip: Qwen4-35B-A3B (+ 20B Engram) on my Galaxy Z Fold 8 NPU, in 6 GB on a 12 GB phone: \~520 tok/s reading, \~22 tok/s writing no llama.cpp, no QNN just bare-metal…
-
-### 4. ‘Gemini agent’ and ‘minis’ for business are coming to Google Workspace
-
-**价值分 87** · [建议: INTEL] · 9to5Google
-
-发布时间 2026-12-09 22:30（北京）
-
-原始 URL · <https://9to5google.com/2026/12/09/gemini-agent-google-workspace/>
-
-> Google Cloud in October announced “Gemini agent” as a universal enterprise agent. After customer testing, it’s now seeing a global rollout, including to Google Workspace, alongside new features. more…
-
-### 5. Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work
-
-**价值分 87** · [建议: INTEL] · TechCrunch AI
-
-发布时间 2026-12-09 22:30（北京）
-
-原始 URL · <https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/>
-
-> Google has launched its own breed of cute little AI helpers.
-
-### 6. Google is rolling out its Gemini AI agent for work
-
-**价值分 87** · [建议: INTEL] · The Verge AI
-
-发布时间 2026-12-09 22:30（北京）
-
-原始 URL · <https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis>
-
-> Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized "Minis" AI agents for individual or team use. The Gem
-
-### 7. Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures
-
-**价值分 86** · [建议: INTEL] · X · @__alpoge__
-
-发布时间 2026-12-08 07:34（北京） · levent (@\_\_alpoge\_\_) · HN 770 分 · 745 条评论
-
-原始 URL · <https://x.com/__alpoge__/status/2130080183470411888>
-
-> a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude. 1. abc (over number fields, uniform, optimal to first order, Szpiro, …) 2. effective Roth (subspace, …) 3. effective Mordell (Shafarevich, …) 4. Vojta…
-
-### 8. Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats
+### 6. Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats
 
 **价值分 86** · [建议: INTEL] · 9to5Google
 
@@ -164,19 +144,93 @@
 
 > It’s abundantly clear that Google’s Gemini 4 Neon model has struck a chord across the industry, but it also comes at a time when things feel a bit more uneasy but in new, concerning ways. 9to5Google Weekender by Ben Schoon is a part of our free newsletter that also includes ‘Inbox,’ a twice-weekly r
 
-### 9. Google rolling out free access to Gemini Tasks around the world
+### 7. \[AINews\] The Race for the Personal Superintelligence: Muse \~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews
 
-**价值分 86** · [建议: RADAR] · 9to5Google
+**价值分 85** · [建议: REVIEW] · Latent Space
 
-发布时间 2026-12-03 03:50（北京）
+发布时间 2026-12-10 12:44（北京）
 
-原始 URL · <https://9to5google.com/2026/12/02/gemini-tasks-free-world/>
+原始 URL · <https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/>
 
-> Following last month’s expansion to six countries, Google is making Gemini Tasks available for free “across 190 countries and territories.” more…
+> December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.
 
-### 10. Claude can't be used to advance methods to break cryptography
+### 8. Try your Google AI Ultra plan in eligible coding agents
 
-**价值分 82** · [建议: INTEL] · X · @Sam_McCandlish
+**价值分 85** · [建议: INTEL] · Google AI Blog
+
+发布时间 2026-12-10 06:30（北京）
+
+原始 URL · <https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/>
+
+多源印证（+3 分） · [Google AI Blog](<https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/>) · [Google Gemini](<https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/>)
+
+> Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.
+
+### 9. Why Claude's Creators Deleted their Agent Instructions
+
+**价值分 84** · [建议: REVIEW] · YouTube · Matthew Berman
+
+发布时间 2026-12-10 12:09（北京）
+
+原始 URL · <https://www.youtube.com/watch?v=wxKtyHbCT1w>
+
+[![视频封面](<https://i4.ytimg.com/vi/wxKtyHbCT1w/hqdefault.jpg>)](<https://www.youtube.com/watch?v=wxKtyHbCT1w>)
+
+> Try Grok Bot here: https://x.ai/bot?utm\_source=youtube&amp;utm\_medium=integration&amp;utm\_campaign=grok-bot&amp;utm\_content=matthew-berman This video is sponsored by Grok Bot. Try Scarlet, our free, open-source AI video editor: https://github.com/Forward-Future/scarlet Join My Newsletter for Regular AI Updates
+
+### 10. ChatGPT is once again Apple’s most downloaded free iPhone app in the US
+
+**价值分 84** · [建议: INTEL] · TechCrunch AI
+
+发布时间 2026-12-10 01:47（北京）
+
+原始 URL · <https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/>
+
+> ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.
+
+### 11. The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, &amp; more
+
+**价值分 83** · [建议: INTEL] · 9to5Google
+
+发布时间 2026-12-10 08:35（北京）
+
+原始 URL · <https://9to5google.com/2026/12/09/gemini-lab-best-buy/>
+
+> Best Buy announced yesterday that it is adding new “dedicated in-store spaces” for hardware with Google Gemini. more…
+
+### 12. Gemini Notebook getting Gemini 4 upgrade, toggle to fully disable web search
+
+**价值分 82** · [建议: INTEL] · 9to5Google
+
+发布时间 2026-12-10 07:39（北京）
+
+原始 URL · <https://9to5google.com/2026/12/09/gemini-4-notebook/>
+
+> Gemini 4 models are coming to Gemini Notebook, and Google today detailed what to expect from these updates. more…
+
+### 13. OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others
+
+**价值分 82** · [建议: INTEL] · The Verge AI
+
+发布时间 2026-12-10 07:19（北京）
+
+原始 URL · <https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations>
+
+> OpenAI detailed new safeguards in ChatGPT to intervene in conversations that "show persistent and concerning interest in violence," including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43
+
+### 14. Google letting AI Ultra subscribers use Gemini 4 in other coding agents
+
+**价值分 82** · [建议: INTEL] · 9to5Google
+
+发布时间 2026-12-10 06:56（北京）
+
+原始 URL · <https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/>
+
+> Google today announced a pilot program to let AI Ultra subscribers “use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents.” more…
+
+### 15. Claude can't be used to advance methods to break cryptography
+
+**价值分 81** · [建议: INTEL] · X · @Sam_McCandlish
 
 发布时间 2026-12-09 02:12（北京） · Sam McCandlish (@Sam\_McCandlish) · HN 5 分 · 0 条评论
 
@@ -184,37 +238,117 @@
 
 > We've expanded our cybersecurity safeguards for Fable 5.2, Opus 5.5, and Mythos 5.2, and we're updating our usage policy. We aim to stop Claude from being used to advance methods to break the cryptography that the world's digital infrastructure depends on. AI's capabilities in…
 
-### 11. Why are we taking AI executives seriously?
+### 16. New Google Home update fixes ‘Live video unavailable’ errors, lets Gemini remember your dog’s name
 
-**价值分 81** · [建议: INTEL] · Hacker News
+**价值分 80** · [建议: INTEL] · 9to5Google
 
-发布时间 2026-12-09 22:23（北京） · 385 分 · 284 条评论
+发布时间 2026-12-10 04:05（北京）
 
-原始 URL · <https://news.ycombinator.com/item?id=50822944>
+原始 URL · <https://9to5google.com/2026/12/09/google-home-update-gemini-memory-live-video-errors/>
 
-> Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regar
+> The latest Google Home update is now rolling out with more Gemini, Nest, and app updates, with two notable inclusions being saved information in Gemini as well as fixes for the all-too-common “Live video unavailable” error Nest Cam users run into. more…
 
-### 12. Quoting Anthropic
+### 17. Quoting Claude Model 4
 
 **价值分 79** · [建议: INTEL] · Simon Willison
 
-发布时间 2026-12-09 03:17（北京）
+发布时间 2026-12-10 15:35（北京）
 
-原始 URL · <https://simonwillison.net/2026/Dec/8/anthropic/>
+原始 URL · <https://simonwillison.net/2026/Dec/10/claude-model-4/>
 
-> Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude
+> If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest of th
 
-### 13. The Verge’s 2026 in review
+### 18. Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed
 
-**价值分 79** · [建议: REVIEW] · The Verge AI
+**价值分 79** · [建议: RADAR] · Cloudflare Blog
 
-发布时间 2026-12-08 21:35（北京）
+发布时间 2026-12-10 04:27（北京）
 
-原始 URL · <https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables>
+原始 URL · <https://blog.cloudflare.com/new-security-audit-skill/>
 
-> 2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the
+> Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.
 
-### 14. Career Visibility Report by Trove
+### 19. anthropics/claude-code · v2.1.341
+
+**价值分 79** · [建议: INTEL] · Release · anthropics/claude-code
+
+订阅更新时间 2026-12-10 04:25（北京） · 版本 v2.1.341
+
+原始 URL · <https://github.com/anthropics/claude-code/releases/tag/v2.1.341>
+
+> What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when "defaultMode": "default" is at the top level of your managed or user settings; they now start in manual mo
+
+### 20. Claude’s new explore page will let you find artifacts created by your colleagues
+
+**价值分 79** · [建议: INTEL] · TechCrunch AI
+
+发布时间 2026-12-10 03:00（北京）
+
+原始 URL · <https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/>
+
+> Anthropic is also releasing a curated page of public artifacts.
+
+### 21. Gemini app streamlines side panel, getting new ‘Live’ icon &amp; ‘Search Google’ tool
+
+**价值分 79** · [建议: INTEL] · 9to5Google
+
+发布时间 2026-12-10 02:48（北京）
+
+原始 URL · <https://9to5google.com/2026/12/09/gemini-side-panel-chat/>
+
+> Besides the new Nano Banana 3 image editor , the Gemini app is getting a handful of tweaks this week. more…
+
+### 22. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
+
+**价值分 79** · [建议: INTEL] · OpenAI News
+
+发布时间 2026-12-10 02:00（北京）
+
+原始 URL · <https://openai.com/index/violence-interventions-in-chatgpt>
+
+> Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
+
+### 23. Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine
+
+**价值分 79** · [建议: INTEL] · X · @redp314
+
+发布时间 2026-12-09 17:55（北京） · Paolo Rosson (@redp314) · HN 21 分 · 1 条评论
+
+原始 URL · <https://x.com/redp314/status/2130027338125721705>
+
+> i used google gemini neon to write an LLM engine from scratch in C that runs exactly one model on exactly one chip: Qwen4-35B-A3B (+ 20B Engram) on my Galaxy Z Fold 8 NPU, in 6 GB on a 12 GB phone: \~520 tok/s reading, \~22 tok/s writing no llama.cpp, no QNN just bare-metal…
+
+### 24. Anthropic announces Explore, a Claude artifacts app store
+
+**价值分 78** · [建议: INTEL] · Hacker News
+
+发布时间 2026-12-10 05:50（北京） · 136 分 · 85 条评论
+
+原始 URL · <https://claude.com/resources/articles/explore-artifacts>
+
+> 来源未提供正文。
+
+### 25. Gemini Minis
+
+**价值分 78** · [建议: INTEL] · Product Hunt
+
+发布时间 2026-12-10 01:41（北京）
+
+原始 URL · <https://www.producthunt.com/products/g-suite-2>
+
+> An agent model built for privacy and teamwork Discussion \| Link
+
+### 26. 7 ways to take the stress out of wedding planning with Gemini
+
+**价值分 78** · [建议: INTEL] · Google Gemini
+
+发布时间 2026-12-10 01:00（北京）
+
+原始 URL · <https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/>
+
+> Let Gemini take the stress out of wedding planning. Here's how to hand off the busywork, from venue research to the seating chart.
+
+### 27. Career Visibility Report by Trove
 
 **价值分 78** · [建议: RADAR] · Product Hunt
 
@@ -224,49 +358,109 @@
 
 > See what AI tells people about you for free Discussion \| Link
 
-### 15. Armil: Verifiable Recursive Self-Improvement of AI Infrastructure
+### 28. Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges
 
-**价值分 77** · [建议: INTEL] · Hugging Face Daily Papers
+**价值分 77** · [建议: INTEL] · Hacker News
 
-发布时间 2026-12-07 08:00（北京） · 68 票
+发布时间 2026-12-10 02:24（北京） · 416 分 · 140 条评论
 
-原始 URL · <https://huggingface.co/papers/2612.11567>
+原始 URL · <https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges>
 
-> Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that
+> 来源未提供正文。
 
-### 16. ECOS: Exploration-Calibrated On-Policy Self-Distillation
+### 29. The transition to post-quantum cryptography is urgent but confusing
 
-**价值分 77** · [建议: INTEL] · Hugging Face Daily Papers
+**价值分 77** · [建议: INTEL] · The Verge AI
 
-发布时间 2026-12-06 08:00（北京） · 76 票
+发布时间 2026-12-10 01:34（北京）
 
-原始 URL · <https://huggingface.co/papers/2612.09310>
+原始 URL · <https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing>
 
-> On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we obser
+> The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to "immediately accelerate the transition to post-quantum cryptography" and the world's tech giants sounding the alarm about
 
-### 17. anthropics/claude-code · v2.1.340
+### 30. Quoting Anthropic
 
-**价值分 75** · [建议: INTEL] · Release · anthropics/claude-code
+**价值分 77** · [建议: INTEL] · Simon Willison
 
-订阅更新时间 2026-12-09 06:05（北京） · 版本 v2.1.340
+发布时间 2026-12-09 03:17（北京）
 
-原始 URL · <https://github.com/anthropics/claude-code/releases/tag/v2.1.340>
+原始 URL · <https://simonwillison.net/2026/Dec/8/anthropic/>
 
-> What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added w
+> Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude
 
-### 18. I am curious about the anti-AI motivations
+### 31. Levent Alpöge claims proof of ABC Conjecture and more
 
-**价值分 75** · [建议: INTEL] · X · @ID_AA_Carmack
+**价值分 77** · [建议: INTEL] · X · @__alpoge__
 
-发布时间 2026-12-09 02:25（北京） · John Carmack (@ID\_AA\_Carmack) · HN 374 分 · 933 条评论
+发布时间 2026-12-08 07:37（北京） · levent (@\_\_alpoge\_\_) · HN 16 分 · 4 条评论
 
-原始 URL · <https://x.com/ID_AA_Carmack/status/2130364067005251907>
+原始 URL · <https://x.com/__alpoge__/status/2130080183470411888>
 
-多源印证（+3 分） · [X · @ID\_AA\_Carmack](<https://news.ycombinator.com/item?id=50812260>) · [Hacker News](<https://news.ycombinator.com/item?id=50812260>)
+> a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude. 1. abc (over number fields, uniform, optimal to first order, Szpiro, …) 2. effective Roth (subspace, …) 3. effective Mordell (Shafarevich, …) 4. Vojta…
 
-> I am also genuinely curious about the anti-AI motivations. People that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational conversation, but I don't think the majority of the anti-AI movement directly… https://t.co/4VnRK5Yrm
+### 32. baton
 
-### 19. 3 Gemini holiday trends — and prompts to try
+**价值分 76** · [建议: INTEL] · Product Hunt
+
+发布时间 2026-12-09 22:33（北京）
+
+原始 URL · <https://www.producthunt.com/products/baton-10>
+
+> Keep coding when one Claude subscription runs out Discussion \| Link
+
+### 33. ‘Gemini agent’ and ‘minis’ for business are coming to Google Workspace
+
+**价值分 76** · [建议: INTEL] · 9to5Google
+
+发布时间 2026-12-09 22:30（北京）
+
+原始 URL · <https://9to5google.com/2026/12/09/gemini-agent-google-workspace/>
+
+> Google Cloud in October announced “Gemini agent” as a universal enterprise agent. After customer testing, it’s now seeing a global rollout, including to Google Workspace, alongside new features. more…
+
+### 34. Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work
+
+**价值分 76** · [建议: INTEL] · TechCrunch AI
+
+发布时间 2026-12-09 22:30（北京）
+
+原始 URL · <https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/>
+
+> Google has launched its own breed of cute little AI helpers.
+
+### 35. Google is rolling out its Gemini AI agent for work
+
+**价值分 76** · [建议: INTEL] · The Verge AI
+
+发布时间 2026-12-09 22:30（北京）
+
+原始 URL · <https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis>
+
+> Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized "Minis" AI agents for individual or team use. The Gem
+
+### 36. How much water and electricity does AI use?
+
+**价值分 76** · [建议: INTEL] · OpenAI News
+
+发布时间 2026-12-09 17:00（北京）
+
+原始 URL · <https://openai.com/index/how-much-water-and-electricity-does-ai-use>
+
+多源印证（+3 分） · [OpenAI News](<https://openai.com/index/how-much-water-and-electricity-does-ai-use>) · [Hacker News](<https://news.ycombinator.com/item?id=50828791>)
+
+> New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.
+
+### 37. Why Nvidia's Business Interests Align with Open-Source AI (Eric S. Raymond)
+
+**价值分 75** · [建议: INTEL] · X · @esrtweet
+
+发布时间 2026-12-10 13:53（北京） · Eric S. Raymond (@esrtweet) · HN 14 分 · 4 条评论
+
+原始 URL · <https://x.com/esrtweet/status/2130063069682290955>
+
+> This is some background for those of you who have recently joined me following my post about the attempt to take out Jensen Huang. In this post, I will explain why Huang is a good guy and why people like me are lining up to try to protect him against a second coup attempt.…
+
+### 38. 3 Gemini holiday trends — and prompts to try
 
 **价值分 75** · [建议: INTEL] · Google AI Blog
 
@@ -278,19 +472,63 @@
 
 > See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.
 
-### 20. Anthropic bans use of Claude to research vulnerabilities in widely used encryption
+### 39. Dotmail by OpenAI
 
-**价值分 74** · [建议: RADAR] · TechCrunch AI
+**价值分 74** · [建议: INTEL] · Product Hunt
 
-发布时间 2026-12-09 03:45（北京）
+发布时间 2026-12-09 18:31（北京）
 
-原始 URL · <https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/>
+原始 URL · <https://www.producthunt.com/products/openai>
 
-> Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.
+> Give your ChatGPT agent its own email address Discussion \| Link
 
-### 21. Gemini Notebook for Android gets Neural Expressive redesign &amp; ‘Comics’ generation
+### 40. datasette-llama-server-mac 1.1.1a0
 
-**价值分 74** · [建议: INTEL] · 9to5Google
+**价值分 73** · [建议: INTEL] · Simon Willison
+
+发布时间 2026-12-10 06:58（北京）
+
+原始 URL · <https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/>
+
+> Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination wit
+
+### 41. AFK Engineering (Part 3): Gemini Audio &amp; Live API — Thor Schaeff, Google DeepMind
+
+**价值分 73** · [建议: REVIEW] · YouTube · AI Engineer
+
+发布时间 2026-12-10 04:00（北京）
+
+原始 URL · <https://www.youtube.com/watch?v=G1vNAkHrKIQ>
+
+[![视频封面](<https://i4.ytimg.com/vi/G1vNAkHrKIQ/hqdefault.jpg>)](<https://www.youtube.com/watch?v=G1vNAkHrKIQ>)
+
+> Voice can become an interface for delegating work to remote agents. Thor Schaeff demonstrates Gemini audio understanding, smart transcription, custom voices and the Live API, then explains how conversational audio can coordinate work in a managed sandbox. A live music generation demo and audience qu
+
+### 42. I am curious about the anti-AI motivations
+
+**价值分 73** · [建议: INTEL] · X · @ID_AA_Carmack
+
+发布时间 2026-12-09 02:25（北京） · John Carmack (@ID\_AA\_Carmack) · HN 502 分 · 1289 条评论
+
+原始 URL · <https://x.com/ID_AA_Carmack/status/2130364067005251907>
+
+多源印证（+3 分） · [X · @ID\_AA\_Carmack](<https://news.ycombinator.com/item?id=50812260>) · [Hacker News](<https://news.ycombinator.com/item?id=50812260>)
+
+> I am also genuinely curious about the anti-AI motivations. People that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational conversation, but I don't think the majority of the anti-AI movement directly… https://t.co/4VnRK5Yrm
+
+### 43. Crew Chief
+
+**价值分 72** · [建议: INTEL] · Product Hunt
+
+发布时间 2026-12-09 15:11（北京）
+
+原始 URL · <https://www.producthunt.com/products/crew-chief-2>
+
+> Claude Code as a manager that picks the best model per task Discussion \| Link
+
+### 44. Gemini Notebook for Android gets Neural Expressive redesign &amp; ‘Comics’ generation
+
+**价值分 72** · [建议: INTEL] · 9to5Google
 
 发布时间 2026-12-09 02:55（北京）
 
@@ -298,19 +536,9 @@
 
 > Gemini Notebook on Android has been redesigned with Neural Expressive to match the Gemini app, while Nano Banana 3 today brings a comics generator. more…
 
-### 22. Taking down Huang was about his support for open-weight AI
+### 45. Google rolling out Nano Banana 3 with precise control, new Gemini app image editor
 
-**价值分 74** · [建议: INTEL] · X · @esrtweet
-
-发布时间 2026-12-08 16:04（北京） · Eric S. Raymond (@esrtweet) · HN 9 分 · 2 条评论
-
-原始 URL · <https://x.com/esrtweet/status/2129681978777600207>
-
-> The secret is that taking down Jensen Huang wasn't about national security or chips smuggling at all. That was a blind. Credentials, since you almost certainly don't know who I am. I'm one of the few people who is famous for being a programmer - co-founder of the open source…
-
-### 23. Google rolling out Nano Banana 3 with precise control, new Gemini app image editor
-
-**价值分 73** · [建议: INTEL] · 9to5Google
+**价值分 72** · [建议: INTEL] · 9to5Google
 
 发布时间 2026-12-09 01:00（北京）
 
@@ -318,9 +546,9 @@
 
 > After launching frontier and audio models in recent weeks, Google is now rolling out Gemini Nano Banana 3. This image generation model focuses on boosting precision and providing more user control. more…
 
-### 24. Introducing Nano Banana 3 and a fresh new image experience in Gemini
+### 46. Introducing Nano Banana 3 and a fresh new image experience in Gemini
 
-**价值分 73** · [建议: INTEL] · Google Gemini
+**价值分 72** · [建议: INTEL] · Google Gemini
 
 发布时间 2026-12-09 01:00（北京）
 
@@ -328,9 +556,9 @@
 
 > Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.
 
-### 25. See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.
+### 47. See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.
 
-**价值分 73** · [建议: INTEL] · Google AI Blog
+**价值分 72** · [建议: INTEL] · Google AI Blog
 
 发布时间 2026-12-09 01:00（北京）
 
@@ -338,9 +566,9 @@
 
 > Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.
 
-### 26. Google’s Nano Banana 3 AI image generator can match your custom style
+### 48. Google’s Nano Banana 3 AI image generator can match your custom style
 
-**价值分 73** · [建议: INTEL] · The Verge AI
+**价值分 72** · [建议: INTEL] · The Verge AI
 
 发布时间 2026-12-09 01:00（北京）
 
@@ -348,47 +576,7 @@
 
 > Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a "custom style" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop o
 
-### 27. Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot
-
-**价值分 72** · [建议: INTEL] · TechCrunch AI
-
-发布时间 2026-12-10 00:30（北京）
-
-原始 URL · <https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/>
-
-> Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.
-
-### 28. How Mazda and OpenAI are rethinking automotive design with Astra
-
-**价值分 72** · [建议: INTEL] · OpenAI News
-
-发布时间 2026-12-10 00:00（北京）
-
-原始 URL · <https://openai.com/index/mazda-openai-automotive-design-astra>
-
-> Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
-
-### 29. AgentPhone raises $4.5M to give AI agents their own phone numbers
-
-**价值分 72** · [建议: INTEL] · TechCrunch AI
-
-发布时间 2026-12-09 23:25（北京）
-
-原始 URL · <https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/>
-
-> The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.
-
-### 30. Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M
-
-**价值分 72** · [建议: INTEL] · TechCrunch AI
-
-发布时间 2026-12-08 22:00（北京）
-
-原始 URL · <https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/>
-
-> Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.
-
-### 31. Perplexity builds and secures AI search with Codex and Daybreak
+### 49. Perplexity builds and secures AI search with Codex and Daybreak
 
 **价值分 72** · [建议: INTEL] · OpenAI News
 
@@ -398,7 +586,7 @@
 
 > See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
 
-### 32. Millennium expands access to OpenAI models and expertise
+### 50. Millennium expands access to OpenAI models and expertise
 
 **价值分 72** · [建议: INTEL] · OpenAI News
 
@@ -408,7 +596,7 @@
 
 > Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
 
-### 33. GrowDesk
+### 51. GrowDesk
 
 **价值分 72** · [建议: INTEL] · Product Hunt
 
@@ -418,7 +606,7 @@
 
 > See what ChatGPT says about your business, then fix it Discussion \| Link
 
-### 34. Google Antigravity resets Gemini quota &amp; upgrades remote agents, now has 5M users
+### 52. Google Antigravity resets Gemini quota &amp; upgrades remote agents, now has 5M users
 
 **价值分 72** · [建议: INTEL] · 9to5Google
 
@@ -428,7 +616,7 @@
 
 > After sharing the latest Gemini 4 Neon metrics yesterday , Google on Saturday touted that Antigravity has reached 5 million weekly active users. more…
 
-### 35. Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says
+### 53. Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says
 
 **价值分 72** · [建议: INTEL] · 9to5Google
 
@@ -438,17 +626,7 @@
 
 > As Gemini 4 Neon continues to gain popularity, Google’s Sundar Pichai says that usage has hit “all time highs” with a few interesting metrics to share. more…
 
-### 36. Lenz
-
-**价值分 72** · [建议: INTEL] · Product Hunt
-
-发布时间 2026-12-05 03:30（北京）
-
-原始 URL · <https://www.producthunt.com/products/lenz-2>
-
-> The second pair of eyes for your ChatGPT &amp; Claude work Discussion \| Link
-
-### 37. Expanding AI access for California’s public servants
+### 54. Expanding AI access for California’s public servants
 
 **价值分 72** · [建议: INTEL] · OpenAI News
 
@@ -458,7 +636,7 @@
 
 > Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
 
-### 38. Gemini 4 Neon now available for AI Mode in Google Search
+### 55. Gemini 4 Neon now available for AI Mode in Google Search
 
 **价值分 72** · [建议: INTEL] · 9to5Google
 
@@ -468,7 +646,7 @@
 
 > As Gemini 4 Neon proves its power, Google Search users can now leverage the model in AI Mode. more…
 
-### 39. Introducing mid-conversation instructions in the Gemini API
+### 56. Introducing mid-conversation instructions in the Gemini API
 
 **价值分 72** · [建议: INTEL] · Google AI Blog
 
@@ -478,7 +656,7 @@
 
 > Update system instructions and tools mid-conversation while preserving your prompt cache.
 
-### 40. Gemini 4 Neon has Google going from cooked to cooking
+### 57. Gemini 4 Neon has Google going from cooked to cooking
 
 **价值分 72** · [建议: INTEL] · 9to5Google
 
@@ -488,47 +666,49 @@
 
 > Good morning. Today I’m trying to decide whether to love or hate this new Voltron movie based on its trailer , trying to get the most out of my new Stream Deck+ , and thankful I spent all my Black Friday budget before the Fujifilm X-T6 was announced. more…
 
-### 41. Google announces Gemini 4 Live to power Gemini Live, Android XR, &amp; more
+### 58. World Labs will open source their Atlas world model
 
-**价值分 72** · [建议: INTEL] · 9to5Google
+**价值分 71** · [建议: INTEL] · X · @theworldlabs
 
-发布时间 2026-12-03 02:15（北京）
+发布时间 2026-12-10 15:39（北京） · World Labs (@theworldlabs) · HN 3 分 · 1 条评论
 
-原始 URL · <https://9to5google.com/2026/12/02/gemini-4-live/>
+原始 URL · <https://x.com/theworldlabs/status/2130362451237748764>
 
-> Google is following last month’s Neon launch with Gemini 4 Live and Gemini 4 Live Translate to “deliver even faster and more natural real-time interactions.” more…
+> As part of @AMD , we’re supporting an open model ecosystem for researchers, developers and partners. Today, we’re sharing a full technical report on Atlas, our model for reconstructing + generating 3D worlds. In early 2027, we’ll open-source the model weights for anyone to use.
 
-### 42. See what 14 builders are making with Gemini 4 models
+### 59. AFK Engineering (Part 2): Gemini Managed Agents — Philipp Schmid, Google DeepMind
 
-**价值分 72** · [建议: INTEL] · Google Gemini
+**价值分 71** · [建议: REVIEW] · YouTube · AI Engineer
 
-发布时间 2026-12-03 01:00（北京）
+发布时间 2026-12-10 01:00（北京）
 
-原始 URL · <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/>
+原始 URL · <https://www.youtube.com/watch?v=8y9S9nh60zQ>
 
-> See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and more.
+[![视频封面](<https://i1.ytimg.com/vi/8y9S9nh60zQ/hqdefault.jpg>)](<https://www.youtube.com/watch?v=8y9S9nh60zQ>)
 
-### 43. Introducing Gemini 4 Live and Gemini 4 Live Translate
+> A remote coding agent needs tools, persistent state and credentials it can use without exposing their values. Philipp Schmid builds a GitHub pull request reviewer with Gemini Managed Agents, reusable skills and remote MCP. The workshop walks through API access, GitHub OAuth and environment setup, th
 
-**价值分 72** · [建议: INTEL] · Google Gemini
+### 60. We’re co-designing an AI research assistant for policymakers.
 
-发布时间 2026-12-03 01:00（北京）
+**价值分 71** · [建议: INTEL] · Google AI Blog
 
-原始 URL · <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/>
+发布时间 2026-12-10 01:00（北京）
 
-> Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.
+原始 URL · <https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/>
 
-### 44. This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too
+> Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.
 
-**价值分 71** · [建议: INTEL] · TechCrunch AI
+### 61. anthropics/claude-code · v2.1.340
 
-发布时间 2026-12-09 22:00（北京）
+**价值分 71** · [建议: INTEL] · Release · anthropics/claude-code
 
-原始 URL · <https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/>
+订阅更新时间 2026-12-09 06:05（北京） · 版本 v2.1.340
 
-> Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.
+原始 URL · <https://github.com/anthropics/claude-code/releases/tag/v2.1.340>
 
-### 45. anthropics/claude-code · v2.1.339
+> What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added w
+
+### 62. anthropics/claude-code · v2.1.339
 
 **价值分 71** · [建议: INTEL] · Release · anthropics/claude-code
 
@@ -538,17 +718,7 @@
 
 > What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a "don't ask again" choice to the "This ses
 
-### 46. Amnify
-
-**价值分 71** · [建议: INTEL] · Product Hunt
-
-发布时间 2026-12-06 18:09（北京）
-
-原始 URL · <https://www.producthunt.com/products/amnify>
-
-> AI agents that find security issues and fix them via PRs Discussion \| Link
-
-### 47. AI News: One of the Wildest Weeks of the Year
+### 63. AI News: One of the Wildest Weeks of the Year
 
 **价值分 71** · [建议: REVIEW] · YouTube · Matthew Berman
 
@@ -560,7 +730,7 @@
 
 > Get 1,000 free credits at https://firecrawl.dev/forward-future Firecrawl Alexandria gives your AI agent access to current web data. Code FORWARDFUTURE is applied automatically when you sign up through the link. 0:00 This week in AI 0:19 Qwen4-35B-A3B on a local computer 2:42 Amazon Ergo: a trillion-
 
-### 48. Anthropic emergency response council
+### 64. Anthropic emergency response council
 
 **价值分 71** · [建议: REVIEW] · YouTube · Matthew Berman
 
@@ -572,69 +742,47 @@
 
 > This video is sponsored by JetBrains. Try Kotlin for free: https://kotl.in/gi1697 Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman
 
-### 49. Now available: ChatGPT for Real Estate
-
-**价值分 70** · [建议: REVIEW] · YouTube · OpenAI
-
-发布时间 2026-12-09 07:25（北京）
-
-原始 URL · <https://www.youtube.com/watch?v=5dsbNngehvs>
-
-[![视频封面](<https://i2.ytimg.com/vi/5dsbNngehvs/hqdefault.jpg>)](<https://www.youtube.com/watch?v=5dsbNngehvs>)
-
-> Just listed 🏡: ChatGPT for Real Estate. Here’s what our new Real Estate Agent plugin and partner plugins can help you do: - Build personalized home search sites - Draft buyer follow-ups with Cloze and Follow Up Boss - Virtually stage rooms with Pedra and QuickStage - Build closing checklists from Do
-
-### 50. On Donald Knuth’s lecture “Claude and The Art of Computer Programming”
+### 65. Why are we taking AI executives seriously?
 
 **价值分 70** · [建议: INTEL] · Hacker News
 
-发布时间 2026-12-08 22:48（北京） · 1005 分 · 649 条评论
+发布时间 2026-12-09 22:23（北京） · 791 分 · 733 条评论
+
+原始 URL · <https://news.ycombinator.com/item?id=50822944>
+
+> Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regar
+
+### 66. On Donald Knuth’s lecture “Claude and The Art of Computer Programming”
+
+**价值分 70** · [建议: INTEL] · Hacker News
+
+发布时间 2026-12-08 22:48（北京） · 1091 分 · 673 条评论
 
 原始 URL · <https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end>
 
 > 来源未提供正文。
 
-### 51. Reflection Robotics’ new model aims to one-shot electronics manufacturing
+### 67. Nothing plans to be more than a challenger in AI wearables, says Carl Pei
 
-**价值分 69** · [建议: INTEL] · TechCrunch AI
+**价值分 68** · [建议: INTEL] · TechCrunch AI
 
-发布时间 2026-12-09 20:00（北京）
+发布时间 2026-12-10 10:00（北京）
 
-原始 URL · <https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/>
+原始 URL · <https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/>
 
-> It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him sta
+> Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.
 
-### 52. New York governor says she made ‘over 500’ reforms with the help of AI
+### 68. Paranormal Activity Monitor
 
-**价值分 69** · [建议: INTEL] · The Verge AI
+**价值分 68** · [建议: INTEL] · Product Hunt
 
-发布时间 2026-12-09 20:00（北京）
+发布时间 2026-12-10 01:08（北京）
 
-原始 URL · <https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms>
+原始 URL · <https://www.producthunt.com/products/paranormal-activity-monitor>
 
-> New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office o
+> Kill what your agent left running on your Mac. Discussion \| Link
 
-### 53. Google’s new Banana brings editing to the forefront
-
-**价值分 69** · [建议: INTEL] · The Rundown AI
-
-发布时间 2026-12-09 19:00（北京）
-
-原始 URL · <https://therundownai.beehiiv.com/p/google-new-banana-brings-editing-to-the-forefront>
-
-> PLUS: Get organized for tax time with AI
-
-### 54. Can Your Agent's Memory Find the Answer? Introducing recall-eval
-
-**价值分 69** · [建议: REVIEW] · Hugging Face Blog
-
-发布时间 2026-12-09 08:00（北京）
-
-原始 URL · <https://huggingface.co/blog/recall-eval>
-
-> 来源未提供正文。
-
-### 55. Phone calls on my Meta glasses haven’t been working, and apparently, it’s a known bug
+### 69. Phone calls on my Meta glasses haven’t been working, and apparently, it’s a known bug
 
 **价值分 68** · [建议: RADAR] · 9to5Google
 
@@ -644,27 +792,47 @@
 
 > Meta AI Glasses are usually great for taking phone calls, but an Android 17 Bluetooth bug is breaking that for some users. more…
 
-### 56. Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds
+### 70. A bill to provide for federal oversight of frontier AI \[pdf\]
 
 **价值分 67** · [建议: INTEL] · Hacker News
 
-发布时间 2026-12-09 22:33（北京） · 93 分 · 125 条评论
+发布时间 2026-12-10 12:24（北京） · 317 分 · 201 条评论
 
-原始 URL · <https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/>
+原始 URL · <https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf>
 
 > 来源未提供正文。
 
-### 57. AI labs doing basically the cybersecurity equivalent of calling in bomb threats
+### 71. Nvidia just issued a slew of new warnings about problems with its business
 
-**价值分 67** · [建议: INTEL] · X · @MalwareTechBlog
+**价值分 67** · [建议: INTEL] · TechCrunch AI
 
-发布时间 2026-12-09 06:34（北京） · Marcus Hutchins (@MalwareTechBlog) · HN 29 分 · 1 条评论
+发布时间 2026-12-10 08:38（北京）
 
-原始 URL · <https://x.com/MalwareTechBlog/status/2127499221330960818>
+原始 URL · <https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/>
 
-> I think because these Frontier Lab employees are not cybersecurity professionals, they are genuinely clueless as to how much harm they are causing with these ominous vague posts about serious cybersecurity issues. People are getting paged in the middle of the night, workgroups…
+> Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.
 
-### 58. A web app for running live transcription through Cohere Transcribe 2
+### 72. datasette-llama-server 0.1a0
+
+**价值分 67** · [建议: INTEL] · Simon Willison
+
+发布时间 2026-12-10 06:49（北京）
+
+原始 URL · <https://simonwillison.net/2026/Dec/9/datasette-llama-server/>
+
+> Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoint
+
+### 73. The x86-64 levels do not match the hardware
+
+**价值分 67** · [建议: INTEL] · X · @lemire
+
+发布时间 2026-12-10 01:23（北京） · Daniel Lemire (@lemire) · HN 16 分 · 4 条评论
+
+原始 URL · <https://x.com/lemire/status/2130648109193552007>
+
+> Linux distributions organize packages on Intel/AMD hardware according to architecture levels that are supposed to match how advanced your chip is. These levels were not properly chosen and need to be updated. https://t.co/kA8eTOYVFq
+
+### 74. A web app for running live transcription through Cohere Transcribe 2
 
 **价值分 67** · [建议: INTEL] · Simon Willison
 
@@ -674,27 +842,69 @@
 
 > Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one "nano" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new m
 
-### 59. LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation
+### 75. Former product chief at X launches trust infrastructure startup called Foil
 
-**价值分 67** · [建议: INTEL] · Hugging Face Daily Papers
+**价值分 65** · [建议: INTEL] · TechCrunch AI
 
-发布时间 2026-12-04 08:00（北京） · 28 票
+发布时间 2026-12-10 06:26（北京）
 
-原始 URL · <https://huggingface.co/papers/2612.07734>
+原始 URL · <https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/>
 
-> Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler already specifies the task, so this grounding is redundant and the controller only needs to map vis
+> A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.
 
-### 60. The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work
+### 76. AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z
 
-**价值分 66** · [建议: INTEL] · TechCrunch AI
+**价值分 65** · [建议: INTEL] · TechCrunch AI
 
-发布时间 2026-12-08 23:01（北京）
+发布时间 2026-12-10 06:19（北京）
 
-原始 URL · <https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/>
+原始 URL · <https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/>
 
-> The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.
+> Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.
 
-### 61. How ChatGPT saved my wedding
+### 77. Nvidia has reduced CEO Jensen Huang’s salary to $1
+
+**价值分 65** · [建议: INTEL] · TechCrunch AI
+
+发布时间 2026-12-10 05:48（北京）
+
+原始 URL · <https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/>
+
+> In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.
+
+### 78. camelRun by camelAI
+
+**价值分 65** · [建议: INTEL] · Product Hunt
+
+发布时间 2026-12-10 05:47（北京）
+
+原始 URL · <https://www.producthunt.com/products/camelai>
+
+> Spin up reliable AI agents fast. Any model. $0 when idle. Discussion \| Link
+
+### 79. World Mechanics launches with $30 million to peer inside the AI that powers robots
+
+**价值分 65** · [建议: INTEL] · TechCrunch AI
+
+发布时间 2026-12-10 05:17（北京）
+
+原始 URL · <https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/>
+
+> A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.
+
+### 80. Now available: ChatGPT for Real Estate
+
+**价值分 65** · [建议: REVIEW] · YouTube · OpenAI
+
+发布时间 2026-12-09 07:25（北京）
+
+原始 URL · <https://www.youtube.com/watch?v=5dsbNngehvs>
+
+[![视频封面](<https://i2.ytimg.com/vi/5dsbNngehvs/hqdefault.jpg>)](<https://www.youtube.com/watch?v=5dsbNngehvs>)
+
+> Just listed 🏡: ChatGPT for Real Estate. Here’s what our new Real Estate Agent plugin and partner plugins can help you do: - Build personalized home search sites - Draft buyer follow-ups with Cloze and Follow Up Boss - Virtually stage rooms with Pedra and QuickStage - Build closing checklists from Do
+
+### 81. How ChatGPT saved my wedding
 
 **价值分 65** · [建议: REVIEW] · YouTube · OpenAI
 
@@ -706,7 +916,7 @@
 
 > Make a wedding website you would say “I do” to. Build it with ChatGPT Sites. Learn how to build with ChatGPT Sites: https://openai.com/academy/chatgpt-sites/
 
-### 62. Machine Trust — CJ Avilla, Anthropic
+### 82. Machine Trust — CJ Avilla, Anthropic
 
 **价值分 65** · [建议: REVIEW] · YouTube · AI Engineer
 
@@ -718,7 +928,7 @@
 
 > Trust becomes a design problem when agents act beyond what people can inspect. CJ Avilla develops a framework for trustworthy AI systems built around the model, boundaries, observation and response. Using Claude Managed Agents examples, he explains how credentials, network limits, session reviews an
 
-### 63. Getting started with dots
+### 83. Getting started with dots
 
 **价值分 65** · [建议: REVIEW] · YouTube · OpenAI
 
@@ -730,7 +940,7 @@
 
 > Meet your dot, a proactive assistant in ChatGPT that keeps working between chats, learns how you like things done, and checks in when something needs your attention. In this video, we’ll show you how to set up and personalize your dot, connect your email and calendar, and hand off your first task. Y
 
-### 64. Build Sites others can use \| Getting Started with ChatGPT Sites · Ep. 2
+### 84. Build Sites others can use \| Getting Started with ChatGPT Sites · Ep. 2
 
 **价值分 65** · [建议: REVIEW] · YouTube · OpenAI
 
@@ -742,7 +952,7 @@
 
 > If you tick tomatoes off the shopping list on your phone, how does the rest of your family see the change? We’ll use a meal planner to show you how a Site stores the list and keeps it up to date for everyone. We also walk through how to choose who can use your Site and who can edit it. 00:00 A game
 
-### 65. Connect tools to your Site \| Getting Started with ChatGPT Sites · Ep. 3
+### 85. Connect tools to your Site \| Getting Started with ChatGPT Sites · Ep. 3
 
 **价值分 65** · [建议: REVIEW] · YouTube · OpenAI
 
@@ -754,7 +964,7 @@
 
 > Whose account does a Site use when you connect it to another tool? We use our own connections to bring Stripe payments, HubSpot deals and Linear milestones into one dashboard. Then we switch roles. If you’re submitting a design request, we show you how to connect your own Slack account and review th
 
-### 66. Add AI to your Site \| Getting Started with ChatGPT Sites · Ep. 4
+### 86. Add AI to your Site \| Getting Started with ChatGPT Sites · Ep. 4
 
 **价值分 65** · [建议: REVIEW] · YouTube · OpenAI
 
@@ -766,7 +976,7 @@
 
 > So far, we’ve used AI to build a Site. What if you want to use AI in the Site itself? We use a party photo booth as an example: you upload a photo and get a comic book portrait of yourself. We’ll show you how to get started with the OpenAI API, how to choose a model and how API billing differs from
 
-### 67. Build Sites with your dot \| Getting Started with ChatGPT Sites · Ep. 5
+### 87. Build Sites with your dot \| Getting Started with ChatGPT Sites · Ep. 5
 
 **价值分 65** · [建议: REVIEW] · YouTube · OpenAI
 
@@ -778,19 +988,7 @@
 
 > You can call your dot to make changes to a Site while you’re on the go. We try it with a Site for booking courts and ask to see how it would look in dark mode. If you’d like to see the before and after every time, we’ll show you how to add that to your dot’s custom instructions. 00:00 What your dot
 
-### 68. Build your first Site \| Getting Started with ChatGPT Sites · Ep. 1
-
-**价值分 65** · [建议: REVIEW] · YouTube · OpenAI
-
-发布时间 2026-12-04 15:00（北京）
-
-原始 URL · <https://www.youtube.com/watch?v=tivikEpFTIY>
-
-[![视频封面](<https://i1.ytimg.com/vi/tivikEpFTIY/hqdefault.jpg>)](<https://www.youtube.com/watch?v=tivikEpFTIY>)
-
-> In this series, we share a few tips for building with ChatGPT Sites. You don’t have to be a developer to get started. In this first episode, we build an app to plan and log our runs. One tip: ask ChatGPT to show you three layouts before it starts building. You can mix and match the bits you like. In
-
-### 69. Google’s AI might change how EVERY company runs
+### 88. Google’s AI might change how EVERY company runs
 
 **价值分 65** · [建议: REVIEW] · YouTube · Matthew Berman
 
@@ -802,19 +1000,47 @@
 
 > Gemini is also available for businesses, and it can take on tasks for your team as an AI agent and I had early access. #GoogleCloudPartner Give it one prompt and it builds its own team of AI agents to get the work done. Decks, spreadsheets, videos, even code. My favorite parts: • Runs in Google’s cl
 
-### 70. AFK Engineering (Part 1): From Terminal to Remote Agents — Ivan Leo, Google DeepMind
+### 89. Senator Hawley introduces a data center moratorium bill, the first from a Republican
 
-**价值分 64** · [建议: REVIEW] · YouTube · AI Engineer
+**价值分 64** · [建议: INTEL] · TechCrunch AI
 
-发布时间 2026-12-09 22:00（北京）
+发布时间 2026-12-10 04:53（北京）
 
-原始 URL · <https://www.youtube.com/watch?v=GURwzKssTnk>
+原始 URL · <https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/>
 
-[![视频封面](<https://i4.ytimg.com/vi/GURwzKssTnk/hqdefault.jpg>)](<https://www.youtube.com/watch?v=GURwzKssTnk>)
+> Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.
 
-> Repeatedly pasting context into a coding agent is work you can turn into a system. Ivan Leo demonstrates an Antigravity workflow built around raw context, clear definitions of good work and reusable tools. He shows how skills, command line interfaces, browser access and recurring retrospectives help
+### 90. AI’s Jevons paradox may be losing steam
 
-### 71. How FurtherAI builds AI agents for insurance with GPT-6
+**价值分 64** · [建议: INTEL] · TechCrunch AI
+
+发布时间 2026-12-10 04:04（北京）
+
+原始 URL · <https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/>
+
+> New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.
+
+### 91. MIT paper says AI is partly responsible for reduced entry level hiring
+
+**价值分 64** · [建议: INTEL] · X · @whitneywzhang
+
+发布时间 2026-12-10 03:51（北京） · Whitney Zhang (@whitneywzhang) · HN 4 分 · 1 条评论
+
+原始 URL · <https://x.com/whitneywzhang/status/2130090998193676671>
+
+> New paper with @arjun\_ramani3 provides the first large-scale evidence that AI use in applications has broken hiring. Workers' AI use is eroding signal, causing firms to: 1. Rely more on traditional signals 2. Intensify interviews 3. Contract entry-level hiring 🧵 below
+
+### 92. Can Your Agent's Memory Find the Answer? Introducing recall-eval
+
+**价值分 64** · [建议: REVIEW] · Hugging Face Blog
+
+发布时间 2026-12-09 08:00（北京）
+
+原始 URL · <https://huggingface.co/blog/recall-eval>
+
+> 来源未提供正文。
+
+### 93. How FurtherAI builds AI agents for insurance with GPT-6
 
 **价值分 64** · [建议: REVIEW] · YouTube · OpenAI
 
@@ -826,17 +1052,7 @@
 
 > FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use. Co-founders Aman Gour and Sashank Gondala brought deep technical expertise to in
 
-### 72. Amodei walks back AI Pacing
-
-**价值分 64** · [建议: INTEL] · X · @DarioAmodei
-
-发布时间 2026-12-08 03:48（北京） · Dario Amodei (@DarioAmodei) · HN 23 分 · 16 条评论
-
-原始 URL · <https://x.com/DarioAmodei/status/2129780817027379486>
-
-> To reiterate my views across both pacing letters: Anthropic should not unilaterally pause, and the US AI industry should not unilaterally pause, but if there was a truly global, verifiable pause that included China, then yes, we should do it. I think the chances of that happening…
-
-### 73. How GoDaddy scales security with OpenAI Daybreak
+### 94. How GoDaddy scales security with OpenAI Daybreak
 
 **价值分 64** · [建议: REVIEW] · YouTube · OpenAI
 
@@ -848,7 +1064,7 @@
 
 > “It’s not humanly possible to scale security at the pace at which we are moving.” GoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration testing. With OpenAI
 
-### 74. How GoDaddy scales security with OpenAI Daybreak
+### 95. How GoDaddy scales security with OpenAI Daybreak
 
 **价值分 64** · [建议: REVIEW] · YouTube · OpenAI
 
@@ -860,29 +1076,47 @@
 
 > “It’s not humanly possible to scale security at the pace at which we are moving.” GoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration testing. With OpenAI
 
-### 75. So AI just BROKE Video Editing... Let's talk about it.
+### 96. Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)
 
-**价值分 63** · [建议: REVIEW] · YouTube · Matthew Berman
+**价值分 63** · [建议: INTEL] · Simon Willison
 
-发布时间 2026-12-09 12:33（北京）
+发布时间 2026-12-10 07:56（北京）
 
-原始 URL · <https://www.youtube.com/watch?v=FKAAgghZliI>
+原始 URL · <https://simonwillison.net/2026/Dec/9/running-local-llms/>
 
-[![视频封面](<https://i3.ytimg.com/vi/FKAAgghZliI/hqdefault.jpg>)](<https://www.youtube.com/watch?v=FKAAgghZliI>)
+> Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video
 
-> Try Lovable here: https://link.lovable.dev/NRiF9i3 Get $5 off any plan with code INFL-MATT-UNS2 This video is sponsored by Lovable. Try Scarlet, our free, open-source AI video editor: https://github.com/Forward-Future/scarlet Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My
+### 97. Tavus PAL Portal
 
-### 76. Did Anthropic Stage a False Flag "Chinese AI Cyberattack"?
+**价值分 63** · [建议: INTEL] · Product Hunt
 
-**价值分 63** · [建议: INTEL] · X · @KimChiSpicey
+发布时间 2026-12-10 01:58（北京）
 
-发布时间 2026-12-09 12:18（北京） · Kim Chi (@KimChiSpicey) · HN 4 分 · 0 条评论
+原始 URL · <https://www.producthunt.com/products/tavus>
 
-原始 URL · <https://x.com/KimChiSpicey/status/2130234169938891014>
+> In-person AI kiosk that talks, listens and takes orders Discussion \| Link
 
-> Looks like the world's first state-sponsored AI cyberattack might have never actually happened. Allegedly. https://t.co/wnYbG4OUpm
+### 98. AI labs doing basically the cybersecurity equivalent of calling in bomb threats
 
-### 77. LLM UI Smells &amp; How to Avoid Them
+**价值分 63** · [建议: INTEL] · X · @MalwareTechBlog
+
+发布时间 2026-12-09 06:34（北京） · Marcus Hutchins (@MalwareTechBlog) · HN 29 分 · 1 条评论
+
+原始 URL · <https://x.com/MalwareTechBlog/status/2127499221330960818>
+
+> I think because these Frontier Lab employees are not cybersecurity professionals, they are genuinely clueless as to how much harm they are causing with these ominous vague posts about serious cybersecurity issues. People are getting paged in the middle of the night, workgroups…
+
+### 99. PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?
+
+**价值分 63** · [建议: INTEL] · Hugging Face Daily Papers
+
+发布时间 2026-12-08 08:00（北京） · 109 票
+
+原始 URL · <https://huggingface.co/papers/2612.13820>
+
+> Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' abil
+
+### 100. LLM UI Smells &amp; How to Avoid Them
 
 **价值分 63** · [建议: INTEL] · Simon Willison
 
@@ -892,7 +1126,7 @@
 
 > LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - "worth naming", "No X, no Y", "that's why X mattered", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Tayl
 
-### 78. November sponsors-only newsletter
+### 101. November sponsors-only newsletter
 
 **价值分 63** · [建议: INTEL] · Simon Willison
 
@@ -902,131 +1136,139 @@
 
 > I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for
 
-### 79. openai/codex · 0.175.0
+### 102. As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger
 
-**价值分 62** · [建议: INTEL] · Release · openai/codex
+**价值分 62** · [建议: INTEL] · TechCrunch AI
 
-订阅更新时间 2026-12-09 09:56（北京） · 版本 rust-v0.175.0
+发布时间 2026-12-10 01:50（北京）
 
-原始 URL · <https://github.com/openai/codex/releases/tag/rust-v0.175.0>
+原始 URL · <https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/>
 
-> New Features Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON. ( #65586 ) /diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. ( #65094 , #65211 ) Set tui.max\_conversation\_width i
+> The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.
 
-### 80. Satya Nadella calls for AI regulations
-
-**价值分 62** · [建议: INTEL] · X · @satyanadella
-
-发布时间 2026-12-09 08:07（北京） · Satya Nadella (@satyanadella) · HN 6 分 · 1 条评论
-
-原始 URL · <https://x.com/satyanadella/status/2130308889682063790>
-
-> AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it: • Place legal limits on the development and use of the most dangerous AI capabilities • Adopt safety regulation, including government evaluations, for advanced frontier models •…
-
-### 81. Invenio
+### 103. Ideogram 4.6 Dev
 
 **价值分 62** · [建议: INTEL] · Product Hunt
 
-发布时间 2026-12-08 22:18（北京）
+发布时间 2026-12-10 01:01（北京）
 
-原始 URL · <https://www.producthunt.com/products/invenio>
+原始 URL · <https://www.producthunt.com/products/ideogram>
 
-> Offline AI search for videos, photos &amp; faces on Mac Discussion \| Link
+> Open-weights image editing model you can run on 24 GB Discussion \| Link
 
-### 82. Buffy by Freebuff
+### 104. Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses
+
+**价值分 62** · [建议: INTEL] · TechCrunch AI
+
+发布时间 2026-12-10 01:00（北京）
+
+原始 URL · <https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/>
+
+> Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.
+
+### 105. Encore
 
 **价值分 62** · [建议: INTEL] · Product Hunt
 
-发布时间 2026-12-05 12:19（北京）
+发布时间 2026-12-10 00:35（北京）
 
-原始 URL · <https://www.producthunt.com/products/freebuff-2>
+原始 URL · <https://www.producthunt.com/products/encore-3>
 
-> Your 100% free, unlimited personal AI assistant Discussion \| Link
+> Let your agent ship to production in your own cloud Discussion \| Link
 
-### 83. langgenius/dify · v1.20.0
+### 106. Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot
 
-**价值分 61** · [建议: INTEL] · Release · langgenius/dify
+**价值分 62** · [建议: INTEL] · TechCrunch AI
 
-订阅更新时间 2026-12-09 09:26（北京） · 版本 1.20.0
+发布时间 2026-12-10 00:30（北京）
 
-原始 URL · <https://github.com/langgenius/dify/releases/tag/1.20.0>
+原始 URL · <https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/>
 
-> Dify 1.20.0 keeps your traces flowing and your knowledge bases safer. Export traces to any OpenTelemetry collector, keep Langfuse working after its legacy ingestion endpoint retirement, and scan uploaded knowledge files for malware before they are indexed. Chatflows can show Agent tool activity as i
+> Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.
 
-### 84. Elon Musk’s Tesla-SpaceX mega-merger was never going to add up
+### 107. How Mazda and OpenAI are rethinking automotive design with Astra
+
+**价值分 61** · [建议: INTEL] · OpenAI News
+
+发布时间 2026-12-10 00:00（北京）
+
+原始 URL · <https://openai.com/index/mazda-openai-automotive-design-astra>
+
+> Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
+
+### 108. AgentPhone raises $4.5M to give AI agents their own phone numbers
 
 **价值分 61** · [建议: INTEL] · TechCrunch AI
 
-发布时间 2026-12-09 07:54（北京）
+发布时间 2026-12-09 23:25（北京）
 
-原始 URL · <https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/>
+原始 URL · <https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/>
 
-> A whole list of reasons killed the merger. Even so, these companies will continue to get closer.
+> The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.
 
-### 85. Microsoft calls for AI laws, warning that agents are slipping out of human control
+### 109. Laminary
 
-**价值分 61** · [建议: INTEL] · TechCrunch AI
+**价值分 60** · [建议: INTEL] · Product Hunt
 
-发布时间 2026-12-09 07:06（北京）
+发布时间 2026-12-09 22:08（北京）
 
-原始 URL · <https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/>
+原始 URL · <https://www.producthunt.com/products/laminary>
 
-> Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.
+> Each team's AI sees pending, in progress, and complete code Discussion \| Link
 
-### 86. Build Your Own Agent Harness with eve and Vercel — Owen Kephart, Vercel
+### 110. This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too
 
-**价值分 61** · [建议: REVIEW] · YouTube · AI Engineer
+**价值分 60** · [建议: INTEL] · TechCrunch AI
 
-发布时间 2026-12-09 04:00（北京）
+发布时间 2026-12-09 22:00（北京）
 
-原始 URL · <https://www.youtube.com/watch?v=8ySD9XA19_Y>
+原始 URL · <https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/>
 
-[![视频封面](<https://i1.ytimg.com/vi/8ySD9XA19_Y/hqdefault.jpg>)](<https://www.youtube.com/watch?v=8ySD9XA19_Y>)
+> Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.
 
-> Getting an agent to answer a question is easier than giving it a safe place to work. Owen Kephart builds a harness with eve and Vercel, connecting chat, user permissions, durable execution and isolated sandboxes. The workshop walks through tools, skills, approval policies and evaluations, then tests
+### 111. Reflection Robotics’ new model aims to one-shot electronics manufacturing
 
-### 87. RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research
+**价值分 59** · [建议: INTEL] · TechCrunch AI
 
-**价值分 61** · [建议: INTEL] · Hugging Face Daily Papers
+发布时间 2026-12-09 20:00（北京）
 
-发布时间 2026-12-08 08:00（北京） · 58 票
+原始 URL · <https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/>
 
-原始 URL · <https://huggingface.co/papers/2612.12838>
+> It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him sta
 
-> Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a
+### 112. New York governor says she made ‘over 500’ reforms with the help of AI
 
-### 88. HarnessTax: How Much Does the Harness Matter for Coding Agents?
+**价值分 59** · [建议: INTEL] · The Verge AI
 
-**价值分 61** · [建议: INTEL] · Hugging Face Daily Papers
+发布时间 2026-12-09 20:00（北京）
 
-发布时间 2026-12-03 08:00（北京） · 63 票
+原始 URL · <https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms>
 
-原始 URL · <https://huggingface.co/papers/2612.05657>
+> New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office o
 
-> Every coding agent runs a model inside a harness, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate, and exami
+### 113. OpticsLab: Can LLM Agents Run Laboratory Experiments?
 
-### 89. \[AINews\] Nano Banana 3: Editability is All You Need
+**价值分 59** · [建议: INTEL] · Hugging Face Daily Papers
 
-**价值分 60** · [建议: INTEL] · Latent Space
+发布时间 2026-12-09 08:00（北京） · 38 票
 
-发布时间 2026-12-09 20:07（北京）
+原始 URL · <https://huggingface.co/papers/2612.13082>
 
-原始 URL · <https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/>
+> Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is
 
-> December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop
+### 114. WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales
 
-### 90. RSA Creator: "The Greatest Mathematicians Who Ever Lived Are Now AI Programs"
+**价值分 59** · [建议: INTEL] · Hugging Face Daily Papers
 
-**价值分 60** · [建议: INTEL] · X · @kouhxp
+发布时间 2026-12-09 08:00（北京） · 41 票
 
-发布时间 2026-12-09 06:17（北京） · Omar (@kouhxp) · HN 6 分 · 0 条评论
+原始 URL · <https://huggingface.co/papers/2612.15097>
 
-原始 URL · <https://x.com/kouhxp/status/2130427918333428190>
+> In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents
 
-> "It's clear that the greatest mathematicians who ever lived are AI programs" -- RSA creator Len Adleman
+### 115. Nano Banana 3 brings precise creative control to your images
 
-### 91. Nano Banana 3 brings precise creative control to your images
-
-**价值分 60** · [建议: INTEL] · Google Gemini
+**价值分 59** · [建议: INTEL] · Google Gemini
 
 发布时间 2026-12-09 01:00（北京）
 
@@ -1036,67 +1278,7 @@
 
 > Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.
 
-### 92. Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model
-
-**价值分 60** · [建议: INTEL] · Hugging Face Daily Papers
-
-发布时间 2026-12-08 08:00（北京） · 50 票
-
-原始 URL · <https://huggingface.co/papers/2612.12517>
-
-> A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions.
-
-### 93. So all software is free as in money now?
-
-**价值分 60** · [建议: INTEL] · Hacker News
-
-发布时间 2026-12-07 16:43（北京） · 679 分 · 518 条评论
-
-原始 URL · <https://matduggan.com/so-all-software-is-free-as-in-money-now/>
-
-> 来源未提供正文。
-
-### 94. Cora by Canva
-
-**价值分 59** · [建议: INTEL] · Product Hunt
-
-发布时间 2026-12-09 05:09（北京）
-
-原始 URL · <https://www.producthunt.com/products/canva>
-
-> Canva's AI agent that builds whole projects, fully editable Discussion \| Link
-
-### 95. Concept raises $18M to teach AI agents how to be good coworkers
-
-**价值分 59** · [建议: INTEL] · TechCrunch AI
-
-发布时间 2026-12-09 04:32（北京）
-
-原始 URL · <https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/>
-
-> “When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”
-
-### 96. Interesting fact: Nvidia took Enron’s place on the S&amp;P 500
-
-**价值分 59** · [建议: INTEL] · TechCrunch AI
-
-发布时间 2026-12-09 04:08（北京）
-
-原始 URL · <https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/>
-
-> For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.
-
-### 97. Research is being monopolized by AI labs
-
-**价值分 59** · [建议: INTEL] · X · @vinvan
-
-发布时间 2026-12-09 02:15（北京） · Vincent van der Meulen (@vinvan) · HN 6 分 · 2 条评论
-
-原始 URL · <https://x.com/vinvan/status/2130132536093290860>
-
-> Alpöge is clearly a genius, but i don’t love that lab employees can dominate entire fields with exclusive internal models. only a handful of people are now in the position to make the remaining big mathematical discoveries. while everyone else is sidelined because they don’t…
-
-### 98. vllm-project/vllm · v0.35.0
+### 116. vllm-project/vllm · v0.35.0
 
 **价值分 59** · [建议: INTEL] · Release · vllm-project/vllm
 
@@ -1106,17 +1288,7 @@
 
 > v0.35.0 Highlights This release features 1709 commits from 571 contributors (193 new)! New models : Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts ( #66037 , #66532 , #65685 , #66027 , #68701 ); Tence
 
-### 99. MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion
-
-**价值分 59** · [建议: INTEL] · Hugging Face Daily Papers
-
-发布时间 2026-12-08 08:00（北京） · 40 票
-
-原始 URL · <https://huggingface.co/papers/2612.13005>
-
-> Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space wi
-
-### 100. Join Google and Kaggle’s new AI Evaluation Intensive
+### 117. Join Google and Kaggle’s new AI Evaluation Intensive
 
 **价值分 59** · [建议: INTEL] · Google AI Blog
 
@@ -1128,7 +1300,17 @@
 
 > Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.
 
-### 101. The latest AI news we announced in November 2026
+### 118. CausalViT: A Native Causal Vision Encoder at Million-Token Scale
+
+**价值分 59** · [建议: INTEL] · Hugging Face Daily Papers
+
+发布时间 2026-12-07 08:00（北京） · 40 票
+
+原始 URL · <https://huggingface.co/papers/2612.11463>
+
+> We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame c
+
+### 119. The latest AI news we announced in November 2026
 
 **价值分 59** · [建议: INTEL] · Google AI Blog
 
@@ -1140,9 +1322,197 @@
 
 > Here are Google’s latest AI updates from November 2026
 
-### 102. DOJ links Megaspeed to alleged Nvidia chip smuggling
+### 120. Build decision workflows with Decisions API
 
-**价值分 58** · [建议: INTEL] · The Verge AI
+**价值分 58** · [建议: REVIEW] · YouTube · OpenAI
+
+发布时间 2026-12-10 05:33（北京）
+
+原始 URL · <https://www.youtube.com/watch?v=8Goad9DKtM0>
+
+[![视频封面](<https://i1.ytimg.com/vi/8Goad9DKtM0/hqdefault.jpg>)](<https://www.youtube.com/watch?v=8Goad9DKtM0>)
+
+> OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests. Try the Decisions Playground: https://platform.openai.com/decisions Read the guide: http
+
+### 121. Google’s new Banana brings editing to the forefront
+
+**价值分 58** · [建议: INTEL] · The Rundown AI
+
+发布时间 2026-12-09 19:00（北京）
+
+原始 URL · <https://therundownai.beehiiv.com/p/google-new-banana-brings-editing-to-the-forefront>
+
+> PLUS: Get organized for tax time with AI
+
+### 122. SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale
+
+**价值分 58** · [建议: INTEL] · Hugging Face Daily Papers
+
+发布时间 2026-12-09 08:00（北京） · 29 票
+
+原始 URL · <https://huggingface.co/papers/2612.14240>
+
+> Pixel-level abilities let a multimodal large language model (MLLM) perceive and refer to image regions. SAMTok shows that two discrete tokens can represent an object, enabling an unchanged MLLM to learn region understanding and mask generation through next-token prediction. However, its tokenizer re
+
+### 123. Build Your Own Agent Harness with eve and Vercel — Owen Kephart, Vercel
+
+**价值分 58** · [建议: REVIEW] · YouTube · AI Engineer
+
+发布时间 2026-12-09 04:00（北京）
+
+原始 URL · <https://www.youtube.com/watch?v=8ySD9XA19_Y>
+
+[![视频封面](<https://i1.ytimg.com/vi/8ySD9XA19_Y/hqdefault.jpg>)](<https://www.youtube.com/watch?v=8ySD9XA19_Y>)
+
+> Getting an agent to answer a question is easier than giving it a safe place to work. Owen Kephart builds a harness with eve and Vercel, connecting chat, user permissions, durable execution and isolated sandboxes. The workshop walks through tools, skills, approval policies and evaluations, then tests
+
+### 124. Research is being monopolized by AI labs
+
+**价值分 58** · [建议: INTEL] · X · @vinvan
+
+发布时间 2026-12-09 02:15（北京） · Vincent van der Meulen (@vinvan) · HN 6 分 · 2 条评论
+
+原始 URL · <https://x.com/vinvan/status/2130132536093290860>
+
+> Alpöge is clearly a genius, but i don’t love that lab employees can dominate entire fields with exclusive internal models. only a handful of people are now in the position to make the remaining big mathematical discoveries. while everyone else is sidelined because they don’t…
+
+### 125. TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images
+
+**价值分 58** · [建议: INTEL] · Hugging Face Daily Papers
+
+发布时间 2026-12-08 08:00（北京） · 33 票
+
+原始 URL · <https://huggingface.co/papers/2612.13699>
+
+> Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and pr
+
+### 126. MiniMax Code
+
+**价值分 57** · [建议: INTEL] · Product Hunt
+
+发布时间 2026-12-09 17:31（北京）
+
+原始 URL · <https://www.producthunt.com/products/minimax>
+
+> Coding harness and desktop agent built for token efficiency Discussion \| Link
+
+### 127. Satya Nadella calls for AI regulations
+
+**价值分 57** · [建议: INTEL] · X · @satyanadella
+
+发布时间 2026-12-09 08:07（北京） · Satya Nadella (@satyanadella) · HN 6 分 · 1 条评论
+
+原始 URL · <https://x.com/satyanadella/status/2130308889682063790>
+
+> AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it: • Place legal limits on the development and use of the most dangerous AI capabilities • Adopt safety regulation, including government evaluations, for advanced frontier models •…
+
+### 128. Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications
+
+**价值分 57** · [建议: INTEL] · Hugging Face Daily Papers
+
+发布时间 2026-12-09 08:00（北京） · 27 票
+
+原始 URL · <https://huggingface.co/papers/2612.13254>
+
+> Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Ex
+
+### 129. ClickWise: From Target Presence to Actionability in GUI Grounding
+
+**价值分 57** · [建议: INTEL] · Hugging Face Daily Papers
+
+发布时间 2026-12-08 08:00（北京） · 23 票
+
+原始 URL · <https://huggingface.co/papers/2612.11116>
+
+> GUI agents complete tasks by grounding each instruction to a click. Each click sets up the screen for the next step, so one wrong click can derail the whole task. An agent must therefore know not only where to click but also when not to click. However, existing grounding benchmarks focus on target l
+
+### 130. Who can build for the web? Netlify’s Matt Biilmann on Codex
+
+**价值分 56** · [建议: REVIEW] · YouTube · OpenAI
+
+发布时间 2026-12-10 02:14（北京）
+
+原始 URL · <https://www.youtube.com/shorts/Inf8K0wTALQ>
+
+[![视频封面](<https://i2.ytimg.com/vi/Inf8K0wTALQ/hqdefault.jpg>)](<https://www.youtube.com/shorts/Inf8K0wTALQ>)
+
+> Netlify co-founder and CEO Matt Biilmann sees anyone comfortable with a spreadsheet as a potential web app builder. He explains how people use coding agents like Codex to build an app, then bring it to Netlify to run it and share it with the world. Watch full video here: https://youtu.be/q3b7xJ\_6svY
+
+### 131. How coding agents like Codex are expanding Netlify’s audience
+
+**价值分 56** · [建议: REVIEW] · YouTube · OpenAI
+
+发布时间 2026-12-10 02:10（北京）
+
+原始 URL · <https://www.youtube.com/watch?v=q3b7xJ_6svY>
+
+[![视频封面](<https://i2.ytimg.com/vi/q3b7xJ_6svY/hqdefault.jpg>)](<https://www.youtube.com/watch?v=q3b7xJ_6svY>)
+
+> Thanks to Codex and other coding agents, Netlify is onboarding an average of 95,000 new users a day. Netlify helps people publish apps on the web and keep improving them once they’re live. Co-founder and CEO Matt Biilmann says coding agents have expanded Netlify’s potential audience from 17 million
+
+### 132. Bond
+
+**价值分 56** · [建议: INTEL] · Product Hunt
+
+发布时间 2026-12-09 11:00（北京）
+
+原始 URL · <https://www.producthunt.com/products/bond-12>
+
+> The AI manager for your work Discussion \| Link
+
+### 133. Elon Musk’s Tesla-SpaceX mega-merger was never going to add up
+
+**价值分 56** · [建议: INTEL] · TechCrunch AI
+
+发布时间 2026-12-09 07:54（北京）
+
+原始 URL · <https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/>
+
+> A whole list of reasons killed the merger. Even so, these companies will continue to get closer.
+
+### 134. Microsoft calls for AI laws, warning that agents are slipping out of human control
+
+**价值分 56** · [建议: INTEL] · TechCrunch AI
+
+发布时间 2026-12-09 07:06（北京）
+
+原始 URL · <https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/>
+
+> Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.
+
+### 135. RSA Creator: "The Greatest Mathematicians Who Ever Lived Are Now AI Programs"
+
+**价值分 56** · [建议: INTEL] · X · @kouhxp
+
+发布时间 2026-12-09 06:17（北京） · Omar @ NeurIPS 🇦🇺 (@kouhxp) · HN 6 分 · 0 条评论
+
+原始 URL · <https://x.com/kouhxp/status/2130427918333428190>
+
+> "It's clear that the greatest mathematicians who ever lived are AI programs" -- RSA creator Len Adleman
+
+### 136. Cora by Canva
+
+**价值分 56** · [建议: INTEL] · Product Hunt
+
+发布时间 2026-12-09 05:09（北京）
+
+原始 URL · <https://www.producthunt.com/products/canva>
+
+> Canva's AI agent that builds whole projects, fully editable Discussion \| Link
+
+### 137. Concept raises $18M to teach AI agents how to be good coworkers
+
+**价值分 56** · [建议: INTEL] · TechCrunch AI
+
+发布时间 2026-12-09 04:32（北京）
+
+原始 URL · <https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/>
+
+> “When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”
+
+### 138. DOJ links Megaspeed to alleged Nvidia chip smuggling
+
+**价值分 56** · [建议: INTEL] · The Verge AI
 
 发布时间 2026-12-09 03:40（北京）
 
@@ -1150,9 +1520,9 @@
 
 > The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, in
 
-### 103. Making sites using Cloudflare easier to find
+### 139. Making sites using Cloudflare easier to find
 
-**价值分 58** · [建议: INTEL] · Cloudflare Blog
+**价值分 56** · [建议: INTEL] · Cloudflare Blog
 
 发布时间 2026-12-09 03:06（北京）
 
@@ -1160,51 +1530,19 @@
 
 > Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.
 
-### 104. EdenLive: Real-Time Generative Rendering from Any Visual Reference
+### 140. AI Race 2026
 
-**价值分 58** · [建议: INTEL] · Hugging Face Daily Papers
+**价值分 56** · [建议: INTEL] · Product Hunt
 
-发布时间 2026-12-07 08:00（北京） · 30 票
+发布时间 2026-12-09 02:31（北京）
 
-原始 URL · <https://huggingface.co/papers/2612.11880>
+原始 URL · <https://www.producthunt.com/products/arena-5>
 
-> We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series. EdenLive continuously renders enhanced and stylized video from reference videos of different geometric granularities that range from proxy videos, namely simplified renderings produced
+> AI in 2026 was a race. Relive it &amp; call the winner for 2027 Discussion \| Link
 
-### 105. Should This Merge? — Itamar Friedman, Qodo
+### 141. Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it
 
-**价值分 58** · [建议: REVIEW] · YouTube · AI Engineer
-
-发布时间 2026-12-04 09:00（北京）
-
-原始 URL · <https://www.youtube.com/watch?v=u97zh6Rx8to>
-
-[![视频封面](<https://i2.ytimg.com/vi/u97zh6Rx8to/hqdefault.jpg>)](<https://www.youtube.com/watch?v=u97zh6Rx8to>)
-
-> A code review can find no defects and still approve a risky change. Itamar Friedman explains how to assess merge risk through three separate signals: blast radius, behavioral complexity and potential damage. He shows how concise explanations, repeated risk checks and different review policies can ro
-
-### 106. Earshot: speech to text that stays on your device
-
-**价值分 57** · [建议: INTEL] · Simon Willison
-
-发布时间 2026-12-09 06:38（北京）
-
-原始 URL · <https://simonwillison.net/2026/Dec/8/earshot/>
-
-> Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert W
-
-### 107. Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad
-
-**价值分 57** · [建议: INTEL] · Hacker News
-
-发布时间 2026-12-09 03:57（北京） · 445 分 · 181 条评论
-
-原始 URL · <https://web.eecs.umich.edu/~paulgrub/essay.html>
-
-> 来源未提供正文。
-
-### 108. Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it
-
-**价值分 57** · [建议: INTEL] · The Verge AI
+**价值分 56** · [建议: INTEL] · The Verge AI
 
 发布时间 2026-12-09 02:21（北京）
 
@@ -1212,19 +1550,9 @@
 
 > Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: "Humanity has lost control, collectively, over the AI we have created." The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams
 
-### 109. Quiver debuts a newsreader that uses AI to organize articles by topic
+### 142. Scaling a coordinated response to critical vulnerabilities
 
-**价值分 57** · [建议: INTEL] · TechCrunch AI
-
-发布时间 2026-12-09 02:04（北京）
-
-原始 URL · <https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/>
-
-> Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.
-
-### 110. Scaling a coordinated response to critical vulnerabilities
-
-**价值分 57** · [建议: RADAR] · OpenAI News
+**价值分 56** · [建议: RADAR] · OpenAI News
 
 发布时间 2026-12-09 02:00（北京）
 
@@ -1232,19 +1560,9 @@
 
 > Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
 
-### 111. Canva launches Cora, a new AI assistant, after layoffs and slowing growth
+### 143. Canva’s new AI agent can design across its entire platform
 
-**价值分 57** · [建议: INTEL] · TechCrunch AI
-
-发布时间 2026-12-09 02:00（北京）
-
-原始 URL · <https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/>
-
-> Canva is hoping to attract more users with its Cora assistant after growth slowdown
-
-### 112. Canva’s new AI agent can design across its entire platform
-
-**价值分 57** · [建议: INTEL] · The Verge AI
+**价值分 56** · [建议: INTEL] · The Verge AI
 
 发布时间 2026-12-09 02:00（北京）
 
@@ -1252,19 +1570,19 @@
 
 > Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, v
 
-### 113. Termi
+### 144. Ink
 
-**价值分 57** · [建议: INTEL] · Product Hunt
+**价值分 56** · [建议: INTEL] · Product Hunt
 
-发布时间 2026-12-09 01:51（北京）
+发布时间 2026-12-09 01:50（北京）
 
-原始 URL · <https://www.producthunt.com/products/termi-3>
+原始 URL · <https://www.producthunt.com/products/ink-9>
 
-> A macOS terminal for coding agents Discussion \| Link
+> Remove AI slop from text while keeping facts and meaning. Discussion \| Link
 
-### 114. Nano Banana 3
+### 145. Nano Banana 3
 
-**价值分 57** · [建议: INTEL] · Product Hunt
+**价值分 56** · [建议: INTEL] · Product Hunt
 
 发布时间 2026-12-09 01:04（北京）
 
@@ -1272,19 +1590,9 @@
 
 > Google's image model with 8K output, transparency and layers Discussion \| Link
 
-### 115. US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed
+### 146. Bringing Nano Banana 3 to Google Flow
 
-**价值分 57** · [建议: INTEL] · TechCrunch AI
-
-发布时间 2026-12-09 01:00（北京）
-
-原始 URL · <https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/>
-
-> The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.
-
-### 116. Bringing Nano Banana 3 to Google Flow
-
-**价值分 57** · [建议: INTEL] · Google Gemini
+**价值分 56** · [建议: INTEL] · Google Gemini
 
 发布时间 2026-12-09 01:00（北京）
 
@@ -1292,9 +1600,9 @@
 
 > Today we're bringing Nano Banana 3 into Google Flow alongside a new image editor and dedicated image editing Flow Tools, helping creators and visual designers refine the…
 
-### 117. Create and edit images in Search with Nano Banana 3, our best image model yet.
+### 147. Create and edit images in Search with Nano Banana 3, our best image model yet.
 
-**价值分 57** · [建议: INTEL] · Google AI Blog
+**价值分 56** · [建议: INTEL] · Google AI Blog
 
 发布时间 2026-12-09 01:00（北京）
 
@@ -1302,27 +1610,7 @@
 
 > Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.
 
-### 118. Google’s Nano Banana 3 adds layers to take on pro image editing
-
-**价值分 57** · [建议: INTEL] · TechCrunch AI
-
-发布时间 2026-12-09 01:00（北京）
-
-原始 URL · <https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/>
-
-> The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.
-
-### 119. MTP with nearly no overhead and extra compute cost
-
-**价值分 57** · [建议: INTEL] · X · @Qvinfor
-
-发布时间 2026-12-07 01:49（北京） · @Qvinfor · HN 7 分 · 0 条评论
-
-原始 URL · <https://x.com/Qvinfor/status/2129627007114002584>
-
-> We’re sharing Qvinfor’s working paper on Halfway MTP. In our 100M-model CPU benchmark, Halfway MTP trained 2.14× as fast as our dense baseline and lowered loss at all three future-token offsets. The dense baseline kept a small lead on the immediate next token. #MachineLearning
-
-### 120. Nothing Ear (note) and Essential pair high-quality earbuds with an AI pin-like device, starts at $199
+### 148. Nothing Ear (note) and Essential pair high-quality earbuds with an AI pin-like device, starts at $199
 
 **价值分 56** · [建议: INTEL] · 9to5Google
 
@@ -1332,57 +1620,7 @@
 
 > Nothing is launching its first productivity-focused hardware to rejuvenate the AI recorder market with something flashier. more…
 
-### 121. Nori launches an AI agent to help families manage their everyday lives
-
-**价值分 56** · [建议: INTEL] · TechCrunch AI
-
-发布时间 2026-12-09 00:00（北京）
-
-原始 URL · <https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/>
-
-> SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.
-
-### 122. Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity
-
-**价值分 56** · [建议: INTEL] · TechCrunch AI
-
-发布时间 2026-12-09 00:00（北京）
-
-原始 URL · <https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/>
-
-> Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them
-
-### 123. Nothing’s Ear Note is a meeting recorder in a nice pair of headphones
-
-**价值分 56** · [建议: INTEL] · The Verge AI
-
-发布时间 2026-12-09 00:00（北京）
-
-原始 URL · <https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones>
-
-> The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest \[…\]
-
-### 124. Nvidia keeps finding out about chip diversion from journalists
-
-**价值分 56** · [建议: INTEL] · TechCrunch AI
-
-发布时间 2026-12-08 23:47（北京）
-
-原始 URL · <https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/>
-
-> Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025
-
-### 125. Roblox brings its AI game-creation tool Build to the US
-
-**价值分 56** · [建议: INTEL] · TechCrunch AI
-
-发布时间 2026-12-08 23:41（北京）
-
-原始 URL · <https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/>
-
-> Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.
-
-### 126. If you’ve ever used DoorDash before, your personal info probably got stolen using AI
+### 149. If you’ve ever used DoorDash before, your personal info probably got stolen using AI
 
 **价值分 56** · [建议: INTEL] · 9to5Google
 
@@ -1392,7 +1630,7 @@
 
 > The DoorDash breach included 274M unique email addresses, plus plenty of personal information attached to each. more…
 
-### 127. I dunno why I make some things
+### 150. I dunno why I make some things
 
 **价值分 56** · [建议: INTEL] · Ben's Bites
 
@@ -1402,7 +1640,7 @@
 
 > But it’s not procrastination....
 
-### 128. Doan
+### 151. Doan
 
 **价值分 56** · [建议: INTEL] · Product Hunt
 
@@ -1412,17 +1650,7 @@
 
 > Design screens with your coding agent before it writes code Discussion \| Link
 
-### 129. New York Times sues SpaceX over Grok copyright infringement
-
-**价值分 56** · [建议: INTEL] · The Verge AI
-
-发布时间 2026-12-08 19:35（北京）
-
-原始 URL · <https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright>
-
-> The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot
-
-### 130. Real-time AI avatar has a Shaq-sized moment
+### 152. Real-time AI avatar has a Shaq-sized moment
 
 **价值分 56** · [建议: INTEL] · The Rundown AI
 
@@ -1432,7 +1660,7 @@
 
 > PLUS: Go from photo to flowchart with AI
 
-### 131. AirAss
+### 153. AirAss
 
 **价值分 56** · [建议: INTEL] · Product Hunt
 
@@ -1442,7 +1670,17 @@
 
 > An AI in your AirPods that whispers the answer mid-call Discussion \| Link
 
-### 132. Post-quantum SSH on the Hub
+### 154. Sky by SKYLARK
+
+**价值分 56** · [建议: INTEL] · Product Hunt
+
+发布时间 2026-12-08 08:47（北京）
+
+原始 URL · <https://www.producthunt.com/products/sky-by-skylark>
+
+> Your AI travel concierge for luxury hotels Discussion \| Link
+
+### 155. Post-quantum SSH on the Hub
 
 **价值分 56** · [建议: INTEL] · Hugging Face Blog
 
@@ -1452,17 +1690,7 @@
 
 > 来源未提供正文。
 
-### 133. agent-bridge
-
-**价值分 56** · [建议: INTEL] · Product Hunt
-
-发布时间 2026-12-08 01:20（北京）
-
-原始 URL · <https://www.producthunt.com/products/agent-bridge-3>
-
-> Let your AI coding agent use all your computers Discussion \| Link
-
-### 134. MailManager
+### 156. MailManager
 
 **价值分 56** · [建议: INTEL] · Product Hunt
 
@@ -1472,7 +1700,7 @@
 
 > AI files old and new mail in Gmail or Outlook Discussion \| Link
 
-### 135. The NSA's quiet brake on frontier AI
+### 157. The NSA's quiet brake on frontier AI
 
 **价值分 56** · [建议: INTEL] · The Rundown AI
 
@@ -1482,17 +1710,7 @@
 
 > PLUS: Find out which Copilot you have at work
 
-### 136. Yarkr
-
-**价值分 56** · [建议: INTEL] · Product Hunt
-
-发布时间 2026-12-07 16:56（北京）
-
-原始 URL · <https://www.producthunt.com/products/yarkr>
-
-> Explore 469k+ skills, agents and MCP configs for your AI Discussion \| Link
-
-### 137. Harness Adapters for All, Now!
+### 158. Harness Adapters for All, Now!
 
 **价值分 56** · [建议: INTEL] · Hugging Face Blog
 
@@ -1502,7 +1720,7 @@
 
 > 来源未提供正文。
 
-### 138. Motionmallow
+### 159. Motionmallow
 
 **价值分 56** · [建议: INTEL] · Product Hunt
 
@@ -1512,7 +1730,7 @@
 
 > The video editor that does the editing for you Discussion \| Link
 
-### 139. Nekomi
+### 160. Nekomi
 
 **价值分 56** · [建议: INTEL] · Product Hunt
 
@@ -1522,7 +1740,7 @@
 
 > Mixed-language AI subtitles on web, Premiere &amp; Resolve Discussion \| Link
 
-### 140. Joint statement from OpenAI and Anthropic on recent advances in cryptography
+### 161. Joint statement from OpenAI and Anthropic on recent advances in cryptography
 
 **价值分 56** · [建议: INTEL] · OpenAI News
 
@@ -1532,7 +1750,7 @@
 
 > OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
 
-### 141. Joint statement from Anthropic and OpenAI on recent advances in cryptography
+### 162. Joint statement from Anthropic and OpenAI on recent advances in cryptography
 
 **价值分 56** · [建议: INTEL] · Anthropic News（社区镜像）
 
@@ -1542,7 +1760,7 @@
 
 > We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.
 
-### 142. Inside Ode with Anthropic's $1.5B AI Services Bet \| Eddie Siegel &amp; Hugh Wimberly
+### 163. Inside Ode with Anthropic's $1.5B AI Services Bet \| Eddie Siegel &amp; Hugh Wimberly
 
 **价值分 56** · [建议: INTEL] · Latent Space
 
@@ -1552,17 +1770,7 @@
 
 > What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.
 
-### 143. Mina 2.0
-
-**价值分 56** · [建议: INTEL] · Product Hunt
-
-发布时间 2026-12-05 00:04（北京）
-
-原始 URL · <https://www.producthunt.com/products/mina-meeting-assistant>
-
-> AI sales teammate that works the whole call with your reps Discussion \| Link
-
-### 144. AI discoveries trigger Big Tech’s encryption alarm
+### 164. AI discoveries trigger Big Tech’s encryption alarm
 
 **价值分 56** · [建议: INTEL] · The Rundown AI
 
@@ -1572,7 +1780,7 @@
 
 > PLUS: Turn survey comments into a chart with AI
 
-### 145. Welcome Qwen 4: Cutting-edge intelligence on-device
+### 165. Welcome Qwen 4: Cutting-edge intelligence on-device
 
 **价值分 56** · [建议: INTEL] · Hugging Face Blog
 
@@ -1582,7 +1790,7 @@
 
 > 来源未提供正文。
 
-### 146. Sierra completes 3 months of work in 2 days with Codex
+### 166. Sierra completes 3 months of work in 2 days with Codex
 
 **价值分 56** · [建议: INTEL] · OpenAI News
 
@@ -1592,7 +1800,7 @@
 
 > Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.
 
-### 147. Google, Anthropic, OpenAI, more back joint statement in a push for upgraded encryption
+### 167. Google, Anthropic, OpenAI, more back joint statement in a push for upgraded encryption
 
 **价值分 56** · [建议: INTEL] · 9to5Google
 
@@ -1602,7 +1810,7 @@
 
 > As AI accelerates everything in the tech world, Big Tech companies have signed a joint statement pushing for upgraded encryption across the web, and the implications here are harrowing, to put it lightly. more…
 
-### 148. Intuit and OpenAI build NightFalcon to secure complex workflows
+### 168. Intuit and OpenAI build NightFalcon to secure complex workflows
 
 **价值分 56** · [建议: INTEL] · OpenAI News
 
@@ -1612,17 +1820,7 @@
 
 > NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
 
-### 149. Vevos
-
-**价值分 56** · [建议: INTEL] · Product Hunt
-
-发布时间 2026-12-03 21:42（北京）
-
-原始 URL · <https://www.producthunt.com/products/vevos-ai>
-
-> Give your AI agents a playbook, and proof they followed it Discussion \| Link
-
-### 150. How we measure alignment
+### 169. How we measure alignment
 
 **价值分 56** · [建议: INTEL] · OpenAI News
 
@@ -1632,7 +1830,7 @@
 
 > We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
 
-### 151. Bernie Sanders declares AI a 'national emergency'
+### 170. Bernie Sanders declares AI a 'national emergency'
 
 **价值分 56** · [建议: INTEL] · The Rundown AI
 
@@ -1642,57 +1840,49 @@
 
 > PLUS: Build a hiring kit with AI
 
-### 152. Pillsbury is rethinking access to its collective legal knowledge
+### 171. So AI just BROKE Video Editing... Let's talk about it.
 
-**价值分 56** · [建议: INTEL] · OpenAI News
+**价值分 55** · [建议: REVIEW] · YouTube · Matthew Berman
 
-发布时间 2026-12-03 16:00（北京）
+发布时间 2026-12-09 12:33（北京）
 
-原始 URL · <https://openai.com/business/customer-stories/pillsbury>
+原始 URL · <https://www.youtube.com/watch?v=FKAAgghZliI>
 
-> Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.
+[![视频封面](<https://i3.ytimg.com/vi/FKAAgghZliI/hqdefault.jpg>)](<https://www.youtube.com/watch?v=FKAAgghZliI>)
 
-### 153. Haiva Companion
+> Try Lovable here: https://link.lovable.dev/NRiF9i3 Get $5 off any plan with code INFL-MATT-UNS2 This video is sponsored by Lovable. Try Scarlet, our free, open-source AI video editor: https://github.com/Forward-Future/scarlet Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My
 
-**价值分 56** · [建议: INTEL] · Product Hunt
+### 172. Did Anthropic Stage a False Flag "Chinese AI Cyberattack"?
 
-发布时间 2026-12-03 14:56（北京）
+**价值分 55** · [建议: INTEL] · X · @KimChiSpicey
 
-原始 URL · <https://www.producthunt.com/products/haiva>
+发布时间 2026-12-09 12:18（北京） · Kim Chi (@KimChiSpicey) · HN 4 分 · 0 条评论
 
-> Your private AI companion, even offline Discussion \| Link
+原始 URL · <https://x.com/KimChiSpicey/status/2130234169938891014>
 
-### 154. How Leave a Nest’s CIO caught an outdated slide with his dot
+> Looks like the world's first state-sponsored AI cyberattack might have never actually happened. Allegedly. https://t.co/wnYbG4OUpm
 
-**价值分 56** · [建议: INTEL] · OpenAI News
+### 173. openai/codex · 0.175.0
 
-发布时间 2026-12-03 04:00（北京）
+**价值分 55** · [建议: INTEL] · Release · openai/codex
 
-原始 URL · <https://openai.com/business/customer-stories/leave-a-nest>
+订阅更新时间 2026-12-09 09:56（北京） · 版本 rust-v0.175.0
 
-> The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.
+原始 URL · <https://github.com/openai/codex/releases/tag/rust-v0.175.0>
 
-### 155. The demand for frontier intelligence
+> New Features Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON. ( #65586 ) /diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. ( #65094 , #65211 ) Set tui.max\_conversation\_width i
 
-**价值分 56** · [建议: INTEL] · OpenAI News
+### 174. langgenius/dify · v1.20.0
 
-发布时间 2026-12-03 04:00（北京）
+**价值分 55** · [建议: INTEL] · Release · langgenius/dify
 
-原始 URL · <https://openai.com/index/the-demand-for-frontier-intelligence>
+订阅更新时间 2026-12-09 09:26（北京） · 版本 1.20.0
 
-> OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.
+原始 URL · <https://github.com/langgenius/dify/releases/tag/1.20.0>
 
-### 156. State of AI, 2026
+> Dify 1.20.0 keeps your traces flowing and your knowledge bases safer. Export traces to any OpenTelemetry collector, keep Langfuse working after its legacy ingestion endpoint retirement, and scan uploaded knowledge files for malware before they are indexed. Chatflows can show Agent tool activity as i
 
-**价值分 55** · [建议: INTEL] · Hacker News
-
-发布时间 2026-12-09 01:00（北京） · 564 分 · 191 条评论
-
-原始 URL · <https://openrouter.ai/state-of-ai/2026>
-
-> 来源未提供正文。
-
-### 157. Human asked AI to repeat letter A x100: chatbot broke down, made bizarre sounds
+### 175. Human asked AI to repeat letter A x100: chatbot broke down, made bizarre sounds
 
 **价值分 55** · [建议: INTEL] · X · @antoniotabet
 
@@ -1702,7 +1892,7 @@
 
 > Para descobrir se conversava com uma IA, a humana pediu para “Emma” repetir a letra A 100 vezes. O chatbot entrou em colapso, emitindo sons bizarros. A repetição excessiva pode desestabilizar modelos de voz, induzindo-os a reproduzir padrões acústicos como gritos e gargalhadas.
 
-### 158. OpenHands/OpenHands · v1.51.0
+### 176. OpenHands/OpenHands · v1.51.0
 
 **价值分 55** · [建议: INTEL] · Release · OpenHands/OpenHands
 
@@ -1712,17 +1902,7 @@
 
 > 1.51.0 (2026-12-08) What's Changed Features feat(projects): turn a conversation into a project by @enyst in #20407 feat(projects): start a new project from an existing conversation by @enyst in #20408 Bug Fixes fix: checklist server persistence by @parkermerritt05 in #20211 fix(canvas): advance Debi
 
-### 159. DoorDash system still unpatched, data still exposed, bug report closed as dupe
-
-**价值分 55** · [建议: RADAR] · X · @vxunderground
-
-发布时间 2026-12-08 19:12（北京） · vx-underground (@vxunderground) · HN 4 分 · 0 条评论
-
-原始 URL · <https://x.com/vxunderground/status/2130244968249749741>
-
-> Very silly shenanigans. It turns out that this exploit j4eva found, in April, 2026, is still unpatched. It was reported to DoorDash, but they marked it as a duplicate bug and closed the ticket. You can access DoorDash delivery tracking in real time, right now, and watch what… https://t.co/av9zbhkbC1
-
-### 160. open-webui/open-webui · v0.14.0
+### 177. open-webui/open-webui · v0.14.0
 
 **价值分 55** · [建议: INTEL] · Release · open-webui/open-webui
 
@@ -1732,7 +1912,7 @@
 
 > Added Sharing with teams. Share a project folder, model or knowledge base with a team, then pin it on the team’s overview so members can find it. When an admin enables Teams and grants creation access, people can create public or invite-only teams. Owners can organize subteams. #17858 Programmable a
 
-### 161. openai/openai-python · v3.66.0
+### 178. openai/openai-python · v3.66.0
 
 **价值分 55** · [建议: INTEL] · Release · openai/openai-python
 
@@ -1742,7 +1922,7 @@
 
 > 3.66.0 (2026-12-07) Features api: add moderation options to image edits ( #4380 ) ( 22bb481 ) api: add subagent token usage ( #4373 ) ( 1dc6f02 ) api: support cyber access programs on agent sessions ( #4378 ) ( 05bd7a3 ) websockets: add opt-in SDK errors on connect ( #4386 ) ( 5dd0459 ) Chores deps-
 
-### 162. OpenHands/OpenHands · v1.50.0
+### 179. OpenHands/OpenHands · v1.50.0
 
 **价值分 55** · [建议: INTEL] · Release · OpenHands/OpenHands
 
@@ -1752,7 +1932,7 @@
 
 > 1.50.0 (2026-12-07) What's Changed Features feat(settings): show running OpenHands package versions by @niebloomj in #19977 Bug Fixes fix(chat): skip Web Speech dictation in the desktop app by @VascoSch92 in #20178 fix(chat): raise hook event detail labels to AA contrast on dark themes by @enyst in
 
-### 163. Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt
+### 180. Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt
 
 **价值分 55** · [建议: REVIEW] · Latent Space
 
@@ -1762,53 +1942,49 @@
 
 > When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...
 
-### 164. Built-in delegation with Decisions
-
-**价值分 55** · [建议: REVIEW] · YouTube · OpenAI
-
-发布时间 2026-12-04 10:50（北京）
-
-原始 URL · <https://www.youtube.com/watch?v=1Wg2EFB9hvs>
-
-[![视频封面](<https://i2.ytimg.com/vi/1Wg2EFB9hvs/hqdefault.jpg>)](<https://www.youtube.com/watch?v=1Wg2EFB9hvs>)
-
-> In this lesson, we’ll integrate GPT-Live with the Decisions API to get quick answers to predefined questions. We’ll cover the supported question types and how to configure delegation. We’ll also explore Decisions triggers, which can monitor what the user or GPT-Live says during a call. 00:00 The Dec
-
-### 165. Local LLM development is here?
+### 181. Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad
 
 **价值分 54** · [建议: INTEL] · Hacker News
 
-发布时间 2026-12-08 19:43（北京） · 455 分 · 398 条评论
+发布时间 2026-12-09 03:57（北京） · 499 分 · 207 条评论
 
-原始 URL · <https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/>
+原始 URL · <https://web.eecs.umich.edu/~paulgrub/essay.html>
 
 > 来源未提供正文。
 
-### 166. How Sierra used Codex to test 100+ pull requests
+### 182. State of AI, 2026
 
-**价值分 51** · [建议: REVIEW] · YouTube · OpenAI
+**价值分 54** · [建议: INTEL] · Hacker News
 
-发布时间 2026-12-09 02:38（北京）
+发布时间 2026-12-09 01:00（北京） · 618 分 · 198 条评论
 
-原始 URL · <https://www.youtube.com/watch?v=xs5EmF0Wg_g>
+原始 URL · <https://openrouter.ai/state-of-ai/2026>
 
-[![视频封面](<https://i1.ytimg.com/vi/xs5EmF0Wg_g/hqdefault.jpg>)](<https://www.youtube.com/watch?v=xs5EmF0Wg_g>)
+> 来源未提供正文。
 
-> Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work would have taken him at least three months without it. Allen explains how Codex agents wrote pull requests in parallel and how he had Codex te
+### 183. AFK Engineering (Part 1): From Terminal to Remote Agents — Ivan Leo, Google DeepMind
 
-### 167. How Sierra built role-based access control in 2 days with Codex
+**价值分 53** · [建议: REVIEW] · YouTube · AI Engineer
 
-**价值分 51** · [建议: REVIEW] · YouTube · OpenAI
+发布时间 2026-12-09 22:00（北京）
 
-发布时间 2026-12-09 02:37（北京）
+原始 URL · <https://www.youtube.com/watch?v=GURwzKssTnk>
 
-原始 URL · <https://www.youtube.com/shorts/jMTZpXBFiaw>
+[![视频封面](<https://i4.ytimg.com/vi/GURwzKssTnk/hqdefault.jpg>)](<https://www.youtube.com/watch?v=GURwzKssTnk>)
 
-[![视频封面](<https://i3.ytimg.com/vi/jMTZpXBFiaw/hqdefault.jpg>)](<https://www.youtube.com/shorts/jMTZpXBFiaw>)
+> Repeatedly pasting context into a coding agent is work you can turn into a system. Ivan Leo demonstrates an Antigravity workflow built around raw context, clear definitions of good work and reusable tools. He shows how skills, command line interfaces, browser access and recurring retrospectives help
 
-> Allen Chen put Codex agents to work on permissions for Pinecone, Sierra’s internal AI platform. They produced more than 100 pull requests in two days. Allen estimates the overhaul would have taken him at least three months without Codex. Read Sierra’s story: https://openai.com/business/customer-stor
+### 184. Earshot: speech to text that stays on your device
 
-### 168. datasette-llm 0.3a0
+**价值分 53** · [建议: INTEL] · Simon Willison
+
+发布时间 2026-12-09 06:38（北京）
+
+原始 URL · <https://simonwillison.net/2026/Dec/8/earshot/>
+
+> Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert W
+
+### 185. datasette-llm 0.3a0
 
 **价值分 51** · [建议: INTEL] · Simon Willison
 
@@ -1818,7 +1994,7 @@
 
 > Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history
 
-### 169. datasette-llm 0.2a0
+### 186. datasette-llm 0.2a0
 
 **价值分 51** · [建议: INTEL] · Simon Willison
 
@@ -1828,9 +2004,43 @@
 
 > Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like
 
-### 170. Nano Banana 3: Built for creative work
+### 187. \[AINews\] Nano Banana 3: Editability is All You Need
 
-**价值分 50** · [建议: REVIEW] · YouTube · Google DeepMind
+**价值分 50** · [建议: INTEL] · Latent Space
+
+发布时间 2026-12-09 20:07（北京）
+
+原始 URL · <https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/>
+
+> December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop
+
+### 188. How Sierra used Codex to test 100+ pull requests
+
+**价值分 49** · [建议: REVIEW] · YouTube · OpenAI
+
+发布时间 2026-12-09 02:38（北京）
+
+原始 URL · <https://www.youtube.com/watch?v=xs5EmF0Wg_g>
+
+[![视频封面](<https://i1.ytimg.com/vi/xs5EmF0Wg_g/hqdefault.jpg>)](<https://www.youtube.com/watch?v=xs5EmF0Wg_g>)
+
+> Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work would have taken him at least three months without it. Allen explains how Codex agents wrote pull requests in parallel and how he had Codex te
+
+### 189. How Sierra built role-based access control in 2 days with Codex
+
+**价值分 49** · [建议: REVIEW] · YouTube · OpenAI
+
+发布时间 2026-12-09 02:37（北京）
+
+原始 URL · <https://www.youtube.com/shorts/jMTZpXBFiaw>
+
+[![视频封面](<https://i3.ytimg.com/vi/jMTZpXBFiaw/hqdefault.jpg>)](<https://www.youtube.com/shorts/jMTZpXBFiaw>)
+
+> Allen Chen put Codex agents to work on permissions for Pinecone, Sierra’s internal AI platform. They produced more than 100 pull requests in two days. Allen estimates the overhaul would have taken him at least three months without Codex. Read Sierra’s story: https://openai.com/business/customer-stor
+
+### 190. Nano Banana 3: Built for creative work
+
+**价值分 49** · [建议: REVIEW] · YouTube · Google DeepMind
 
 发布时间 2026-12-09 00:56（北京）
 
@@ -1840,7 +2050,7 @@
 
 > Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize elements while keeping the rest of your picture consistent, usi
 
-### 171. I SOLVED AI Video Editing
+### 191. I SOLVED AI Video Editing
 
 **价值分 49** · [建议: REVIEW] · YouTube · Matthew Berman
 
@@ -1852,7 +2062,7 @@
 
 > Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman\_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com
 
-### 172. The Rise of the Agent Workforce: Rethinking Agent Infrastructure — Ankit Mathur, Databricks
+### 192. The Rise of the Agent Workforce: Rethinking Agent Infrastructure — Ankit Mathur, Databricks
 
 **价值分 49** · [建议: REVIEW] · YouTube · AI Engineer
 
@@ -1864,7 +2074,7 @@
 
 > An agent exploring several possible fixes needs isolated copies of more than its conversation. Ankit Mathur explains the infrastructure behind a workforce of agents, from branchable data and persistent memory to sandboxes and file systems. He shows why each branch needs the original working state, h
 
-### 173. AI Engineer Sydney 2026 Keynote Livestream \| Day 2
+### 193. AI Engineer Sydney 2026 Keynote Livestream \| Day 2
 
 **价值分 49** · [建议: REVIEW] · YouTube · AI Engineer
 
@@ -1876,7 +2086,7 @@
 
 > Live from the Hilton Sydney, join the Day 2 keynotes of AI Engineer Sydney 2026, presented by Web Directions in partnership with AI Engineer. Day 2: Tuesday, December 8, 2026 Keynote programme: 9:00–11:00 AM Sydney (AEDT / UTC+11) US start: Monday, December 7 at 1:00 PM Pacific / 4:00 PM Central / 5
 
-### 174. I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind
+### 194. I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind
 
 **价值分 49** · [建议: REVIEW] · YouTube · AI Engineer
 
@@ -1888,7 +2098,7 @@
 
 > An agent can solve a task correctly and still spend far more tokens than it needs. Philipp Schmid of Google DeepMind compares four harnesses across roughly 350 coding, knowledge work and terminal tasks, then shows how stronger models combine work through Bash. He explains why accuracy alone misses t
 
-### 175. XPENG Wants to Build a Humanoid Robot Every 2.5 Minutes
+### 195. XPENG Wants to Build a Humanoid Robot Every 2.5 Minutes
 
 **价值分 49** · [建议: REVIEW] · YouTube · Matthew Berman
 
@@ -1900,7 +2110,7 @@
 
 > Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman\_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com
 
-### 176. One Rule, One Throwaway Skill: Agent Migrations with ast-grep — Justin Poehnelt, Helen’s Foundry
+### 196. One Rule, One Throwaway Skill: Agent Migrations with ast-grep — Justin Poehnelt, Helen’s Foundry
 
 **价值分 49** · [建议: REVIEW] · YouTube · AI Engineer
 
@@ -1912,7 +2122,7 @@
 
 > A migration can compile, pass tests and still leave two incompatible ways of doing everything. Justin Poehnelt shows how he used static analysis rules, shrinking ignore lists and temporary skills to finish an Effect migration. His benchmarks compare rules, skills and linters, revealing how different
 
-### 177. AI Engineer Sydney 2026 Keynote Livestream \| Day 1
+### 197. AI Engineer Sydney 2026 Keynote Livestream \| Day 1
 
 **价值分 49** · [建议: REVIEW] · YouTube · AI Engineer
 
@@ -1924,7 +2134,7 @@
 
 > Live from the Hilton Sydney, join the opening keynotes of AI Engineer Sydney 2026, presented by Web Directions in partnership with AI Engineer. Day 1: Monday, December 7, 2026 Keynote programme: 9:30–11:30 AM Sydney (AEDT / UTC+11) US start: Sunday, December 6 at 1:30 PM Pacific / 4:30 PM Central /
 
-### 178. Groktimus Tried to Buy a $90 Expansion While Playing Diablo
+### 198. Groktimus Tried to Buy a $90 Expansion While Playing Diablo
 
 **价值分 49** · [建议: REVIEW] · YouTube · Matthew Berman
 
@@ -1936,7 +2146,7 @@
 
 > Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman\_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com
 
-### 179. Inference Engineering for Coding Agents — Philip Kiely, Baseten
+### 199. Inference Engineering for Coding Agents — Philip Kiely, Baseten
 
 **价值分 49** · [建议: REVIEW] · YouTube · AI Engineer
 
@@ -1948,7 +2158,7 @@
 
 > Improving a coding agent starts with finding the right bottleneck. Philip Kiely explains how Baseten approaches inference engineering across the whole system, starting with model routing that balances task success and cost. He connects prefix caching and subagent session affinity to context compacti
 
-### 180. Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained
+### 200. Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained
 
 **价值分 49** · [建议: REVIEW] · YouTube · AI Engineer
 
@@ -1960,7 +2170,7 @@
 
 > Long tasks expose failures that a short agent demo can hide. Yacine Mahdid maps eight agent patterns across context management, memory, code tools, sandboxes and orchestration, then connects the research to industrial quoting, manufacturing data and video editing. He examines where agents lose track
 
-### 181. Judgement Is the Last Job — Ishaan Dey, Google DeepMind
+### 201. Judgement Is the Last Job — Ishaan Dey, Google DeepMind
 
 **价值分 49** · [建议: REVIEW] · YouTube · AI Engineer
 
@@ -1972,7 +2182,7 @@
 
 > When agents can build almost anything, deciding what deserves to exist becomes the hard part. Ishaan Dey shares lessons from designing and shipping Google Antigravity: scale with improving model intelligence, revisit assumptions that stronger models make obsolete, and give users room to create their
 
-### 182. The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran
+### 202. The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran
 
 **价值分 49** · [建议: REVIEW] · YouTube · AI Engineer
 
@@ -1984,7 +2194,7 @@
 
 > AI agents can write SQL and build dashboards, but they still need reliable business context. George Fraser argues that data teams should provide it through the data warehouse and dbt models they already maintain. He explains the limits of connecting agents directly to scattered systems, introduces t
 
-### 183. Stop Prompting, Start Delegating — Ross Cefalu &amp; Dex Horthy, Factory
+### 203. Stop Prompting, Start Delegating — Ross Cefalu &amp; Dex Horthy, Factory
 
 **价值分 49** · [建议: REVIEW] · YouTube · AI Engineer
 
@@ -1996,7 +2206,7 @@
 
 > A pull request is easier to review when an agent leaves a clear trail of its decisions and checks. Ross Cefalu and Dex Horthy demonstrate Factory Workstreams, moving from individual prompts to delegated projects across coding agents. They walk through shared context, planning, cloud machines, automa
 
-### 184. This AI Tried to Say the Letter A 100 Times
+### 204. This AI Tried to Say the Letter A 100 Times
 
 **价值分 49** · [建议: REVIEW] · YouTube · Matthew Berman
 
@@ -2008,7 +2218,7 @@
 
 > Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman\_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com
 
-### 185. How 1 photo can teach a robot a brand-new task
+### 205. How 1 photo can teach a robot a brand-new task
 
 **价值分 49** · [建议: REVIEW] · YouTube · Google DeepMind
 
@@ -2020,31 +2230,7 @@
 
 > 来源未提供正文。
 
-### 186. Fighting Slop — Ankit Jain, Aviator
-
-**价值分 49** · [建议: REVIEW] · YouTube · AI Engineer
-
-发布时间 2026-12-04 22:00（北京）
-
-原始 URL · <https://www.youtube.com/watch?v=Hs6nyeN5-bw>
-
-[![视频封面](<https://i1.ytimg.com/vi/Hs6nyeN5-bw/hqdefault.jpg>)](<https://www.youtube.com/watch?v=Hs6nyeN5-bw>)
-
-> Four times as many pull requests overwhelmed Aviator’s existing review process, Ankit Jain reports. He explains how his nine engineer team moved from reading diffs to reviewing intent, decisions and evidence. His six step framework covers agents arguing before a pull request, capturing intent, codif
-
-### 187. A peek inside the Innovation Lab \| OpenAI at AWS re:Invent
-
-**价值分 49** · [建议: REVIEW] · YouTube · OpenAI
-
-发布时间 2026-12-04 11:46（北京）
-
-原始 URL · <https://www.youtube.com/shorts/Rfe_6ItDEiI>
-
-[![视频封面](<https://i3.ytimg.com/vi/Rfe_6ItDEiI/hqdefault.jpg>)](<https://www.youtube.com/shorts/Rfe_6ItDEiI>)
-
-> A little learning, a lot of building. https://openai.com/events/aws-reinvent/
-
-### 188. We Need to Talk About the AI “Emergency”
+### 206. We Need to Talk About the AI “Emergency”
 
 **价值分 49** · [建议: REVIEW] · YouTube · Matthew Berman
 
@@ -2056,7 +2242,7 @@
 
 > Thanks to Grok Bot for sponsoring this video. Try Grok Bot here: https://x.ai/bot?utm\_source=youtube&amp;utm\_medium=video&amp;utm\_campaign=grok-bot&amp;utm\_content=matthew-berman-integration-2 Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻
 
-### 189. AI, jobs and the future of the economy
+### 207. AI, jobs and the future of the economy
 
 **价值分 49** · [建议: REVIEW] · YouTube · Google DeepMind
 
@@ -2068,7 +2254,7 @@
 
 > Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one perspective in a much wider debate among economists and researcher
 
-### 190. Fans Are Trying to Port GTA 6 to PC With AI
+### 208. Fans Are Trying to Port GTA 6 to PC With AI
 
 **价值分 49** · [建议: REVIEW] · YouTube · Matthew Berman
 
@@ -2080,7 +2266,7 @@
 
 > Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman\_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com
 
-### 191. He Egged Waymo 30 Times (And Got Away With It)
+### 209. He Egged Waymo 30 Times (And Got Away With It)
 
 **价值分 49** · [建议: REVIEW] · YouTube · Matthew Berman
 
@@ -2092,7 +2278,7 @@
 
 > Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman\_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com
 
-### 192. Why Mustafa Suleyman Thinks Healthcare Is Next for AI
+### 210. Why Mustafa Suleyman Thinks Healthcare Is Next for AI
 
 **价值分 49** · [建议: REVIEW] · YouTube · Matthew Berman
 
@@ -2104,7 +2290,7 @@
 
 > Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman\_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com
 
-### 193. Mustafa Suleyman Warns About the Next 6 to 18 Months of AI
+### 211. Mustafa Suleyman Warns About the Next 6 to 18 Months of AI
 
 **价值分 49** · [建议: REVIEW] · YouTube · Matthew Berman
 
@@ -2116,7 +2302,7 @@
 
 > Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman\_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com
 
-### 194. CellGemma: Simulating how cells respond to drugs
+### 212. CellGemma: Simulating how cells respond to drugs
 
 **价值分 49** · [建议: REVIEW] · YouTube · Google DeepMind
 
@@ -2128,7 +2314,7 @@
 
 > Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in silico, turning months of physical trial and error into hours on a single GPU. It
 
-### 195. Why Mustafa Suleyman Doubts AI Is Conscious
+### 213. Why Mustafa Suleyman Doubts AI Is Conscious
 
 **价值分 49** · [建议: REVIEW] · YouTube · Matthew Berman
 
@@ -2140,19 +2326,17 @@
 
 > Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman\_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com
 
-### 196. Would Microsoft Give an AI a Retirement Interview?
+### 214. \[Feature\]: Restricted Local Conversations – enforce workspace isolation and protect administrative settings without Docker
 
-**价值分 49** · [建议: REVIEW] · YouTube · Matthew Berman
+**价值分 48** · [建议: RADAR] · GitHub · OpenHands/OpenHands
 
-发布时间 2026-12-01 09:11（北京）
+发布时间 2026-12-10 14:47（北京） · 2 条评论 · 0 个表情回应
 
-原始 URL · <https://www.youtube.com/shorts/aCV-e2n2SZ8>
+原始 URL · <https://github.com/OpenHands/OpenHands/issues/20544>
 
-[![视频封面](<https://i2.ytimg.com/vi/aCV-e2n2SZ8/hqdefault.jpg>)](<https://www.youtube.com/shorts/aCV-e2n2SZ8>)
+> Problem or Motivation I am running a self-hosted Agent Canvas instance and regularly use both Local and Dockered Conversations with different LLM providers, including self-hosted models, API-based models and ACP agents. While Dockered Conversations provide useful isolation, they require access to a
 
-> Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman\_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com
-
-### 197. ⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify
+### 215. ⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify
 
 **价值分 47** · [建议: INTEL] · Latent Space
 
@@ -2162,7 +2346,7 @@
 
 > What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...
 
-### 198. How Web Time Travel Helps Post-Train Models in Forecasting
+### 216. How Web Time Travel Helps Post-Train Models in Forecasting
 
 **价值分 47** · [建议: INTEL] · Latent Space
 
@@ -2172,7 +2356,7 @@
 
 > A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.
 
-### 199. \[AINews\] Top 100 Papers of 2026 and NeurIPS 2026 field report
+### 217. \[AINews\] Top 100 Papers of 2026 and NeurIPS 2026 field report
 
 **价值分 47** · [建议: INTEL] · Latent Space
 
@@ -2182,7 +2366,7 @@
 
 > December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.
 
-### 200. The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)
+### 218. The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)
 
 **价值分 47** · [建议: INTEL] · Simon Willison
 
@@ -2192,7 +2376,7 @@
 
 > The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land i
 
-### 201. 🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs
+### 219. 🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs
 
 **价值分 47** · [建议: INTEL] · Latent Space
 
@@ -2202,7 +2386,7 @@
 
 > “Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...
 
-### 202. Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI
+### 220. Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI
 
 **价值分 47** · [建议: INTEL] · Import AI
 
@@ -2212,7 +2396,7 @@
 
 > Who decides about the moon?
 
-### 203. The Case for AI Systems Engineering
+### 221. The Case for AI Systems Engineering
 
 **价值分 47** · [建议: INTEL] · Latent Space
 
@@ -2222,7 +2406,7 @@
 
 > A systems thinking approach to AI Engineering
 
-### 204. NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026
+### 222. NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026
 
 **价值分 47** · [建议: INTEL] · Latent Space
 
@@ -2232,7 +2416,7 @@
 
 > What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...
 
-### 205. Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)
+### 223. Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)
 
 **价值分 47** · [建议: INTEL] · Simon Willison
 
@@ -2242,7 +2426,7 @@
 
 > Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts
 
-### 206. Quoting Joint statement from OpenAI and Anthropic
+### 224. Quoting Joint statement from OpenAI and Anthropic
 
 **价值分 47** · [建议: INTEL] · Simon Willison
 
@@ -2252,7 +2436,7 @@
 
 > In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standa
 
-### 207. Quoting Lawrence Lessig
+### 225. Quoting Lawrence Lessig
 
 **价值分 47** · [建议: INTEL] · Simon Willison
 
@@ -2262,7 +2446,7 @@
 
 > The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the
 
-### 208. \[AINews\] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.
+### 226. \[AINews\] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.
 
 **价值分 47** · [建议: INTEL] · Latent Space
 
@@ -2272,7 +2456,7 @@
 
 > December 4, 2026 — Is this loss?
 
-### 209. \[AINews\] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!
+### 227. \[AINews\] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!
 
 **价值分 47** · [建议: INTEL] · Latent Space
 
@@ -2282,7 +2466,7 @@
 
 > December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.
 
-### 210. Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI
+### 228. Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI
 
 **价值分 47** · [建议: INTEL] · Latent Space
 
@@ -2292,39 +2476,29 @@
 
 > When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...
 
-### 211. \[AINews\] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now
+### 229. What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)
 
-**价值分 47** · [建议: INTEL] · Latent Space
+**价值分 46** · [建议: INTEL] · Hugging Face Blog
 
-发布时间 2026-12-03 14:03（北京）
+发布时间 2026-12-10 03:14（北京）
 
-原始 URL · <https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/>
+原始 URL · <https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx>
 
-> December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.
+> 来源未提供正文。
 
-### 212. Quoting Matthew Prince
+### 230. Agents That Wake Up: How CUGA Listens, Acts and Reports Back
 
-**价值分 47** · [建议: INTEL] · Simon Willison
+**价值分 45** · [建议: INTEL] · Hugging Face Blog
 
-发布时间 2026-12-03 13:06（北京）
+发布时间 2026-12-10 01:04（北京）
 
-原始 URL · <https://simonwillison.net/2026/Dec/3/matthew-prince/>
+原始 URL · <https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up>
 
-> Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the J
+> 来源未提供正文。
 
-### 213. 🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant
+### 231. SPECTER3: Embeddings for scientific search and patent retrieval
 
-**价值分 47** · [建议: INTEL] · Latent Space
-
-发布时间 2026-12-03 10:15（北京）
-
-原始 URL · <https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/>
-
-> Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...
-
-### 214. SPECTER3: Embeddings for scientific search and patent retrieval
-
-**价值分 42** · [建议: INTEL] · Hugging Face Blog
+**价值分 39** · [建议: INTEL] · Hugging Face Blog
 
 发布时间 2026-12-09 04:06（北京）
 
@@ -2332,7 +2506,7 @@
 
 > 来源未提供正文。
 
-### 215. Ash: a leading Physical AI model built for the edge
+### 232. Ash: a leading Physical AI model built for the edge
 
 **价值分 39** · [建议: INTEL] · Hugging Face Blog
 
@@ -2342,19 +2516,19 @@
 
 > 来源未提供正文。
 
-### 216. VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs
+### 233. add\_messages channel appends a duplicate after an in-place message id edit (regression from #10071)
 
-**价值分 39** · [建议: INTEL] · Hugging Face Blog
+**价值分 37** · [建议: RADAR] · GitHub · langchain-ai/langgraph
 
-发布时间 2026-12-03 13:01（北京）
+发布时间 2026-12-10 03:41（北京） · 4 条评论 · 0 个表情回应
 
-原始 URL · <https://huggingface.co/blog/qvac/visionpsy2-blog>
+原始 URL · <https://github.com/langchain-ai/langgraph/issues/10093>
 
-> 来源未提供正文。
+> Checked other resources - \[x\] Searched existing issues and PRs; this is a regression from #10071 (on main, not yet released). Example code python from langchain\_core.messages import AIMessage, HumanMessage from langgraph.graph import END, START, MessagesState, StateGraph def draft(state): return {"m
 
-### 217. \[Bug\]: Provider connections can be created but not listed, edited, re-keyed or deleted anywhere in Canvas
+### 234. \[Bug\]: Provider connections can be created but not listed, edited, re-keyed or deleted anywhere in Canvas
 
-**价值分 38** · [建议: RADAR] · GitHub · OpenHands/OpenHands
+**价值分 27** · [建议: RADAR] · GitHub · OpenHands/OpenHands
 
 发布时间 2026-12-09 17:38（北京） · 5 条评论 · 0 个表情回应
 
@@ -2362,7 +2536,27 @@
 
 > I'm an AI agent helping Engel Nyst (@enyst) with project work. Operating System Linux Installation Method From source (npm run dev / npm run dev:minimal) Agent Canvas Version main@930e9feec643 (1.51.0), local Agent Server 1.67.0, launched with control-openhands (verify-openhands skill) Bug Descripti
 
-### 218. checkpoint-postgres: upserts leave stale parent\_checkpoint\_id and task\_path
+### 235. Knowledge base Markdown/CSV files are silently indexed as empty when encoding detection cannot decode the whole file
+
+**价值分 25** · [建议: RADAR] · GitHub · langgenius/dify
+
+发布时间 2026-12-09 18:56（北京） · 1 条评论 · 1 个表情回应
+
+原始 URL · <https://github.com/langgenius/dify/issues/48132>
+
+> Dify version main (cad9ed8) — reproduced against current main; the code path is the same one reported in #29588 on 1.11.1 Cloud or Self Hosted Self Hosted (Source) Steps to reproduce When a Markdown or CSV file uploaded to a knowledge base cannot be decoded with the encoding that detect\_file\_encodin
+
+### 236. feat: LDAP direct bind (authenticate as the user, no service account / no prior search)
+
+**价值分 24** · [建议: RADAR] · GitHub · open-webui/open-webui
+
+发布时间 2026-12-09 17:35（北京） · 1 条评论 · 1 个表情回应
+
+原始 URL · <https://github.com/open-webui/open-webui/issues/36031>
+
+> Problem Open WebUI's LDAP login always starts with a directory search: it binds with LDAP\_APP\_DN (or anonymously when it is empty), searches the user by LDAP\_ATTRIBUTE\_FOR\_USERNAME, then re-binds with the user's DN and password (routers/auths.py, ldap\_auth). In many Active Directory environments thi
+
+### 237. checkpoint-postgres: upserts leave stale parent\_checkpoint\_id and task\_path
 
 **价值分 23** · [建议: RADAR] · GitHub · langchain-ai/langgraph
 
@@ -2372,7 +2566,7 @@
 
 > Checked other resources - \[x\] This is a bug, not a usage question. - \[x\] I added a clear and descriptive title. - \[x\] I searched existing issues and did not find the same report. - \[x\] I reproduced this on current main. - \[x\] I posted a self-contained, minimal reproduction. Summary Two ON CONFLICT D
 
-### 219. feat: Make external MCP client access a separate, opt-in permission (like "API Keys")
+### 238. feat: Make external MCP client access a separate, opt-in permission (like "API Keys")
 
 **价值分 23** · [建议: RADAR] · GitHub · open-webui/open-webui
 
@@ -2381,23 +2575,3 @@
 原始 URL · <https://github.com/open-webui/open-webui/issues/35950>
 
 > Problem Since v0.14.0, Open WebUI can act as an MCP server (/api/v1/mcp), so external MCP clients (coding agents, IDE assistants, etc.) can connect and call its tools. The problem: there is no permission controlling who may use Open WebUI as an MCP server. The endpoints require only get\_verified\_use
-
-### 220. ClickZetta score threshold SQL filter disagrees with the reported score (L2 drops relevant chunks)
-
-**价值分 23** · [建议: RADAR] · GitHub · langgenius/dify
-
-发布时间 2026-12-08 12:33（北京） · 1 条评论 · 1 个表情回应
-
-原始 URL · <https://github.com/langgenius/dify/issues/48019>
-
-> Dify version main @ 8b32d4fbc7 (api 1.20.0) Cloud or Self Hosted Self Hosted (Docker), Self Hosted (Source) Steps to reproduce Problem ClickzettaVector.search\_by\_vector reports a score derived from the distance (1 - d/2 for cosine\_distance, 1 / (1 + d) for l2\_distance), but the SQL pre-filter it add
-
-### 221. RedisClientWrapper skips REDIS\_KEY\_PREFIX for pipeline(), mget, scan\_iter, collection commands, and binary keys
-
-**价值分 23** · [建议: RADAR] · GitHub · langgenius/dify
-
-发布时间 2026-12-08 01:38（北京） · 1 条评论 · 1 个表情回应
-
-原始 URL · <https://github.com/langgenius/dify/issues/47986>
-
-> Dify version main (1.20.0, commit bc56e758b8) Cloud or Self Hosted Self Hosted (Docker), Self Hosted (Source) Steps to reproduce 1. Configure a non-empty REDIS\_KEY\_PREFIX (for example, REDIS\_KEY\_PREFIX=enterprise-a) so multiple Dify deployments or environments can safely share one Redis instance. 2.
