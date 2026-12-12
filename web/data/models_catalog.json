@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:37:17.942213+00:00",
+  "updated_at": "2026-12-12T14:15:15.336488+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -83,11 +83,11 @@
       "vendor": "DeepSeek",
       "created_at": "2026-10-17T08:27:04+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.045,
-      "output_per_m": 0.25,
+      "input_per_m": 0.15,
+      "output_per_m": 0.6,
       "is_free": false,
-      "cache_read_per_m": 0.0025,
-      "max_completion_tokens": 943718,
+      "cache_read_per_m": 0.003,
+      "max_completion_tokens": 393216,
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model..."
@@ -98,11 +98,11 @@
       "vendor": "DeepSeek",
       "created_at": "2026-09-10T06:21:25+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.12,
+      "input_per_m": 0.05,
       "output_per_m": 0.48,
       "is_free": false,
-      "cache_read_per_m": 0.0024,
-      "max_completion_tokens": 393216,
+      "cache_read_per_m": 0.018,
+      "max_completion_tokens": 943718,
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on..."
@@ -498,6 +498,21 @@
       "description": "NVIDIA Nemotron™ 3 Nano Omni is a 30B-A3B open multimodal model designed to function as a perception and context sub-agent in enterprise agent systems. It accepts text, image, video, and..."
     },
     {
+      "id": "openai/gpt-6.3-astra",
+      "name": "OpenAI: GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "created_at": "2026-12-11T13:42:30+00:00",
+      "context_length": 1050000,
+      "input_per_m": 8.0,
+      "output_per_m": 40.0,
+      "is_free": false,
+      "cache_read_per_m": 0.4,
+      "max_completion_tokens": 128000,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,..."
+    },
+    {
       "id": "openai/gpt-6.2-astra-pro",
       "name": "OpenAI: GPT-6.2 Astra Pro",
       "vendor": "OpenAI",
@@ -556,21 +571,6 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suited..."
-    },
-    {
-      "id": "openai/gpt-5.6-cyber",
-      "name": "OpenAI: GPT-5.6 Cyber",
-      "vendor": "OpenAI",
-      "created_at": "2026-10-29T15:20:56+00:00",
-      "context_length": 400000,
-      "input_per_m": 12.5,
-      "output_per_m": 75.0,
-      "is_free": false,
-      "cache_read_per_m": 1.25,
-      "max_completion_tokens": 128000,
-      "supports_tools": true,
-      "expiration_date": null,
-      "description": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It accepts text and image input, produces text, supports reasoning, and..."
     },
     {
       "id": "qwen/qwen4-35b-a3b",

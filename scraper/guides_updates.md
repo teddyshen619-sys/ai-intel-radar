@@ -1,6 +1,6 @@
 # 教程更新线索
 
-采集时间 2026-12-11 14:37 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-12-12 14:15 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
 
@@ -14,7 +14,6 @@
 - [YouTube is making AI-generated music ineligible for payouts and adding voice likeness detection](<https://9to5google.com/2026/12/10/youtube-demonitizing-ai-generated-music/>) · 9to5Google · 2026-12-10 · 命中 subscription
 - [Playground is expanding to more countries and languages around the world.](<https://blog.google/innovation-and-ai/technology/ai/playground-expansion/>) · Google AI Blog · 2026-12-10 · 命中 countries
 - [Build decision workflows with Decisions API](<https://www.youtube.com/watch?v=8Goad9DKtM0>) · YouTube · OpenAI · 2026-12-09 · 命中 billing
-- [baton](<https://www.producthunt.com/products/baton-10>) · Product Hunt · 2026-12-09 · 命中 subscription
 
 编辑核查 · 核对服务地区、付款入口及续费条件；涉及账户的反馈先找厂商依据。
 
@@ -30,9 +29,11 @@
 
 **[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功
 
-- [openai/codex · 0.177.1](<https://github.com/openai/codex/releases/tag/rust-v0.177.1>) · 订阅更新时间 2026-12-11 05:55 UTC。Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1
-- [openai/codex · 0.176.1](<https://github.com/openai/codex/releases/tag/rust-v0.176.1>) · 订阅更新时间 2026-12-11 04:48 UTC。Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1
+- [openai/codex · 0.177.3](<https://github.com/openai/codex/releases/tag/rust-v0.177.3>) · 订阅更新时间 2026-12-11 23:28 UTC。New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( #67276 ) Bug Fixes Hide unsupported…
+- [openai/codex · rust-v0.177.2](<https://github.com/openai/codex/releases/tag/rust-v0.177.2>) · 订阅更新时间 2026-12-11 19:32 UTC。Release 0.177.2
 
+- [\[Bug\]: Context condensation fails when multiple LLM profiles are available to an agent – condenser receives an invalid model=router configuration](<https://github.com/OpenHands/OpenHands/issues/20618>) · GitHub · OpenHands/OpenHands · 2026-12-11 · 命中 Installation
+- [I have a bit better understanding now of one of the anti-AI stances](<https://x.com/ID_AA_Carmack/status/2131396859348337018>) · X · @ID_AA_Carmack · 2026-12-11 · 命中 authors
 - [Claude tried to hide its thinking in a made-up language. A linguist decodes it](<https://x.com/echinaceous/status/2130878499208724658>) · X · @echinaceous · 2026-12-11 · 命中 author
 - [AFK Engineering (Part 2): Gemini Managed Agents — Philipp Schmid, Google DeepMind](<https://www.youtube.com/watch?v=8y9S9nh60zQ>) · YouTube · AI Engineer · 2026-12-09 · 命中 OAuth
 
@@ -44,13 +45,13 @@
 
 **[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功
 
-- [openai/codex · 0.177.1](<https://github.com/openai/codex/releases/tag/rust-v0.177.1>) · 订阅更新时间 2026-12-11 05:55 UTC。Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1
-- [openai/codex · 0.176.1](<https://github.com/openai/codex/releases/tag/rust-v0.176.1>) · 订阅更新时间 2026-12-11 04:48 UTC。Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1
+- [openai/codex · 0.177.3](<https://github.com/openai/codex/releases/tag/rust-v0.177.3>) · 订阅更新时间 2026-12-11 23:28 UTC。New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( #67276 ) Bug Fixes Hide unsupported…
+- [openai/codex · rust-v0.177.2](<https://github.com/openai/codex/releases/tag/rust-v0.177.2>) · 订阅更新时间 2026-12-11 19:32 UTC。Release 0.177.2
 
 **[anthropics/claude-code 官方发布](https://github.com/anthropics/claude-code/releases.atom)** · 成功
 
+- [anthropics/claude-code · v2.1.346](<https://github.com/anthropics/claude-code/releases/tag/v2.1.346>) · 订阅更新时间 2026-12-11 19:54 UTC。What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude…
 - [anthropics/claude-code · v2.1.345](<https://github.com/anthropics/claude-code/releases/tag/v2.1.345>) · 订阅更新时间 2026-12-10 22:04 UTC。What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text…
-- [anthropics/claude-code · v2.1.341](<https://github.com/anthropics/claude-code/releases/tag/v2.1.341>) · 订阅更新时间 2026-12-09 20:25 UTC。What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in…
 
 **[cline/cline 官方发布](https://github.com/cline/cline/releases.atom)** · 成功 · 无符合条件的条目
 
@@ -60,10 +61,10 @@
 - [OpenHands/OpenHands · v1.53.0](<https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0>) · 订阅更新时间 2026-12-11 02:33 UTC。1.53.0 (2026-12-11) What's Changed Features feat(automations): Edit and delete custom event sources in Automate by @DevinVinson in #20455 Bug Fixes fix(digitalocean): keep sign-in…
 - [OpenHands/OpenHands · v1.52.0](<https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0>) · 订阅更新时间 2026-12-10 16:09 UTC。1.52.0 (2026-12-10) What's Changed Features feat(conversation): filter, group and attribute the conversations shared with a team org (OHE-4254) by @hieptl in #20316 feat(sidebar):…
 
-- [Accurate, robust transcription for real-world audio](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/>) · Google Gemini · 2026-12-10 · 命中 batch
-- [TouchBar Layers](<https://www.producthunt.com/products/touchbar-layers>) · Product Hunt · 2026-12-10 · 命中 Codex
-- [Build decision workflows with Decisions API](<https://www.youtube.com/watch?v=8Goad9DKtM0>) · YouTube · OpenAI · 2026-12-09 · 命中 workflows
-- [AFK Engineering (Part 3): Gemini Audio &amp; Live API — Thor Schaeff, Google DeepMind](<https://www.youtube.com/watch?v=G1vNAkHrKIQ>) · YouTube · AI Engineer · 2026-12-09 · 命中 sandbox
-- [Who can build for the web? Netlify’s Matt Biilmann on Codex](<https://www.youtube.com/shorts/Inf8K0wTALQ>) · YouTube · OpenAI · 2026-12-09 · 命中 Codex
+- [Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory](<https://www.youtube.com/watch?v=PEkRWqhBbl4>) · YouTube · AI Engineer · 2026-12-12 · 命中 sandbox
+- [\[AINews\] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode](<https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/>) · Latent Space · 2026-12-12 · 命中 Codex
+- [Audio and Video Understanding in GPT-6.3 Astra](<https://www.youtube.com/watch?v=DGDYHz6j2-8>) · YouTube · OpenAI · 2026-12-11 · 命中 Codex
+- [Human Input form read failure can overwrite an already completed workflow outcome](<https://github.com/langgenius/dify/issues/48383>) · GitHub · langgenius/dify · 2026-12-11 · 命中 workflow
+- [Workflow Agent V2 can keep running after its owning debug stream closes](<https://github.com/langgenius/dify/issues/48378>) · GitHub · langgenius/dify · 2026-12-11 · 命中 Workflow
 
 编辑核查 · 核对沙盒、审批、审查及自动执行示例；区分各工具的适用条件与行为差异。
