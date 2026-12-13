@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:15:15.336488+00:00",
+  "updated_at": "2026-12-13T14:16:43.627063+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -98,11 +98,11 @@
       "vendor": "DeepSeek",
       "created_at": "2026-09-10T06:21:25+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.05,
-      "output_per_m": 0.48,
+      "input_per_m": 0.14,
+      "output_per_m": 0.42,
       "is_free": false,
-      "cache_read_per_m": 0.018,
-      "max_completion_tokens": 943718,
+      "cache_read_per_m": 0.0042,
+      "max_completion_tokens": 393216,
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on..."
