@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T17:33:00+08:00",
+  "updated_at": "2026-12-15T00:05:14+08:00",
   "items": [
     {
       "id": "ai-20261214-01",
@@ -41,48 +41,65 @@
       ]
     },
     {
-      "id": "ai-20261214-03",
-      "date": "2026-12-10",
-      "channel": "RADAR",
-      "type": "DEAL",
+      "id": "ai-20261214-09",
+      "date": "2026-12-14",
+      "channel": "INTEL",
+      "type": "MODEL",
       "status": "URGENT",
-      "vendor": "Cloudflare",
-      "priority": 94,
-      "impact": "构建 AI 编码沙盒、在线建站平台与多租户代码托管架构的全体开发者",
-      "title": "Cloudflare 面向 Agent 时代打造的无服务器 Git 托管服务 Artifacts 正式开放免费公测：免费层支持 1,000 个代码库与毫秒级直读",
-      "value_tag": "免费 1000 个 Git 库 · 零闲置费",
-      "tldr": "三个月内规模暴增 5 倍突破 4,000 万个仓库后，Cloudflare 宣布专为编码 Agent 与动态生成平台设计的 Git 基础设施 Artifacts 正式全面商用并免费开放：Workers 免费用户可享每日 1,000 次操作、100MB 存储与最多 1,000 个隔离代码库。",
+      "vendor": "DeepSeek",
+      "priority": 96,
+      "impact": "Claude Code / Codex 终端代理用户、桌面 GUI 自动化团队与开源模型私有化部署者",
+      "title": "DeepSeek 今晚正式开源 DeepSeek-V4.1-Flash-1214（MIT 协议）：Terminal-Bench 飙升近 22 分，SWE-sweep 反超 Claude Opus 5.5",
+      "value_tag": "MIT 开源 · 代理实测跃升 22 分",
+      "tldr": "DeepSeek 今晚在网页、App、API 与 Hugging Face 同步上线并开源（MIT 协议）新一代高自主性模型 DeepSeek-V4.1-Flash-1214：借助并行工具调用大幅缩短任务耗时，在 Claude Code 评测框架下将 Terminal-Bench 4.1 由 39.2% 拉升至 61.1%，并在 SWE-sweep 与桌面操作基准上越级击败多款大参数闭源模型。",
       "details": [
-        "Workers 免费层额度与付费阶梯：即日起所有 Cloudflare 免费账户均可直接开通 Artifacts，免费包含每日 1,000 次操作、100 MB 总存储（单库上限 32 MB）及最多 1,000 个代码仓库；Workers Paid 计划起步含每月 10,000 次操作（超额 $0.15/千次）、1 GB 存储（超额 $0.50/GB·月）与 100,000 个仓库（超额 $0.01/库）。",
-        "单库单 Durable Object + SQLite 流式架构：针对线上日均新建 50~75 万个短生命周期微型库（中位仅 120 KB、日均 Fork 超 6 万次）的 AI 负载特征，每个仓库独占一个内嵌 SQLite 的单线程 Durable Object（闲置零计算成本、天然串行防并发冲突、支持锁死欧盟或美区数据驻留），并由纯 TypeScript 重写的流式引擎 gitty-js 在 128 MB 内存红线内驱动，免启动容器的 Workers 绑定直读（readFile/readTree）延迟中位数仅 42 ms。",
-        "单库短效令牌隔离与无历史浅克隆：内置每月签发数亿枚的“单仓库作用域短效令牌”，彻底杜绝 Agent 沙盒失陷后横向越权篡改其他项目；本次公测同步新增全生命周期本地开发模拟，以及仅提取单次提交目录树、剥离冗余历史包袱的 shallow-fork 接口。"
+        "Claude Code 实测代理指标全面暴涨：官方使用 Claude Code 编排框架实测显示，V4.1-Flash-1214 在 Terminal-Bench 4.1 上由 1017 版的 39.2% 跃升至 61.1%（超越 MiniMax-M4 的 56.6%，逼平 GPT-6.2 Sol 的 61.5%）；科研终端基准 Terminal-Bench Science 0.1 翻逾四倍（11.3% 升至 46.5%）；SWE-sweep 达 13.1%（直接反超 Claude Opus 5.5 的 10.1% 与 GPT-6.2 Sol 的 11.6%）；OSWorld V2.1 断网 82 题桌面 GUI 操控达 83.3%（+8.4 分），清华研究级数学基准亦由 42.7% 升至 65.7%。",
+        "并行工具调用压降挂钟耗时与 1~100 级推理粒度：新版在保持总输出 Token 长度与 1017 版基本持平的前提下，通过原生高频并行工具调用显著削减多轮往返等待时间；支持 1M 上下文（推荐 max_tokens >= 256K）、图文交错输入、会话中途系统指令注入以及 1 至 100 连续整数档位的 reasoning_effort 推理力度控制。",
+        "MIT 宽松开源与三协议转换库 deepseek-recipe：完整模型权重以 MIT 许可证开源，官方同步推出带 Python 绑定的 Rust 协议转换工具库 deepseek-recipe，可将 Anthropic Messages、OpenAI Chat Completions 与 OpenAI Responses 三套主流 API 请求无缝转译为 V4/V4.1 原生对话与思维链格式。",
+        "线上无缝切换与 API 价格：官方 Web、App 及默认 API 标识无需改代码即已热升级；OpenRouter 现已同步上架独立快照路由 deepseek/deepseek-v4.1-flash-1214，百万 Token 定价为输入 $0.15、缓存读取 $0.003、输出 $0.60（1M 上下文 / 393K 最大输出）。"
       ],
-      "action_snippet": "POST /client/v4/accounts/$ACCOUNT_ID/artifacts/namespaces/$NAMESPACE/repos/$REPO/shallow-fork",
-      "source_platform": "Cloudflare Official Blog",
-      "source_url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-      "metric_badge": "免费 1,000 仓库 · P50 读取 42ms"
+      "action_snippet": "deepseek/deepseek-v4.1-flash-1214",
+      "source_platform": "Hugging Face (deepseek-ai)",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "metric_badge": "MIT 开源 · Terminal-Bench 61.1%",
+      "story": [
+        {
+          "heading": "把轻量 Flash 塞进 Claude Code 练成“并行特种兵”：不靠堆输出长度赢下实战耗时",
+          "paragraphs": [
+            "就在昨天刚刚开源底层生产推理框架 DeepInfer 后，DeepSeek 于北京时间 12 月 14 日晚 21 时再度甩出王炸——正式上线并以 MIT 协议全面开源 DeepSeek-V4.1-Flash-1214。与许多只晒静态问答分数的模型卡不同，DeepSeek 这次直接在技术报告里亮出了开发者最关心的真刀真枪考场：所有编码代理基准一律直接放在 Anthropic 的 Claude Code Harness 中实测跑分。",
+            "成绩单的跨度极具冲击力。相比两个月前的 1017 版本，同属轻量高吞吐定位的 V4.1-Flash-1214 在 Terminal-Bench 4.1 终端实战中狂涨 21.9 个百分点冲上 61.1%，不仅甩开了万亿级参数规模的 MiniMax-M4（56.6%），更在 SWE-sweep 批量仓库级修复测试中拿下了 13.1% 的高分，越级反超闭源旗舰 Claude Opus 5.5（10.1%）与 GPT-6.2 Sol（11.6%）。更关键的是，它并没有走“靠几十万字冗长自言自语刷分”的老路——总输出 Token 量与旧版几乎持平，而是靠大幅强化的并行工具调用一次性并发拉取多路环境信息，将 DeepSWE v1.1 与长程终端任务的真实等待时间推进到了全新的帕累托前沿。"
+          ]
+        },
+        {
+          "heading": "桌面 GUI 操控冲上 83.3%，再用一套 Rust 转换库通吃三大闭源阵营生态",
+          "paragraphs": [
+            "除了终端敲命令，1214 版本在多模态桌面操控（Computer Use）上的进化同样凶猛。在严格切断公网防作弊的 OSWorld V2.1 官方离线子集（82 项真实操作系统图形界面任务）上，其准确率从 74.9% 跃升至 83.3%，一举压过 GPT-6.2 Sol（75.5%）与 Kimi K3.1 Pro（79.6%），仅次于身价高出数十倍的 Claude Opus 5.5（87.2%）。这意味着企业完全可以用输入 $0.15/M、缓存仅 $0.003/M 的白菜价跑起高可靠性的视觉桌面 RPA 与自主排障流水线。",
+            "工程配套上，DeepSeek 显然深谙“得生态入口者得开发者”的道理：新模型不仅原生兼容会话中途插入系统提示词（避免长对话重置前缀缓存）和 1~100 精细整数推理档位，官方还随库开源了 Rust 编写的协议层组件 deepseek-recipe——无论是基于 Anthropic Messages 协议的 Claude Code、走 OpenAI Responses 协议的新版 Codex，还是传统 Chat Completions 应用，都能零损直连这套 MIT 开源权重。"
+          ]
+        }
+      ]
     },
     {
-      "id": "ai-20261214-08",
+      "id": "ai-20261214-10",
       "date": "2026-12-14",
       "channel": "RADAR",
       "type": "DEAL",
       "status": "URGENT",
-      "vendor": "OpenRouter / DeepSeek / Dify",
-      "priority": 86,
-      "impact": "锁死 DeepSeek 快照号的 OpenRouter API 用户与准备升级 Dify v1.21.0 的自托管运维团队",
-      "title": "算力与编排周初速报：OpenRouter 上 DeepSeek V4.1 Flash 标准版降价 64% 至 $0.05/M（1017 快照翻倍反挂），Dify v1.21.0 原生内置 MCP 服务端",
-      "value_tag": "换别名立省 6 倍 · Dify 破坏性升级预警",
-      "tldr": "OpenRouter 今日出现显著同系价格倒挂：deepseek-v4.1-flash 标准版输入大降 64.29% 至 $0.05/M，而 1017 快照版输入/输出/缓存全线暴涨 100% 至 $0.30/$1.20/M；同期开源工作流引擎 Dify 发布 v1.21.0，开箱即支持将工作区暴露为 Claude Code / Codex 可直连的 MCP 服务端并收紧控制面鉴权。",
+      "vendor": "OpenRouter / Z.ai / DeepSeek",
+      "priority": 92,
+      "impact": "高频调用百万上下文免费模型与 DeepSeek 系列路由的 OpenRouter 开发者",
+      "title": "OpenRouter 晚间算力福利双响：智谱 GLM-5.3（1M 上下文 / 943K 输出）免费开放，DeepSeek V4.1 Flash 旧快照应声暴降 91% 至 $0.026/M",
+      "value_tag": "GLM-5.3 免费 · 1017 版跌破 3 美分",
+      "tldr": "今晚 OpenRouter 面板迎来两项重磅利好：一是新上架原生支持 1M 上下文与 943K 超长输出的免费模型 z-ai/glm-5.3:free；二是受 V4.1-Flash-1214 新版发布联动，下午刚涨至 $0.30/M 的 deepseek-v4.1-flash-1017 今晚全线跳水，输入狂降 91.33% 至 $0.026/M、缓存低至 $0.0013/M。",
       "details": [
-        "DeepSeek 同款模型价格倒挂 6 倍：OpenRouter 最新面板显示，不带日期后缀的 deepseek/deepseek-v4.1-flash 输入价由 $0.14/M 直降 64.29% 至 $0.05/M（输出 $0.48/M，缓存读取上调至 $0.018/M）；反观锁死日期的 deepseek-v4.1-flash-1017 输入、输出与缓存同步翻倍（+100%）至 $0.30/M、$1.20/M 与 $0.006/M（V4 Pro 现为 $0.55/$2.00），代码中写死 -1017 后缀的非重度缓存任务切回标准别名即可立省 83% 输入成本。",
-        "Dify v1.21.0 开箱直连个人编码 Agent（同周 Antigravity v2.39.0 开放会话分叉与自带 Gemini Key）：Dify 1.21.0 原生内置 MCP Server，允许 Claude Code、Codex 等客户端零胶水代码直连工作区触发慢速工作流、后台轮询取消及收发本地文件，并新增外部 A2A Agent 编排（BYOA）与单工具调用次数限额。",
-        "Dify 自托管升级必看三项破坏性变更：升级 1.21.0 前必须在 agent_backend 与 api/worker 双端显式配置一致的非空 DIFY_AGENT_API_TOKEN 与 AGENT_BACKEND_API_TOKEN（受保护 /runs* 路由现改为缺省直接拒绝返回 HTTP 503，不再默认放行，#48005）；MySQL 库强制改为 READ COMMITTED 隔离级别（须确保 binlog_format 为 ROW 或 MIXED）；旧命令 flask export-app-messages 已被移除并替换为 CSV 格式的 flask export-app-logs。"
+        "智谱 GLM-5.3 满血百万上下文免费用：OpenRouter 今晚新增免费端点 z-ai/glm-5.3:free（输入与输出均为 $0/M），提供高达 1,048,576（1M）上下文窗口与惊人的 943,718 最大单次输出上限，与 meta/muse-ember-1.1:free、nvidia/nemotron-3-ultra-550b-a55b:free 共同构成零成本百万上下文主力梯队。",
+        "DeepSeek-V4.1-Flash-1017 夜间反转暴降九成：随着 1214 新版以 $0.15/$0.60 上架，今日下午一度翻倍至 $0.30/$1.20 的旧快照 deepseek/deepseek-v4.1-flash-1017 今晚出现清仓式大降——输入单价直降 91.33% 至 $0.026/M，输出单价降 78.33% 至 $0.26/M，缓存读取降 78.33% 至 $0.0013/M，反超不带后缀的标准版（$0.05/$0.48、缓存 $0.018/M）重回全系最低价。",
+        "晚间最新三级分流省钱建议：复杂多工具 Agent 与 GUI 操控直选新上架的 deepseek-v4.1-flash-1214（$0.15/$0.60、缓存 $0.003/M）；海量长文档批处理与高频缓存问答优选暴降后的 -1017（$0.026/M 输入、$0.0013/M 缓存）；个人零成本开发与长文本生成可直接挂载 z-ai/glm-5.3:free。"
       ],
-      "action_snippet": "deepseek/deepseek-v4.1-flash",
-      "source_platform": "GitHub (langgenius/dify) / OpenRouter",
-      "source_url": "https://github.com/langgenius/dify/releases/tag/1.21.0",
-      "metric_badge": "V4.1 Flash $0.05/M · Dify 1.21.0"
+      "action_snippet": "z-ai/glm-5.3:free",
+      "source_platform": "OpenRouter Models Catalog",
+      "source_url": "https://openrouter.ai/models?q=z-ai%2Fglm-5.3%3Afree",
+      "metric_badge": "GLM-5.3 1M 免费 · 1017 降至 $0.026"
     },
     {
       "id": "ai-20261122-01",
@@ -1603,6 +1620,28 @@
       "action_snippet": "",
       "source_platform": "OpenAI News",
       "source_url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers"
+    },
+    {
+      "id": "ai-20261214-03",
+      "date": "2026-12-10",
+      "channel": "RADAR",
+      "type": "DEAL",
+      "status": "ACTIVE",
+      "vendor": "Cloudflare",
+      "priority": 94,
+      "impact": "构建 AI 编码沙盒、在线建站平台与多租户代码托管架构的全体开发者",
+      "title": "Cloudflare 面向 Agent 时代打造的无服务器 Git 托管服务 Artifacts 正式开放免费公测：免费层支持 1,000 个代码库与毫秒级直读",
+      "value_tag": "免费 1000 个 Git 库 · 零闲置费",
+      "tldr": "三个月内规模暴增 5 倍突破 4,000 万个仓库后，Cloudflare 宣布专为编码 Agent 与动态生成平台设计的 Git 基础设施 Artifacts 正式全面商用并免费开放：Workers 免费用户可享每日 1,000 次操作、100MB 存储与最多 1,000 个隔离代码库。",
+      "details": [
+        "Workers 免费层额度与付费阶梯：即日起所有 Cloudflare 免费账户均可直接开通 Artifacts，免费包含每日 1,000 次操作、100 MB 总存储（单库上限 32 MB）及最多 1,000 个代码仓库；Workers Paid 计划起步含每月 10,000 次操作（超额 $0.15/千次）、1 GB 存储（超额 $0.50/GB·月）与 100,000 个仓库（超额 $0.01/库）。",
+        "单库单 Durable Object + SQLite 流式架构：针对线上日均新建 50~75 万个短生命周期微型库（中位仅 120 KB、日均 Fork 超 6 万次）的 AI 负载特征，每个仓库独占一个内嵌 SQLite 的单线程 Durable Object（闲置零计算成本、天然串行防并发冲突、支持锁死欧盟或美区数据驻留），并由纯 TypeScript 重写的流式引擎 gitty-js 在 128 MB 内存红线内驱动，免启动容器的 Workers 绑定直读（readFile/readTree）延迟中位数仅 42 ms。",
+        "单库短效令牌隔离与无历史浅克隆：内置每月签发数亿枚的“单仓库作用域短效令牌”，彻底杜绝 Agent 沙盒失陷后横向越权篡改其他项目；本次公测同步新增全生命周期本地开发模拟，以及仅提取单次提交目录树、剥离冗余历史包袱的 shallow-fork 接口。"
+      ],
+      "action_snippet": "POST /client/v4/accounts/$ACCOUNT_ID/artifacts/namespaces/$NAMESPACE/repos/$REPO/shallow-fork",
+      "source_platform": "Cloudflare Official Blog",
+      "source_url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "metric_badge": "免费 1,000 仓库 · P50 读取 42ms"
     },
     {
       "id": "ai-20261210-10",
@@ -3800,6 +3839,28 @@
       "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328"
     },
     {
+      "id": "ai-20261214-11",
+      "date": "2026-12-14",
+      "channel": "INTEL",
+      "type": "POLICY",
+      "status": "ACTIVE",
+      "vendor": "Meta",
+      "priority": 89,
+      "impact": "基于 WhatsApp 构建 AI 助手的出海团队、数字出版商与大模型版权合规法务",
+      "title": "Meta 双线震动业界：今日起正式在 WhatsApp 全球封杀第三方通用 AI 助手为自家 Muse 清场，法庭文件曝光其曾策划切脊扫描 2,000 万本纸质书",
+      "value_tag": "WhatsApp 封杀外部助手 · 切书训练解密",
+      "tldr": "12 月 14 日 Meta 正式在美印等全球主要市场启动 WhatsApp Business API 禁令，全面清退 Instinct、Twin 等第三方通用 AI 助手以独占推广原生 Muse（仅欧洲、巴西、土耳其因反垄断豁免）；同晚解封的版权诉讼法庭文件揭露，Meta 曾推进代号 Project Vellum 的计划，拟大举采购并裁切销毁多达 2,000 万册实体书做工业级 OCR 扫描训练。",
+      "details": [
+        "WhatsApp 外部通用 AI 助手禁令今日落地：Meta 明确执行“禁止通用型 AI 个人助手接入 WhatsApp Business API”条款，迫使 Instinct、Twin 等热门第三方 Agent 在美国、印度等核心市场紧急将用户迁往独立 App、RCS、Telegram 与 Signal；仅欧洲、巴西与土耳其三地因当地竞争监管机构介入调查而暂时保留第三方接入权限。",
+        "法庭解封文件曝光 Project Vellum 工业切书行动：在出版商起诉 Meta 侵权案最新公开的内部备忘录中，Meta 为绕过高昂版权授权费训练 Muse 模型系，设立了目标高达 2,000 万册实体书（重点搜刮理工科 STEM 教材）的采购扫描工程——由外包商海量买进纸质书、直接切掉书脊送入高速工业扫描仪做 OCR 识别，一度导致全球高速文档扫描仪供应紧缺。",
+        "钻 Bartz 诉 Anthropic 案判例空子的合规算计：内部记录显示，Meta 之所以转向“买真书、切脊毁书扫描”，正是为了贴合此前 Bartz v. Anthropic 判例划出的法律红线——法院倾向认定直接下载盗版影子图书馆属非法侵权，但购入合法实体印刷本后再自行数字化可主张“合理使用（Fair Use）”抗辩。"
+      ],
+      "action_snippet": "",
+      "source_platform": "The Verge / Politico",
+      "source_url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "metric_badge": "WhatsApp 禁外部 Agent · 拟扫 2000 万本书"
+    },
+    {
       "id": "ai-20261214-06",
       "date": "2026-12-10",
       "channel": "INTEL",
@@ -4619,6 +4680,28 @@
       "source_url": "https://simonwillison.net/2026/Nov/18/llm-gemini/"
     },
     {
+      "id": "ai-20261214-12",
+      "date": "2026-12-11",
+      "channel": "RADAR",
+      "type": "HACK",
+      "status": "ACTIVE",
+      "vendor": "Mozilla / OpenAI",
+      "priority": 87,
+      "impact": "浏览器与底层系统软件安全团队及搭建自动化漏洞挖掘流水线的工程师",
+      "title": "Mozilla 复盘用 GPT-6 Cyber 三周挖出 146 个 Firefox 真实漏洞（含 17 个高危）：单虚拟机沙盒隔离 + 双 Agent 交叉验真杜绝幻觉误报",
+      "value_tag": "3 周挖 146 洞 · 双代理零幻觉架构",
+      "tldr": "Mozilla 披露利用 OpenAI 网安专用模型 GPT-6 Cyber 结合 Codex SDK 审计 Firefox 源码的工程实践：约三周内成功捕获 146 个真实缺陷（含 17 个高危漏洞），并公开了“独立虚拟机 + 确定性崩溃复现 + 第二验证 Agent 复核 + 双人类工程师审补丁”的低误报流水线。",
+      "details": [
+        "高强度底座三周实战战果：在久经模糊测试考验的 Firefox 生产代码库上，Mozilla 安全团队借助基于 Codex SDK 薄封装的自动化管线持续运行约三周，累计挖出 146 个获确认的真实软件缺陷，其中 17 个被评定为高危（High-Severity）安全漏洞。",
+        "确定性崩溃门禁与双 Agent 交叉质检：为彻底过滤大模型凭空捏造漏洞路径的误报，每个排查任务均在挂载完整源码与内部 Fuzzer 的独立隔离虚拟机（VM）中执行，所有疑似发现必须先触发确定性崩溃检查，再交由独立的第二个验证 Agent 复核成因后才允许进入人工队列。",
+        "历史补丁变种扫描高命中率与双人合入铁律：团队从 2023 年高危漏洞补丁中提炼出 198 种缺陷代码模式喂给管线做变种普查，单轮即顺藤摸瓜抓出 14 个此前未知的同类新漏洞（含 3 个高危）；而在修复环节，AI 给出的初版补丁仍须经主责浏览器工程师改写打磨并通过第二名工程师同行评审后方可合入主干。"
+      ],
+      "action_snippet": "",
+      "source_platform": "OpenAI Customer Stories",
+      "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "metric_badge": "3 周挖出 146 漏洞 · 17 个高危"
+    },
+    {
       "id": "ai-20261214-07",
       "date": "2026-12-10",
       "channel": "REVIEW",
@@ -4975,6 +5058,28 @@
       "action_snippet": "",
       "source_platform": "YouTube · AI Engineer",
       "source_url": "https://www.youtube.com/watch?v=vlfCjWuv4es"
+    },
+    {
+      "id": "ai-20261214-08",
+      "date": "2026-12-14",
+      "channel": "RADAR",
+      "type": "DEAL",
+      "status": "ACTIVE",
+      "vendor": "OpenRouter / DeepSeek / Dify",
+      "priority": 86,
+      "impact": "锁死 DeepSeek 快照号的 OpenRouter API 用户与准备升级 Dify v1.21.0 的自托管运维团队",
+      "title": "算力与编排周初速报：OpenRouter 上 DeepSeek V4.1 Flash 标准版降价 64% 至 $0.05/M（1017 快照翻倍反挂），Dify v1.21.0 原生内置 MCP 服务端",
+      "value_tag": "换别名立省 6 倍 · Dify 破坏性升级预警",
+      "tldr": "OpenRouter 今日出现显著同系价格倒挂：deepseek-v4.1-flash 标准版输入大降 64.29% 至 $0.05/M，而 1017 快照版输入/输出/缓存全线暴涨 100% 至 $0.30/$1.20/M；同期开源工作流引擎 Dify 发布 v1.21.0，开箱即支持将工作区暴露为 Claude Code / Codex 可直连的 MCP 服务端并收紧控制面鉴权。",
+      "details": [
+        "DeepSeek 同款模型价格倒挂 6 倍：OpenRouter 最新面板显示，不带日期后缀的 deepseek/deepseek-v4.1-flash 输入价由 $0.14/M 直降 64.29% 至 $0.05/M（输出 $0.48/M，缓存读取上调至 $0.018/M）；反观锁死日期的 deepseek-v4.1-flash-1017 输入、输出与缓存同步翻倍（+100%）至 $0.30/M、$1.20/M 与 $0.006/M（V4 Pro 现为 $0.55/$2.00），代码中写死 -1017 后缀的非重度缓存任务切回标准别名即可立省 83% 输入成本。",
+        "Dify v1.21.0 开箱直连个人编码 Agent（同周 Antigravity v2.39.0 开放会话分叉与自带 Gemini Key）：Dify 1.21.0 原生内置 MCP Server，允许 Claude Code、Codex 等客户端零胶水代码直连工作区触发慢速工作流、后台轮询取消及收发本地文件，并新增外部 A2A Agent 编排（BYOA）与单工具调用次数限额。",
+        "Dify 自托管升级必看三项破坏性变更：升级 1.21.0 前必须在 agent_backend 与 api/worker 双端显式配置一致的非空 DIFY_AGENT_API_TOKEN 与 AGENT_BACKEND_API_TOKEN（受保护 /runs* 路由现改为缺省直接拒绝返回 HTTP 503，不再默认放行，#48005）；MySQL 库强制改为 READ COMMITTED 隔离级别（须确保 binlog_format 为 ROW 或 MIXED）；旧命令 flask export-app-messages 已被移除并替换为 CSV 格式的 flask export-app-logs。"
+      ],
+      "action_snippet": "deepseek/deepseek-v4.1-flash",
+      "source_platform": "GitHub (langgenius/dify) / OpenRouter",
+      "source_url": "https://github.com/langgenius/dify/releases/tag/1.21.0",
+      "metric_badge": "V4.1 Flash $0.05/M · Dify 1.21.0"
     },
     {
       "id": "ai-20261210-07",
@@ -5412,6 +5517,28 @@
       "action_snippet": "",
       "source_platform": "Hacker News",
       "source_url": "https://www.cs.cmu.edu/learn/"
+    },
+    {
+      "id": "ai-20261214-13",
+      "date": "2026-12-13",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "OpenAI / Google / Dify",
+      "priority": 85,
+      "impact": "使用 AWS Bedrock / Google Vertex AI 托管 Codex 的企业团队与 Dify 1.21.0 自托管用户",
+      "title": "开发工具链晚间更新：Codex CLI 将 GPT-6.3 Astra 设为默认并打通 AWS Bedrock 与 Google Vertex AI，Dify 1.21.0 曝 MCP 超长描述 500 报错",
+      "value_tag": "Astra 登陆三大云 · Dify MCP 避坑",
+      "tldr": "OpenAI 连发 Codex CLI rust-v0.177.3/0.177.4 与 Python SDK v3.67/3.68，正式把 GPT-6.3 Astra 设为默认模型并同步支持在 Amazon Bedrock 与 Google Vertex AI 上直接调用；同日社区定位 Dify v1.21.0 新上线的 MCP 发布功能在描述超 255 字符时会触发 HTTP 500 异常。",
+      "details": [
+        "GPT-6.3 Astra 同步登陆 AWS 与 Google Cloud：Codex CLI（rust-v0.177.3 / 0.177.4）已将内置目录默认模型切换为 GPT-6.3 Astra，企业可直接复用 AWS Bedrock 与 Google Vertex AI 账单配额调用该旗舰（客户端已自动在双云端隐藏暂不支持的 Persistent 持久推理开关及 Vertex 上的 Fast 模式，#67276）。",
+        "openai-python SDK 连升两版补齐视频与会话治理：Python 官方库 v3.67.0 与 v3.68.0 正式开放托管/客户端双模式 video_read 视频帧读取、Responses API 内置 clock 时钟工具、组织与项目级“文本数字水印（text watermarking）”策略开关（#4398），以及 Agent 会话自动过期控制（#4401）；同期 Chrome 浏览器内置 Gemini 亦上线对话式自建技能、挂载本地参考文件与自动触发技能三项升级。",
+        "Dify v1.21.0 MCP 发布 500 故障避坑（#48533 / #48539）：今日刚升级 Dify 1.21.0 尝鲜内置 MCP Server 的团队需注意两处源码级已知缺陷——发布应用为 MCP 服务时若描述超过 255 字符会因数据库列长度溢出直接报 HTTP 500（#48533，临时方案为精简描述至 255 字内）；此外工作流暂停持久化在运行态含工具文件引用 dify-file-ref 时会抛出 UploadFileReferenceNotFoundError（#48539）。"
+      ],
+      "action_snippet": "pip install -U openai==3.68.0",
+      "source_platform": "GitHub (openai/codex)",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "metric_badge": "Codex 0.177.4 · Dify MCP <=255字"
     },
     {
       "id": "ai-20261210-14",

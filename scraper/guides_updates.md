@@ -1,6 +1,6 @@
 # 教程更新线索
 
-采集时间 2026-12-14 09:25 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-12-14 15:59 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
 
@@ -28,7 +28,6 @@
 - [openai/codex · 0.177.3](<https://github.com/openai/codex/releases/tag/rust-v0.177.3>) · 订阅更新时间 2026-12-11 23:28 UTC。New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( #67276 ) Bug Fixes Hide unsupported…
 
 - [datasette-auth-atproto 0.1](<https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/>) · Simon Willison · 2026-12-12 · 命中 auth
-- [I have a bit better understanding now of one of the anti-AI stances](<https://x.com/ID_AA_Carmack/status/2131396859348337018>) · X · @ID_AA_Carmack · 2026-12-11 · 命中 authors
 
 编辑核查 · 核对各工具的安装命令、认证入口与 WSL 排障步骤；版本号变化本身不代表安装命令失效。
 
@@ -52,8 +51,8 @@
 
 - [OpenHands/OpenHands · v1.54.0](<https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0>) · 订阅更新时间 2026-12-12 19:52 UTC。1.54.0 (2026-12-12) What's Changed Features feat(projects): keep Projects' own profiles out of normal conversations' pickers by @enyst in #20552 feat(git-panel): use the…
 
+- [Workflow pause persistence fails with UploadFileReferenceNotFoundError when runtime state contains a tool-file dify-file-ref](<https://github.com/langgenius/dify/issues/48539>) · GitHub · langgenius/dify · 2026-12-14 · 命中 Workflow
 - [Searchlight](<https://www.producthunt.com/products/searchlight-3>) · Product Hunt · 2026-12-13 · 命中 Codex
-- [Pausing one document interrupts indexing for the rest of its upload batch](<https://github.com/langgenius/dify/issues/48425>) · GitHub · langgenius/dify · 2026-12-12 · 命中 batch
 - [Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory](<https://www.youtube.com/watch?v=PEkRWqhBbl4>) · YouTube · AI Engineer · 2026-12-12 · 命中 sandbox
 - [\[AINews\] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode](<https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/>) · Latent Space · 2026-12-12 · 命中 Codex
 - [Audio and Video Understanding in GPT-6.3 Astra](<https://www.youtube.com/watch?v=DGDYHz6j2-8>) · YouTube · OpenAI · 2026-12-11 · 命中 Codex

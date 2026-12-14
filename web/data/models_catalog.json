@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T09:25:28.627919+00:00",
+  "updated_at": "2026-12-14T15:59:23.079210+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -78,16 +78,31 @@
       "description": "Claude Haiku 5.5 is Anthropic's small, fast model for high-volume, cost-sensitive work such as summarization, subagents, and browser use. It succeeds Claude Haiku 4.5 with stronger coding, computer use, and..."
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "vendor": "DeepSeek",
+      "created_at": "2026-12-14T12:23:00+00:00",
+      "context_length": 1048576,
+      "input_per_m": 0.15,
+      "output_per_m": 0.6,
+      "is_free": false,
+      "cache_read_per_m": 0.003,
+      "max_completion_tokens": 393216,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "vendor": "DeepSeek",
       "created_at": "2026-10-17T08:27:04+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.3,
-      "output_per_m": 1.2,
+      "input_per_m": 0.026,
+      "output_per_m": 0.26,
       "is_free": false,
-      "cache_read_per_m": 0.006,
-      "max_completion_tokens": 393216,
+      "cache_read_per_m": 0.0013,
+      "max_completion_tokens": 384000,
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model..."
@@ -136,21 +151,6 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro."
-    },
-    {
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "name": "DeepSeek: DeepSeek V4 Flash 0731",
-      "vendor": "DeepSeek",
-      "created_at": "2026-07-31T06:21:48+00:00",
-      "context_length": 1048576,
-      "input_per_m": 0.06,
-      "output_per_m": 0.18,
-      "is_free": false,
-      "cache_read_per_m": 0.015,
-      "max_completion_tokens": 384000,
-      "supports_tools": true,
-      "expiration_date": null,
-      "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows...."
     },
     {
       "id": "google/gemini-nano-banana-3",
@@ -241,21 +241,6 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at..."
-    },
-    {
-      "id": "google/gemma-4-31b-it:free",
-      "name": "Google: Gemma 4 31B (free)",
-      "vendor": "Google",
-      "created_at": "2026-04-02T16:48:06+00:00",
-      "context_length": 262144,
-      "input_per_m": 0.0,
-      "output_per_m": 0.0,
-      "is_free": true,
-      "cache_read_per_m": null,
-      "max_completion_tokens": 32768,
-      "supports_tools": true,
-      "expiration_date": null,
-      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function..."
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -676,6 +661,21 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool..."
+    },
+    {
+      "id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "vendor": "Z.ai",
+      "created_at": "2026-08-18T20:57:35+00:00",
+      "context_length": 1048576,
+      "input_per_m": 0.0,
+      "output_per_m": 0.0,
+      "is_free": true,
+      "cache_read_per_m": null,
+      "max_completion_tokens": 943718,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves..."
     }
   ]
 }
