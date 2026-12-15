@@ -1,10 +1,8 @@
 # 教程更新线索
 
-采集时间 2026-12-15 10:24 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-12-15 10:47 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
-
-本轮部分来源降级 · Import AI（降级 · https://importai.substack.com/feed：HTTP Error 403: Forbidden）
 
 ## 地区、支付与订阅
 
@@ -54,9 +52,9 @@
 - [OpenHands/OpenHands · v1.54.0](<https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0>) · 订阅更新时间 2026-12-12 19:52 UTC。1.54.0 (2026-12-12) What's Changed Features feat(projects): keep Projects' own profiles out of normal conversations' pickers by @enyst in #20552 feat(git-panel): use the…
 
 - [Quoting Sarah Drasner](<https://simonwillison.net/2026/Dec/14/sarah-drasner/>) · Simon Willison · 2026-12-14 · 命中 sandboxes
+- [Workflow pause persistence fails with UploadFileReferenceNotFoundError when runtime state contains a tool-file dify-file-ref](<https://github.com/langgenius/dify/issues/48539>) · GitHub · langgenius/dify · 2026-12-14 · 命中 Workflow
 - [How teams across MIXI build software with Codex](<https://openai.com/business/customer-stories/mixi-codex>) · OpenAI News · 2026-12-14 · 命中 Codex
 - [At CodeRabbit, a designer turns ideas into software with Codex](<https://openai.com/business/customer-stories/coderabbit-design-production-codex>) · OpenAI News · 2026-12-14 · 命中 Codex
 - [Ollive AI keeps agents in check with the Decisions API and Codex](<https://openai.com/business/customer-stories/ollive-ai-decisions-api>) · OpenAI News · 2026-12-14 · 命中 Codex
-- [Searchlight](<https://www.producthunt.com/products/searchlight-3>) · Product Hunt · 2026-12-13 · 命中 Codex
 
 编辑核查 · 核对沙盒、审批、审查及自动执行示例；区分各工具的适用条件与行为差异。

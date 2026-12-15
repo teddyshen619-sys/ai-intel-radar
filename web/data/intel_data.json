@@ -1,105 +1,87 @@
 {
-  "updated_at": "2026-12-15T00:05:14+08:00",
+  "updated_at": "2026-12-15T18:54:02+08:00",
   "items": [
     {
-      "id": "ai-20261214-01",
-      "date": "2026-12-12",
+      "id": "ai-20261215-01",
+      "date": "2026-12-15",
       "channel": "INTEL",
-      "type": "MODEL",
+      "type": "PRODUCT",
       "status": "URGENT",
       "vendor": "OpenAI",
       "priority": 98,
-      "impact": "ChatGPT 付费订阅用户、多模态与长程 Agent 开发者及三维动画创作者",
-      "title": "OpenAI 发布年度收官旗舰 GPT-6.3 Astra：订阅配额直接翻 3 倍，Terminal-Bench 4.1 登顶且单任务成本仅为 Claude Fable 十分之一",
-      "value_tag": "配额翻 3 倍 · 单任务省 90%",
-      "tldr": "OpenAI 正式推出原生支持音视频运动感知与 24 小时持久化推理的旗舰模型 GPT-6.3 Astra：API 维持 $8/$40 定价且提速 25%，ChatGPT Plus、Pro 与 Business 额度直接提升 3 倍，并在编码基准上以十分之一单任务开销反超 Claude Fable 5.2（同步公开的 12 篇内部数学猜想手稿尚未经学界同行验证）。",
+      "impact": "ChatGPT 与 Codex macOS 桌面端用户、GUI 自动化开发者及无障碍交互群体",
+      "title": "OpenAI 发布实时语音控屏模式 Skydive（响应提速 17~26 倍）：告别截图回合制，OSWorld 单任务耗时从 11 分钟压至 2 分钟",
+      "value_tag": "实时视频流控屏 · 响应快 26 倍",
+      "tldr": "OpenAI 在 ChatGPT 与 Codex macOS 桌面客户端同步上线由新模型 GPT-6.1 Terra 驱动的实时电脑操控界面 Skydive（Windows 版即将推出）：将整个桌面以实时视频流结合原生音频 Token 直喂模型，话未说完即可同步点击执行，并正式将 Chat 与 Work 合并为单一连续对话体验。",
       "details": [
-        "编码基准反超与极高 Token 效率：在 Terminal-Bench 4.1 代理编码评测中，GPT-6.3 Astra 以约 67.3% 得分（单任务均耗约 $4.40）同时超越 Gemini 4 Neon 与 Claude Fable 5.2（Vals 代码迁移达 89.6%、科研终端基准达 78.9%）；Artificial Analysis 实测指出，6.3 Astra 较前代涨分仅多花约 4K 输出 Token，而 Fable 5.2 为维持 1 分综合微弱领先每任务需多烧约 230K 输出 Token。",
-        "原生音视频动作感知与 24 小时持久推理：Responses API 首次支持直传音频与双向帧采样工具 video_read_call（同步解析连续视频动作与声轨细节），并开放长达 24 小时时限的实验级持久化推理参数，上线 48 小时内已在 2D/3D 程序化建模与千级 GLSL 着色器生成上引发开发者刷屏实测。",
-        "订阅额度暴涨 3 倍且 API 加量不加价：ChatGPT Plus、Pro 与 Business 用户的 GPT-6.3 Astra 可用配额较 6.2 时代直接提升至 3 倍；API 维持 1.05M 上下文与标准定价（输入 $8.00/M、缓存读取 $0.40/M、输出 $40.00/M，超 272K 长上下文档为 $16/$60），标准与极速模式吞吐速度同步提升 25%。",
-        "数学猜想手稿风险提示（官方单方公布 / 尚未验证）：OpenAI 于 12 月 12 日同步向公开数学仓库上传了 12 份由内部模型生成的数论手稿（宣称涉及 ABC 猜想与黎曼猜想相关证明尝试），但上述文稿目前均属未经数学界同行评审或形式化证明器独立复核的单方材料，切勿视为已获证实的数学定理。"
+        "彻底淘汰“截图-等待-点击”旧范式：传统 Computer Use 每一步都需静态截屏上传后再请求下一帧，而 Skydive 基于专用模型 GPT-6.1 Terra 将整块桌面作为连续实时视频流输入，同时把用户语音直转为原生音频 Token；模型在动手操作的同时持续注视屏幕变化，甚至在用户半句口令尚未说完时即可提前移动光标并允许中途随时插话微调。",
+        "点击响应快 17~26 倍、实战耗时锐减八成：官方实测从屏幕像素变化到触发点击的反应速度在默认档位提速 17 倍、极速档位提速 26 倍；在 OSWorld 2.1 操作系统基准测试中，同等准确率下平均单任务完成时间直接从 11 分钟大幅压缩至约 2 分钟。",
+        "双客户端同步上线与 Chat/Work 界面合一：更新 macOS 版 ChatGPT 或 Codex 桌面应用后点击左下角头像旁新图标即可开启（工程师可直接用语音指挥其翻查云控制台或点测本地构建）；同日 ChatGPT 宣布取消 Chat 与 Work 模式割裂，支持在同一对话内无缝完成问答、建站、做幻灯片及 Instant 模式自动升档深层推理。"
       ],
-      "action_snippet": "openai/gpt-6.3-astra",
+      "action_snippet": "",
       "source_platform": "OpenAI Official Blog",
-      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "metric_badge": "配额 3x · $8/$40 · 24h 持久推理",
+      "source_url": "https://openai.com/index/meet-skydive",
+      "metric_badge": "提速 17~26x · OSWorld 耗时 2 分钟",
       "story": [
         {
-          "heading": "从致歉翻车到“一雪前耻”：用十分之一的 Token 账单打赢硬核工程战",
+          "heading": "把“回合制战棋”改成“实时双人同屏”：GPT-6.1 Terra 终结桌面 Agent 慢半拍顽疾",
           "paragraphs": [
-            "上个月 GPT-6.2 仓促上线后因推理僵化与性价比失衡饱受开发者批评，以至于 OpenAI CEO Sam Altman 在 12 月 11 日晚端出年度压轴旗舰 GPT-6.3 Astra 时罕见公开致歉：“请原谅我们的上一款模型……这次团队真的拼尽全力了。”从首周末的第三方实测与社区反馈来看，这场翻身仗确实打在了工程师最痛的账本上。",
-            "过去半年，前沿大模型不约而同陷入了“暴力堆砌思维链换取微弱提分”的通胀怪圈。独立评测机构 Artificial Analysis 的拆解揭示了鲜明反差：Claude Fable 5.2 虽然在部分综合榜上握有 1 分的微弱优势，但平均每道任务要比 GPT-6.3 Astra 多消耗约 23 万个高价输出 Token；而 GPT-6.3 Astra 仅比前代多花约 4,000 个输出 Token 就拿下了显著跃升，在 Terminal-Bench 4.1 实战终端测试中直接以 Fable 十分之一的单任务成本实现反超。配合 API 吞吐提速 25% 与 ChatGPT Plus/Pro/Business 订阅配额一次性翻三倍，主力工程流的使用门槛被大幅拉低。"
+            "过去一年里，各大厂商虽然纷纷亮出了桌面操控（Computer Use）功能，但在真实日常办公中几乎都沦为了“能看不能用”的玩具。根本瓶颈在于其底层交互循环：截取一张静态屏幕、发往云端推理、吐出一个坐标点击、再截下一张图确认结果——哪怕只是在网页表单里点选三个下拉框，人类自己动手只需五秒，看着 Agent 一帧帧卡顿摸索却要煎熬好几分钟。",
+            "北京时间 12 月 15 日凌晨，半年前由前 Workflow/Shortcuts 核心主创 Ari Weinstein 领衔的 OpenAI 桌面团队正式交出破局之作 Skydive。依靠全新底座 GPT-6.1 Terra 的原生音视频流式架构，桌面画面不再是一张张割裂的快照，而是以实时视频流连同麦克风原生音频流持续注入模型。当你开口说“往左一点……就停在这儿点开”时，模型已经在你说话的毫厘之间跟着屏幕动态修正了点击动作。这种全双工架构直接让屏幕变化到点击落下的延迟缩短了 17 至 26 倍，在权威桌面评测 OSWorld 2.1 上把原本耗时 11 分钟的流程一举压进 2 分钟以内。"
           ]
         },
         {
-          "heading": "原生音视频感知与 24 小时挂机模式解锁，但数学“大新闻”仍待冷思考",
+          "heading": "直通 Codex 桌面端与合并 Chat/Work：桌面操作系统迎来语音副驾拐点",
           "paragraphs": [
-            "除了代码迁移与终端排障，GPT-6.3 Astra 最让独立开发者惊艳的是其跨模态空间直觉。借助新开放的原生音频直传与 video_read_call 视频帧声联合采样工具，模型首次能够直接对齐画面运动轨迹与声音节奏，不再依赖失真的静态截图与文字转写；Simon Willison 等技术博主在周末实测中发现，它在纯代码驱动的 2D/3D 场景建模、物理动画乃至一天批量编写上千个 GLSL 片段着色器时展现出了极强的几何一致性，而最长允许挂机思考 24 小时的 persistent 持久推理参数更为重型内核优化留出了充足算力预算。",
-            "值得保持高度审慎的是，OpenAI 在模型发布次日向其公共数学仓库放出的 12 份内部模型手稿（涉及 ABC 猜想与黎曼猜想等顶级数论难题的宣称证明）虽然赚足眼球，但与此前数论学界的单方宣称一样，目前尚未经过任何顶尖数学期刊同行评审或 Lean 等形式化工具的完整闭环验证。工程红利当下即可兑现，而基础数学突破仍需等待学界严苛检验。"
+            "相比单纯面向普通消费者的演示，OpenAI 此次同步将 Skydive 塞进 Codex 桌面客户端的举动更令开发者兴奋。在编写前端界面或排查云原生故障时，工程师无需再手写繁琐的 Playwright 脚本或反复复制报错堆栈，只需直接动嘴吩咐 Codex 自己点开刚编译好的本地窗口跑一遍交互，或者去复杂的 AWS/Cloudflare 后台翻找配置项，一旦发现方向偏离随时敲字或出声打断即可接管鼠标。",
+            "与此同时，OpenAI 同日宣布把此前拆分的 Chat（日常聊天）与 Work（复杂办公项目）重新合并回同一个极简会话窗口，并让 Instant 极速模式遇到难题时自动在后台拉起高阶推理。从底层音视频流控屏到顶层入口瘦身，桌面 AI 助手正在从“在侧边栏里教你怎么点鼠标的参谋”，真正蜕变为能与人类并肩共用同一块屏幕的实时执行者。"
           ]
         }
       ]
     },
     {
-      "id": "ai-20261214-09",
-      "date": "2026-12-14",
-      "channel": "INTEL",
-      "type": "MODEL",
+      "id": "ai-20261215-02",
+      "date": "2026-12-15",
+      "channel": "RADAR",
+      "type": "BUG",
       "status": "URGENT",
-      "vendor": "DeepSeek",
+      "vendor": "Vite / CISA / 编码工具安全预警",
       "priority": 96,
-      "impact": "Claude Code / Codex 终端代理用户、桌面 GUI 自动化团队与开源模型私有化部署者",
-      "title": "DeepSeek 今晚正式开源 DeepSeek-V4.1-Flash-1214（MIT 协议）：Terminal-Bench 飙升近 22 分，SWE-sweep 反超 Claude Opus 5.5",
-      "value_tag": "MIT 开源 · 代理实测跃升 22 分",
-      "tldr": "DeepSeek 今晚在网页、App、API 与 Hugging Face 同步上线并开源（MIT 协议）新一代高自主性模型 DeepSeek-V4.1-Flash-1214：借助并行工具调用大幅缩短任务耗时，在 Claude Code 评测框架下将 Terminal-Bench 4.1 由 39.2% 拉升至 61.1%，并在 SWE-sweep 与桌面操作基准上越级击败多款大参数闭源模型。",
+      "impact": "本地运行 Vite 开发服务器并安装 Claude Code、Codex、Antigravity 或 Gemini CLI 的全体开发者",
+      "title": "紧急安全警报：黑客正利用 Vite 高危漏洞（CVE-2026-140097，CVSS 9.1）定向窃取 Claude Code、Codex 与 Antigravity 登录凭证",
+      "value_tag": "在野定向盗号 · 速升 Vite 并查秘钥",
+      "tldr": "威胁情报机构 Lupovis 与美国 CISA 发出紧急预警：攻击者正大规模在野利用 Vite 开发服务器高危漏洞 CVE-2026-140097（CVSS 9.1）植入内存级后门端点，专门搜刮开发者本机的 Claude Code、OpenAI Codex、Google Antigravity 与 Gemini CLI 认证令牌及 SSH 私钥。",
       "details": [
-        "Claude Code 实测代理指标全面暴涨：官方使用 Claude Code 编排框架实测显示，V4.1-Flash-1214 在 Terminal-Bench 4.1 上由 1017 版的 39.2% 跃升至 61.1%（超越 MiniMax-M4 的 56.6%，逼平 GPT-6.2 Sol 的 61.5%）；科研终端基准 Terminal-Bench Science 0.1 翻逾四倍（11.3% 升至 46.5%）；SWE-sweep 达 13.1%（直接反超 Claude Opus 5.5 的 10.1% 与 GPT-6.2 Sol 的 11.6%）；OSWorld V2.1 断网 82 题桌面 GUI 操控达 83.3%（+8.4 分），清华研究级数学基准亦由 42.7% 升至 65.7%。",
-        "并行工具调用压降挂钟耗时与 1~100 级推理粒度：新版在保持总输出 Token 长度与 1017 版基本持平的前提下，通过原生高频并行工具调用显著削减多轮往返等待时间；支持 1M 上下文（推荐 max_tokens >= 256K）、图文交错输入、会话中途系统指令注入以及 1 至 100 连续整数档位的 reasoning_effort 推理力度控制。",
-        "MIT 宽松开源与三协议转换库 deepseek-recipe：完整模型权重以 MIT 许可证开源，官方同步推出带 Python 绑定的 Rust 协议转换工具库 deepseek-recipe，可将 Anthropic Messages、OpenAI Chat Completions 与 OpenAI Responses 三套主流 API 请求无缝转译为 V4/V4.1 原生对话与思维链格式。",
-        "线上无缝切换与 API 价格：官方 Web、App 及默认 API 标识无需改代码即已热升级；OpenRouter 现已同步上架独立快照路由 deepseek/deepseek-v4.1-flash-1214，百万 Token 定价为输入 $0.15、缓存读取 $0.003、输出 $0.60（1M 上下文 / 393K 最大输出）。"
+        "漏洞成因与在野攻击规模：CVE-2026-140097（CVSS 9.1）源于 Vite 开发服务器对虚拟模块转义不当，允许攻击者注入任意代码并读取敏感文件；CISA 已将其列入“已知被利用漏洞目录（KEV）”并限期强制修复，安全团队在 7 小时内即捕获 3 个恶意植入变种及横跨 20 国 39 个网络的 48 个中继节点。",
+        "精准锁定四大 AI 编码助手与云凭证：恶意植入物会在受害开发者的本地 Vite 服务中挂载隐藏拦截端点执行远程 JS，定向提取 Claude Code 登录态、OpenAI Codex 认证 Token 以及 Google Antigravity 和 Gemini CLI 使用的 Google OAuth 令牌，同时顺手打包窃取云厂商密钥、Kubernetes 配置与 API 中转站密钥。",
+        "提权驻留链条与紧急自查指南：一旦开发机配置了免密 sudo 或暴露了 Docker Socket，木马会立即尝试提权至 Root，盗走宿主 SSH 私钥并写入攻击者公钥实现持久化驻留；请全体前端与全栈开发者立即将 Vite 升级至最新安全补丁版，严禁将本地 dev server 暴露至非受信网络（如盲开 --host 0.0.0.0），若曾暴露端口请立即轮换上述 AI 工具登录态与 SSH 密钥。"
       ],
-      "action_snippet": "deepseek/deepseek-v4.1-flash-1214",
-      "source_platform": "Hugging Face (deepseek-ai)",
-      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "metric_badge": "MIT 开源 · Terminal-Bench 61.1%",
-      "story": [
-        {
-          "heading": "把轻量 Flash 塞进 Claude Code 练成“并行特种兵”：不靠堆输出长度赢下实战耗时",
-          "paragraphs": [
-            "就在昨天刚刚开源底层生产推理框架 DeepInfer 后，DeepSeek 于北京时间 12 月 14 日晚 21 时再度甩出王炸——正式上线并以 MIT 协议全面开源 DeepSeek-V4.1-Flash-1214。与许多只晒静态问答分数的模型卡不同，DeepSeek 这次直接在技术报告里亮出了开发者最关心的真刀真枪考场：所有编码代理基准一律直接放在 Anthropic 的 Claude Code Harness 中实测跑分。",
-            "成绩单的跨度极具冲击力。相比两个月前的 1017 版本，同属轻量高吞吐定位的 V4.1-Flash-1214 在 Terminal-Bench 4.1 终端实战中狂涨 21.9 个百分点冲上 61.1%，不仅甩开了万亿级参数规模的 MiniMax-M4（56.6%），更在 SWE-sweep 批量仓库级修复测试中拿下了 13.1% 的高分，越级反超闭源旗舰 Claude Opus 5.5（10.1%）与 GPT-6.2 Sol（11.6%）。更关键的是，它并没有走“靠几十万字冗长自言自语刷分”的老路——总输出 Token 量与旧版几乎持平，而是靠大幅强化的并行工具调用一次性并发拉取多路环境信息，将 DeepSWE v1.1 与长程终端任务的真实等待时间推进到了全新的帕累托前沿。"
-          ]
-        },
-        {
-          "heading": "桌面 GUI 操控冲上 83.3%，再用一套 Rust 转换库通吃三大闭源阵营生态",
-          "paragraphs": [
-            "除了终端敲命令，1214 版本在多模态桌面操控（Computer Use）上的进化同样凶猛。在严格切断公网防作弊的 OSWorld V2.1 官方离线子集（82 项真实操作系统图形界面任务）上，其准确率从 74.9% 跃升至 83.3%，一举压过 GPT-6.2 Sol（75.5%）与 Kimi K3.1 Pro（79.6%），仅次于身价高出数十倍的 Claude Opus 5.5（87.2%）。这意味着企业完全可以用输入 $0.15/M、缓存仅 $0.003/M 的白菜价跑起高可靠性的视觉桌面 RPA 与自主排障流水线。",
-            "工程配套上，DeepSeek 显然深谙“得生态入口者得开发者”的道理：新模型不仅原生兼容会话中途插入系统提示词（避免长对话重置前缀缓存）和 1~100 精细整数推理档位，官方还随库开源了 Rust 编写的协议层组件 deepseek-recipe——无论是基于 Anthropic Messages 协议的 Claude Code、走 OpenAI Responses 协议的新版 Codex，还是传统 Chat Completions 应用，都能零损直连这套 MIT 开源权重。"
-          ]
-        }
-      ]
+      "action_snippet": "npm audit fix && grep -rn \"_sw_rpc\" node_modules/ ~/.ssh/authorized_keys",
+      "source_platform": "CSO Online / Lupovis / CISA",
+      "source_url": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+      "metric_badge": "CVE-2026-140097 · CVSS 9.1 在野利用"
     },
     {
-      "id": "ai-20261214-10",
-      "date": "2026-12-14",
+      "id": "ai-20261215-04",
+      "date": "2026-12-15",
       "channel": "RADAR",
       "type": "DEAL",
       "status": "URGENT",
-      "vendor": "OpenRouter / Z.ai / DeepSeek",
+      "vendor": "OpenRouter / DeepSeek / Google",
       "priority": 92,
-      "impact": "高频调用百万上下文免费模型与 DeepSeek 系列路由的 OpenRouter 开发者",
-      "title": "OpenRouter 晚间算力福利双响：智谱 GLM-5.3（1M 上下文 / 943K 输出）免费开放，DeepSeek V4.1 Flash 旧快照应声暴降 91% 至 $0.026/M",
-      "value_tag": "GLM-5.3 免费 · 1017 版跌破 3 美分",
-      "tldr": "今晚 OpenRouter 面板迎来两项重磅利好：一是新上架原生支持 1M 上下文与 943K 超长输出的免费模型 z-ai/glm-5.3:free；二是受 V4.1-Flash-1214 新版发布联动，下午刚涨至 $0.30/M 的 deepseek-v4.1-flash-1017 今晚全线跳水，输入狂降 91.33% 至 $0.026/M、缓存低至 $0.0013/M。",
+      "impact": "调用 DeepSeek V4.1 Flash 的 API 用户与尚未迁移 gemini-4-argon 旧型号的 Google 开发者",
+      "title": "今日算力省钱与防扣费双预警：新版 DeepSeek-V4.1-Flash-1214 暴降 88% 至 $0.018/M（反比旧版更便宜），Google 今日停服 Argon 自动转高价档",
+      "value_tag": "1214 跌至 $0.018 · Argon 停服防坑",
+      "tldr": "上线不到 24 小时，昨晚开源的 DeepSeek-V4.1-Flash-1214 在 OpenRouter 输入价直降 88% 至 $0.018/M、输出腰斩至 $0.30/M，反超今日回调涨价的 1017 旧版成为全系性价比之王（官方同步首次证实该模型由英伟达 GPU 与华为昇腾 950DT 混合训练）；同日 Google 正式关停 gemini-4-argon 并默认将请求自动路由至高价 Carbon 档位。",
       "details": [
-        "智谱 GLM-5.3 满血百万上下文免费用：OpenRouter 今晚新增免费端点 z-ai/glm-5.3:free（输入与输出均为 $0/M），提供高达 1,048,576（1M）上下文窗口与惊人的 943,718 最大单次输出上限，与 meta/muse-ember-1.1:free、nvidia/nemotron-3-ultra-550b-a55b:free 共同构成零成本百万上下文主力梯队。",
-        "DeepSeek-V4.1-Flash-1017 夜间反转暴降九成：随着 1214 新版以 $0.15/$0.60 上架，今日下午一度翻倍至 $0.30/$1.20 的旧快照 deepseek/deepseek-v4.1-flash-1017 今晚出现清仓式大降——输入单价直降 91.33% 至 $0.026/M，输出单价降 78.33% 至 $0.26/M，缓存读取降 78.33% 至 $0.0013/M，反超不带后缀的标准版（$0.05/$0.48、缓存 $0.018/M）重回全系最低价。",
-        "晚间最新三级分流省钱建议：复杂多工具 Agent 与 GUI 操控直选新上架的 deepseek-v4.1-flash-1214（$0.15/$0.60、缓存 $0.003/M）；海量长文档批处理与高频缓存问答优选暴降后的 -1017（$0.026/M 输入、$0.0013/M 缓存）；个人零成本开发与长文本生成可直接挂载 z-ai/glm-5.3:free。"
+        "买新不买旧：OpenRouter 最新面板显示，能力暴涨的 deepseek/deepseek-v4.1-flash-1214 输入单价由 $0.15/M 狂降 88.0% 至 $0.018/M，输出单价降 50.0% 至 $0.30/M（缓存读取 $0.0045/M）；与此同时旧版 -1017 今日全线反弹（输入涨 38.46% 至 $0.036/M、输出涨 92.31% 至 $0.50/M、缓存暴涨 669% 至 $0.01/M），立刻将路由切至新版 -1214 可同时获得高出 22 分的编码性能与立省一半的账单。",
+        "官方首认英伟达 + 昇腾 950DT 跨芯联合训练：据财新今日披露，DeepSeek 首次公开确认 V4.1-Flash-1214 由 NVIDIA GPU 与华为昇腾 Ascend 950DT 国产算力芯片联合完成训练，与其前日开源双芯推理框架 DeepInfer 形成训练与推理全链路闭环。",
+        "Google 与 OpenAI 今日停服账单避坑：自 12 月 15 日起，Gemini API 正式退役旧预览型号 gemini-4-argon（及实验音乐端点 lyria-realtime-exp），未手动改代码的请求将被自动转发至昂贵的旗舰档 gemini-4-carbon（$4.00/$20.00），追求性价比的团队请立即显式改为 gemini-4-neon（$3/$15）或 hydrogen（$1.5/$7.5）；同日 OpenAI 亦正式关闭控制台自助微调（Self-Serve Fine-Tuning）面板。"
       ],
-      "action_snippet": "z-ai/glm-5.3:free",
-      "source_platform": "OpenRouter Models Catalog",
-      "source_url": "https://openrouter.ai/models?q=z-ai%2Fglm-5.3%3Afree",
-      "metric_badge": "GLM-5.3 1M 免费 · 1017 降至 $0.026"
+      "action_snippet": "deepseek/deepseek-v4.1-flash-1214",
+      "source_platform": "OpenRouter / Caixin / Google Cloud",
+      "source_url": "https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4.1-flash-1214",
+      "metric_badge": "1214 仅 $0.018/M · 速改 Argon 路由"
     },
     {
       "id": "ai-20261122-01",
@@ -309,6 +291,45 @@
           "paragraphs": [
             "戏剧性的一幕发生在当天傍晚。当 Vakil 结束长达数小时的 AMS 董事会会议走出会议室时，离手稿公开仅仅过去了大约 8 个小时。他在原博文顶部紧急补充了一条更新：“已有数位人士联系我，报告了该拟议证明中存在的问题，这些问题是在不同 AI 模型的协助下识别出来的（identified with the assistance of different AI models）。”",
             "几乎同一时间，X 平台（如前 OpenAI 数学研究员 @AcerFur）与获得逾 2200 点支持的 Hacker News 讨论串中也陆续出现用前沿模型跑出反例或疑点的反馈。Vakil 明确表示，在所有提出的问题解决前该手稿不能被视为成立，他对证明策略最终是否正确亦不作保证。2026 年 11 月的这 24 小时因此留下了一组极具冲击力的时代对照：经数论名家历时数月人脑审校尚未拦下的人类手稿，在数小时内遭到 AI 辅助审稿工具定位硬伤；而被学者自嘲“人类读不完”的百万行 AI 生成证明，却先一步凭机器可编译的形式化契约跨过了第一道验证门槛。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-20261214-01",
+      "date": "2026-12-12",
+      "channel": "INTEL",
+      "type": "MODEL",
+      "status": "ACTIVE",
+      "vendor": "OpenAI",
+      "priority": 98,
+      "impact": "ChatGPT 付费订阅用户、多模态与长程 Agent 开发者及三维动画创作者",
+      "title": "OpenAI 发布年度收官旗舰 GPT-6.3 Astra：订阅配额直接翻 3 倍，Terminal-Bench 4.1 登顶且单任务成本仅为 Claude Fable 十分之一",
+      "value_tag": "配额翻 3 倍 · 单任务省 90%",
+      "tldr": "OpenAI 正式推出原生支持音视频运动感知与 24 小时持久化推理的旗舰模型 GPT-6.3 Astra：API 维持 $8/$40 定价且提速 25%，ChatGPT Plus、Pro 与 Business 额度直接提升 3 倍，并在编码基准上以十分之一单任务开销反超 Claude Fable 5.2（同步公开的 12 篇内部数学猜想手稿尚未经学界同行验证）。",
+      "details": [
+        "编码基准反超与极高 Token 效率：在 Terminal-Bench 4.1 代理编码评测中，GPT-6.3 Astra 以约 67.3% 得分（单任务均耗约 $4.40）同时超越 Gemini 4 Neon 与 Claude Fable 5.2（Vals 代码迁移达 89.6%、科研终端基准达 78.9%）；Artificial Analysis 实测指出，6.3 Astra 较前代涨分仅多花约 4K 输出 Token，而 Fable 5.2 为维持 1 分综合微弱领先每任务需多烧约 230K 输出 Token。",
+        "原生音视频动作感知与 24 小时持久推理：Responses API 首次支持直传音频与双向帧采样工具 video_read_call（同步解析连续视频动作与声轨细节），并开放长达 24 小时时限的实验级持久化推理参数，上线 48 小时内已在 2D/3D 程序化建模与千级 GLSL 着色器生成上引发开发者刷屏实测。",
+        "订阅额度暴涨 3 倍且 API 加量不加价：ChatGPT Plus、Pro 与 Business 用户的 GPT-6.3 Astra 可用配额较 6.2 时代直接提升至 3 倍；API 维持 1.05M 上下文与标准定价（输入 $8.00/M、缓存读取 $0.40/M、输出 $40.00/M，超 272K 长上下文档为 $16/$60），标准与极速模式吞吐速度同步提升 25%。",
+        "数学猜想手稿风险提示（官方单方公布 / 尚未验证）：OpenAI 于 12 月 12 日同步向公开数学仓库上传了 12 份由内部模型生成的数论手稿（宣称涉及 ABC 猜想与黎曼猜想相关证明尝试），但上述文稿目前均属未经数学界同行评审或形式化证明器独立复核的单方材料，切勿视为已获证实的数学定理。"
+      ],
+      "action_snippet": "openai/gpt-6.3-astra",
+      "source_platform": "OpenAI Official Blog",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "metric_badge": "配额 3x · $8/$40 · 24h 持久推理",
+      "story": [
+        {
+          "heading": "从致歉翻车到“一雪前耻”：用十分之一的 Token 账单打赢硬核工程战",
+          "paragraphs": [
+            "上个月 GPT-6.2 仓促上线后因推理僵化与性价比失衡饱受开发者批评，以至于 OpenAI CEO Sam Altman 在 12 月 11 日晚端出年度压轴旗舰 GPT-6.3 Astra 时罕见公开致歉：“请原谅我们的上一款模型……这次团队真的拼尽全力了。”从首周末的第三方实测与社区反馈来看，这场翻身仗确实打在了工程师最痛的账本上。",
+            "过去半年，前沿大模型不约而同陷入了“暴力堆砌思维链换取微弱提分”的通胀怪圈。独立评测机构 Artificial Analysis 的拆解揭示了鲜明反差：Claude Fable 5.2 虽然在部分综合榜上握有 1 分的微弱优势，但平均每道任务要比 GPT-6.3 Astra 多消耗约 23 万个高价输出 Token；而 GPT-6.3 Astra 仅比前代多花约 4,000 个输出 Token 就拿下了显著跃升，在 Terminal-Bench 4.1 实战终端测试中直接以 Fable 十分之一的单任务成本实现反超。配合 API 吞吐提速 25% 与 ChatGPT Plus/Pro/Business 订阅配额一次性翻三倍，主力工程流的使用门槛被大幅拉低。"
+          ]
+        },
+        {
+          "heading": "原生音视频感知与 24 小时挂机模式解锁，但数学“大新闻”仍待冷思考",
+          "paragraphs": [
+            "除了代码迁移与终端排障，GPT-6.3 Astra 最让独立开发者惊艳的是其跨模态空间直觉。借助新开放的原生音频直传与 video_read_call 视频帧声联合采样工具，模型首次能够直接对齐画面运动轨迹与声音节奏，不再依赖失真的静态截图与文字转写；Simon Willison 等技术博主在周末实测中发现，它在纯代码驱动的 2D/3D 场景建模、物理动画乃至一天批量编写上千个 GLSL 片段着色器时展现出了极强的几何一致性，而最长允许挂机思考 24 小时的 persistent 持久推理参数更为重型内核优化留出了充足算力预算。",
+            "值得保持高度审慎的是，OpenAI 在模型发布次日向其公共数学仓库放出的 12 份内部模型手稿（涉及 ABC 猜想与黎曼猜想等顶级数论难题的宣称证明）虽然赚足眼球，但与此前数论学界的单方宣称一样，目前尚未经过任何顶尖数学期刊同行评审或 Lean 等形式化工具的完整闭环验证。工程红利当下即可兑现，而基础数学突破仍需等待学界严苛检验。"
           ]
         }
       ]
@@ -905,6 +926,45 @@
           "paragraphs": [
             "这套“多代理头脑风暴 + 形式化机械验真”的组合拳在多条科学战线上交出了远超预期的成绩单：在激光驱动惯性约束核聚变燃料模拟上，新算法直接砍掉了 11.8 倍的计算开销，将所需纠错量子比特数从 5,650 个压减至 4,338 个；光敏分子模拟成本下降约 8 倍，药物研发核心靶点细胞色素 P450 酶模拟成本降低 2.5 倍；而在更底层的量子数学原语 arcsin 计算上，代理群甚至挖出了高达 290 倍的资源缩减方案。",
             "DeepMind 在博文中保持了清晰的科学克制：研究团队坦承这批数字属于严格的理论电路资源上界评估，距离在第一代容错量子计算机上直接点火运行仍有硬件代差。但通过将全套问题定义与经 Lean 验真的量子程序库悉数开源至 GitHub，这套范式无疑证明了一件事——凡是能够被形式化语言精确定义评判标准的硬核科学分支，都正在成为多智能体规模化接管的下一片沃土。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-20261214-09",
+      "date": "2026-12-14",
+      "channel": "INTEL",
+      "type": "MODEL",
+      "status": "ACTIVE",
+      "vendor": "DeepSeek",
+      "priority": 96,
+      "impact": "Claude Code / Codex 终端代理用户、桌面 GUI 自动化团队与开源模型私有化部署者",
+      "title": "DeepSeek 今晚正式开源 DeepSeek-V4.1-Flash-1214（MIT 协议）：Terminal-Bench 飙升近 22 分，SWE-sweep 反超 Claude Opus 5.5",
+      "value_tag": "MIT 开源 · 代理实测跃升 22 分",
+      "tldr": "DeepSeek 今晚在网页、App、API 与 Hugging Face 同步上线并开源（MIT 协议）新一代高自主性模型 DeepSeek-V4.1-Flash-1214：借助并行工具调用大幅缩短任务耗时，在 Claude Code 评测框架下将 Terminal-Bench 4.1 由 39.2% 拉升至 61.1%，并在 SWE-sweep 与桌面操作基准上越级击败多款大参数闭源模型。",
+      "details": [
+        "Claude Code 实测代理指标全面暴涨：官方使用 Claude Code 编排框架实测显示，V4.1-Flash-1214 在 Terminal-Bench 4.1 上由 1017 版的 39.2% 跃升至 61.1%（超越 MiniMax-M4 的 56.6%，逼平 GPT-6.2 Sol 的 61.5%）；科研终端基准 Terminal-Bench Science 0.1 翻逾四倍（11.3% 升至 46.5%）；SWE-sweep 达 13.1%（直接反超 Claude Opus 5.5 的 10.1% 与 GPT-6.2 Sol 的 11.6%）；OSWorld V2.1 断网 82 题桌面 GUI 操控达 83.3%（+8.4 分），清华研究级数学基准亦由 42.7% 升至 65.7%。",
+        "并行工具调用压降挂钟耗时与 1~100 级推理粒度：新版在保持总输出 Token 长度与 1017 版基本持平的前提下，通过原生高频并行工具调用显著削减多轮往返等待时间；支持 1M 上下文（推荐 max_tokens >= 256K）、图文交错输入、会话中途系统指令注入以及 1 至 100 连续整数档位的 reasoning_effort 推理力度控制。",
+        "MIT 宽松开源与三协议转换库 deepseek-recipe：完整模型权重以 MIT 许可证开源，官方同步推出带 Python 绑定的 Rust 协议转换工具库 deepseek-recipe，可将 Anthropic Messages、OpenAI Chat Completions 与 OpenAI Responses 三套主流 API 请求无缝转译为 V4/V4.1 原生对话与思维链格式。",
+        "线上无缝切换与 API 价格：官方 Web、App 及默认 API 标识无需改代码即已热升级；OpenRouter 现已同步上架独立快照路由 deepseek/deepseek-v4.1-flash-1214，百万 Token 定价为输入 $0.15、缓存读取 $0.003、输出 $0.60（1M 上下文 / 393K 最大输出）。"
+      ],
+      "action_snippet": "deepseek/deepseek-v4.1-flash-1214",
+      "source_platform": "Hugging Face (deepseek-ai)",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "metric_badge": "MIT 开源 · Terminal-Bench 61.1%",
+      "story": [
+        {
+          "heading": "把轻量 Flash 塞进 Claude Code 练成“并行特种兵”：不靠堆输出长度赢下实战耗时",
+          "paragraphs": [
+            "就在昨天刚刚开源底层生产推理框架 DeepInfer 后，DeepSeek 于北京时间 12 月 14 日晚 21 时再度甩出王炸——正式上线并以 MIT 协议全面开源 DeepSeek-V4.1-Flash-1214。与许多只晒静态问答分数的模型卡不同，DeepSeek 这次直接在技术报告里亮出了开发者最关心的真刀真枪考场：所有编码代理基准一律直接放在 Anthropic 的 Claude Code Harness 中实测跑分。",
+            "成绩单的跨度极具冲击力。相比两个月前的 1017 版本，同属轻量高吞吐定位的 V4.1-Flash-1214 在 Terminal-Bench 4.1 终端实战中狂涨 21.9 个百分点冲上 61.1%，不仅甩开了万亿级参数规模的 MiniMax-M4（56.6%），更在 SWE-sweep 批量仓库级修复测试中拿下了 13.1% 的高分，越级反超闭源旗舰 Claude Opus 5.5（10.1%）与 GPT-6.2 Sol（11.6%）。更关键的是，它并没有走“靠几十万字冗长自言自语刷分”的老路——总输出 Token 量与旧版几乎持平，而是靠大幅强化的并行工具调用一次性并发拉取多路环境信息，将 DeepSWE v1.1 与长程终端任务的真实等待时间推进到了全新的帕累托前沿。"
+          ]
+        },
+        {
+          "heading": "桌面 GUI 操控冲上 83.3%，再用一套 Rust 转换库通吃三大闭源阵营生态",
+          "paragraphs": [
+            "除了终端敲命令，1214 版本在多模态桌面操控（Computer Use）上的进化同样凶猛。在严格切断公网防作弊的 OSWorld V2.1 官方离线子集（82 项真实操作系统图形界面任务）上，其准确率从 74.9% 跃升至 83.3%，一举压过 GPT-6.2 Sol（75.5%）与 Kimi K3.1 Pro（79.6%），仅次于身价高出数十倍的 Claude Opus 5.5（87.2%）。这意味着企业完全可以用输入 $0.15/M、缓存仅 $0.003/M 的白菜价跑起高可靠性的视觉桌面 RPA 与自主排障流水线。",
+            "工程配套上，DeepSeek 显然深谙“得生态入口者得开发者”的道理：新模型不仅原生兼容会话中途插入系统提示词（避免长对话重置前缀缓存）和 1~100 精细整数推理档位，官方还随库开源了 Rust 编写的协议层组件 deepseek-recipe——无论是基于 Anthropic Messages 协议的 Claude Code、走 OpenAI Responses 协议的新版 Codex，还是传统 Chat Completions 应用，都能零损直连这套 MIT 开源权重。"
           ]
         }
       ]
@@ -1620,6 +1680,44 @@
       "action_snippet": "",
       "source_platform": "OpenAI News",
       "source_url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers"
+    },
+    {
+      "id": "ai-20261215-03",
+      "date": "2026-12-15",
+      "channel": "REVIEW",
+      "type": "BENCHMARK",
+      "status": "ACTIVE",
+      "vendor": "MIT 数学系 / Anthropic",
+      "priority": 94,
+      "impact": "形式化数学验证社区、数论学者与评估 AI 科研边界的研究人员",
+      "title": "MIT 数学家完成 1,457 万行“Alpöge-Claude 数论证明”独立 Lean 内核核验：41 项形式化命题全数通过，但定义是否等价原猜想仍待学界审查",
+      "value_tag": "1457 万行内核全过 · 语义等价待定",
+      "tldr": "针对上周轰动学界的“借助 Claude 攻克 ABC 猜想与有效 Mordell 猜想”宣称，MIT 数学家 Andrew Sutherland 公布独立沙盒复核结果：总计 15 个项目、100,327 个模块、1,457.7 万行 Lean 代码所对应的全部 41 项公开形式化命题均 100% 通过 Lean 标准公理内核验证；但官方明确声明“命题形式化表述是否完全等价于数学界原始意图”仍属未决问题。",
+      "details": [
+        "千万行级超大规模工程 41/41 零漏洞过检：MIT 教授 Andrew Sutherland 团队将 12 月 12 日收到的 14 个源码压缩包（225 MB，构建于 Mathlib 之上，共计 15 个 Lean 工程、100,327 个模块、14,577,554 行代码）在隔离沙盒中与 12 月 7 日预发布的哈希锁定命题集逐一比对；全部 41 项命题（含有理数与数域 ABC 不等式、有效 Mordell/Faltings/Roth 定理、Bombieri-Lang 猜想及广义黎曼猜想 ERH 相关命题）均仅依赖 Lean 三条标准公理通过官方内核验收，零失败、零作弊公理（其中 6 项在部分外部辅助检查器上触及步数或递归栈上限，但未被任何检查器拒斥）。",
+        "跨标准库桥接与 RFC 3161 密码学存证：复核页面不仅公开了全部 225 MB 原始 Lean 源码包与校验日志，还对输入输出哈希加盖了 12 月 13 日的 RFC 3161 权威时间戳，并附带了从作者发布的 abc 与 ERH 命题通往开源社区标准库 Formal Conjectures 对应命题的形式化桥接证明。",
+        "关键科学边界警示（机器内核已过 / 数学语义未决）：Sutherland 教授在摘要中极其严谨地划清了“机器形式化通过”与“攻克世纪猜想”的界限——本次检验仅证实 Lean 内核接受了上述已发布形式化语句的证明，至于这 41 份形式化定义是否分毫不差地表达了经典数论猜想的真实数学意图、是否存在隐藏前提收窄或定义偏移，本次核验并未裁定，仍须数论专家逐字人工审读顶层定义文件。"
+      ],
+      "action_snippet": "",
+      "source_platform": "MIT Mathematics (Andrew Sutherland)",
+      "source_url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "metric_badge": "1,457 万行 Lean · 41/41 内核通过",
+      "story": [
+        {
+          "heading": "人类数学史上最庞大的一次形式化验真：10 万个模块、1,457 万行代码零公理污染",
+          "paragraphs": [
+            "一周前，数论学者 Levent Alpöge 宣称自己与匿名合作者重度借助 Claude 攻克了 ABC 猜想、有效 Mordell 猜想与 Vojta 猜想等一系列现代数论皇冠难题，因仅放出命题文件而未公开证明全文，在学术界与 Hacker News 引发了“究竟是历史性奇点还是大模型高级幻觉”的激烈争论。北京时间 12 月 15 日，麻省理工学院（MIT）著名计算数论学家 Andrew Sutherland 正式上线独立核验专页，把全部底牌摊在了阳光下。",
+            "这组由人类数学家与大模型协同生成的证明体量令人瞠目结舌：全部 15 个工程在 Mathlib 之外足足写下了 100,327 个模块、14,577,554 行 Lean 形式化代码（打包体积达 225 MB）。Sutherland 借助隔离沙盒与多款独立证明检查器，将这千万行代码与一周前预锁定 SHA-256 哈希的 41 份命题文件逐项对齐编译——结果显示 41 项命题 100% 通过 Lean 核心内核检验，全程仅调用 Lean 最基础的三条标准公理，没有任何未填补的 sorry 空洞或自定义伪公理绕过。"
+          ]
+        },
+        {
+          "heading": "为什么内核全绿仍不能直接宣布“世纪猜想告破”？焦点转向顶层定义审计",
+          "paragraphs": [
+            "在形式化验证领域流传着一条铁律：“证明器能绝对保证推导过程不出错，却无法保证你写下的定理标题没有偷换概念。”正因如此，Sutherland 在报告最醒目的位置写下了极其冷静的免责界定：机器检查完结仅仅意味着 Lean 承认这些已发布的形式化句子为真；至于这些句子是否准确无误地刻画了数学界公认的原版猜想，是另一个尚未在此解决的问题。",
+            "值得肯定的是，为了打消“空洞前提（例如在定义深处不小心引入矛盾假设导致一切结论皆可证）”的疑虑，团队此次额外附上了将部分核心结论（如 abc 与广义黎曼猜想命题）桥接至公共标准库 Formal Conjectures 的对齐文件，并将全部 225 MB 源码完全公开供全球同行挑刺。无论最终人工审查是否会在某处边角定义里挑出瑕疵，AI 能够辅助构建出千万行级严丝合缝、零逻辑断点的形式化数学大厦，本身已标志着数学研究范式跨过了不可逆的分水岭。"
+          ]
+        }
+      ]
     },
     {
       "id": "ai-20261214-03",
@@ -2621,6 +2719,28 @@
       ]
     },
     {
+      "id": "ai-20261214-10",
+      "date": "2026-12-14",
+      "channel": "RADAR",
+      "type": "DEAL",
+      "status": "ACTIVE",
+      "vendor": "OpenRouter / Z.ai / DeepSeek",
+      "priority": 92,
+      "impact": "高频调用百万上下文免费模型与 DeepSeek 系列路由的 OpenRouter 开发者",
+      "title": "OpenRouter 晚间算力福利双响：智谱 GLM-5.3（1M 上下文 / 943K 输出）免费开放，DeepSeek V4.1 Flash 旧快照应声暴降 91% 至 $0.026/M",
+      "value_tag": "GLM-5.3 免费 · 1017 版跌破 3 美分",
+      "tldr": "今晚 OpenRouter 面板迎来两项重磅利好：一是新上架原生支持 1M 上下文与 943K 超长输出的免费模型 z-ai/glm-5.3:free；二是受 V4.1-Flash-1214 新版发布联动，下午刚涨至 $0.30/M 的 deepseek-v4.1-flash-1017 今晚全线跳水，输入狂降 91.33% 至 $0.026/M、缓存低至 $0.0013/M。",
+      "details": [
+        "智谱 GLM-5.3 满血百万上下文免费用：OpenRouter 今晚新增免费端点 z-ai/glm-5.3:free（输入与输出均为 $0/M），提供高达 1,048,576（1M）上下文窗口与惊人的 943,718 最大单次输出上限，与 meta/muse-ember-1.1:free、nvidia/nemotron-3-ultra-550b-a55b:free 共同构成零成本百万上下文主力梯队。",
+        "DeepSeek-V4.1-Flash-1017 夜间反转暴降九成：随着 1214 新版以 $0.15/$0.60 上架，今日下午一度翻倍至 $0.30/$1.20 的旧快照 deepseek/deepseek-v4.1-flash-1017 今晚出现清仓式大降——输入单价直降 91.33% 至 $0.026/M，输出单价降 78.33% 至 $0.26/M，缓存读取降 78.33% 至 $0.0013/M，反超不带后缀的标准版（$0.05/$0.48、缓存 $0.018/M）重回全系最低价。",
+        "晚间最新三级分流省钱建议：复杂多工具 Agent 与 GUI 操控直选新上架的 deepseek-v4.1-flash-1214（$0.15/$0.60、缓存 $0.003/M）；海量长文档批处理与高频缓存问答优选暴降后的 -1017（$0.026/M 输入、$0.0013/M 缓存）；个人零成本开发与长文本生成可直接挂载 z-ai/glm-5.3:free。"
+      ],
+      "action_snippet": "z-ai/glm-5.3:free",
+      "source_platform": "OpenRouter Models Catalog",
+      "source_url": "https://openrouter.ai/models?q=z-ai%2Fglm-5.3%3Afree",
+      "metric_badge": "GLM-5.3 1M 免费 · 1017 降至 $0.026"
+    },
+    {
       "id": "ai-20261210-05",
       "date": "2026-12-09",
       "channel": "RADAR",
@@ -3396,6 +3516,28 @@
       "action_snippet": "",
       "source_platform": "GitHub Issues",
       "source_url": "https://github.com/open-webui/open-webui/issues/34646"
+    },
+    {
+      "id": "ai-20261215-05",
+      "date": "2026-12-15",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "Apple / Alibaba Qwen / Google",
+      "priority": 90,
+      "impact": "中国大陆 iPhone/iPad/Mac 用户与跨端使用 Gemini 个人主动代理的消费者",
+      "title": "端侧助手同日破局：国行 Apple Intelligence 今日随 iOS 27.3 正式上线并深度接入阿里千问，Google 免费推出个人版主动代理 Gemini Agent",
+      "value_tag": "国行苹果 AI 落地 · Gemini 主动代理免费",
+      "tldr": "苹果今日随 iOS 27.3、iPadOS 27.3 与 macOS Golden Gate 27.3 正式向中国大陆用户推送 Apple Intelligence，由阿里千问（Qwen）直接驱动 Siri、写作工具与视觉智能；同日 Google 面向个人免费推出跨端连续对话代理 Gemini Agent，并将 Gemini Live 升级为全球 70+ 语种免费的语音执行助手。",
+      "details": [
+        "国行 Apple Intelligence 携阿里千问正式落地：支持 iPhone 15 Pro、iPhone 16 及更新机型与兼容 iPad/Mac（系统与 Siri 语言设为简体中文或英文，可通过 Apple 账号一键登录或绑定千问账号），首批开放千问驱动的 Siri 增强问答、PDF/演示文稿跨文档理解、视觉智能识图、信息/FaceTime/电话实时同传翻译、照片消除、Genmoji 及通话录音摘要（注：WWDC 2026 预告的下一代全能 Siri 暂未包含在本次推送中）。",
+        "Google 推出永不断线的个人版 Gemini Agent：继上周开放企业版后，Google 今日在美、加、澳、韩四国率先免费上线 Gemini App（覆盖手机、网页、macOS 与 Windows）全新的“Agent”标签页，将碎片问答、日程统筹、Gmail 草拟回复、全网比价乃至代打电话咨询商户全部收纳进同一条跨天连续记忆线程并在后台静默跑腿。",
+        "Gemini Live 全球免费升级行动派能力：面向全球 70 多种语言用户零门槛免费推送新版智能体化 Gemini Live，用户可在实时语音、共享摄像头或共享手机屏幕的过程中直接口头指派跨应用后台任务，即将进一步打通 Google Messages 短信操作。"
+      ],
+      "action_snippet": "",
+      "source_platform": "TechNode / Google Official Blog",
+      "source_url": "https://technode.com/2026/12/15/apple-intelligence-launches-in-china-with-alibaba-qwen-integration/",
+      "metric_badge": "iOS 27.3 接千问 · Gemini Agent 免费"
     },
     {
       "id": "ai-20261214-05",
@@ -4678,6 +4820,28 @@
       "action_snippet": "",
       "source_platform": "Simon Willison",
       "source_url": "https://simonwillison.net/2026/Nov/18/llm-gemini/"
+    },
+    {
+      "id": "ai-20261215-06",
+      "date": "2026-12-15",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "Anthropic",
+      "priority": 87,
+      "impact": "使用 Claude Code 制定团队代码审查规范的技术负责人与 Bedrock/Vertex 企业云客户",
+      "title": "Claude Code 发布 v2.1.347：新增 /eval-builder 用历史 PR 回测审查规则、底层硬拦截脚本删家目录，同步上线手机桌面 Claude Widgets",
+      "value_tag": "历史 PR 回测审查 · 防删盘硬锁",
+      "tldr": "Anthropic 推送 Claude Code v2.1.347，上线可用真实历史 PR 检验 REVIEW.md 改版效果的 /eval-builder、自动模式被拦时的终端快捷键放行、连嵌套脚本也无法绕过的家目录/全盘 rm 物理熔断，以及跨三大云的长耗时 MCP Tasks；移动端同步推出一句话生成专属手机桌面小组件的 Claude Widgets。",
+      "details": [
+        "用历史 PR 量化验证代码审查规则（/eval-builder）：付费计划新增公测指令 /eval-builder，允许团队拿仓库过往真实 Pull Request 批量回放测试 /code-review，直观对比修改 REVIEW.md 前后能否抓出更多缺陷；同时当 auto 模式拦截某条终端操作时新增即时交互提示（按 ctrl+x y 永久放行或 ctrl+x o 单次放行）。",
+        "防删库硬熔断与一键转交桌面端：在 macOS、Linux 与 WSL 环境下内置底层安全锁，彻底拒绝执行任何企图 rm 删除用户主目录、整块磁盘或顶级系统目录的指令（即便隐藏在外部执行脚本内部亦会被直接拦截）；新增 /desktop（或 claude --desktop）支持 API Key 用户将终端会话无缝拷贝至 Claude Desktop，并支持免脚本的企业 OIDC 设备管理直登。",
+        "跨云长耗时 MCP 任务与手机小组件：在 AWS Bedrock、Google Vertex AI 与 Azure Foundry 等多云环境全面打通子代理/分叉会话内的长周期 MCP Tasks 与直连 MCP Skills；同日 Claude 手机端上线 Claude Widgets，用户可直接用自然语言让 Claude 生成并固定个性化手机主屏动态小组件。"
+      ],
+      "action_snippet": "/eval-builder",
+      "source_platform": "GitHub (anthropics/claude-code)",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "metric_badge": "v2.1.347 · /eval-builder · 防 rm 锁"
     },
     {
       "id": "ai-20261214-12",
