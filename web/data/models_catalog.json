@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:59:23.079210+00:00",
+  "updated_at": "2026-12-15T10:24:56.552600+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -83,11 +83,11 @@
       "vendor": "DeepSeek",
       "created_at": "2026-12-14T12:23:00+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.15,
-      "output_per_m": 0.6,
+      "input_per_m": 0.018,
+      "output_per_m": 0.3,
       "is_free": false,
-      "cache_read_per_m": 0.003,
-      "max_completion_tokens": 393216,
+      "cache_read_per_m": 0.0045,
+      "max_completion_tokens": 943718,
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
@@ -98,11 +98,11 @@
       "vendor": "DeepSeek",
       "created_at": "2026-10-17T08:27:04+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.026,
-      "output_per_m": 0.26,
+      "input_per_m": 0.036,
+      "output_per_m": 0.5,
       "is_free": false,
-      "cache_read_per_m": 0.0013,
-      "max_completion_tokens": 384000,
+      "cache_read_per_m": 0.01,
+      "max_completion_tokens": 943718,
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model..."

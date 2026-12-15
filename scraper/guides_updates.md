@@ -1,14 +1,17 @@
 # 教程更新线索
 
-采集时间 2026-12-14 15:59 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-12-15 10:24 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
+
+本轮部分来源降级 · Import AI（降级 · https://importai.substack.com/feed：HTTP Error 403: Forbidden）
 
 ## 地区、支付与订阅
 
 关联教程 · [02-lesson-657ffec5712f](<../guides/02-lesson-657ffec5712f.md>)、[03-lesson-22ece7536789](<../guides/03-lesson-22ece7536789.md>)、[04-lesson-b101841fb51f](<../guides/04-lesson-b101841fb51f.md>)、[05-lesson-d8e774cab580](<../guides/05-lesson-d8e774cab580.md>)、[06-lesson-b077feb7f2ab](<../guides/06-lesson-b077feb7f2ab.md>)
 
-- [Ralio](<https://www.producthunt.com/products/ralio>) · Product Hunt · 2026-12-11 · 命中 payments
+- [Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements](<https://blog.cloudflare.com/terms-and-privacy-policy-update/>) · Cloudflare Blog · 2026-12-14 · 命中 Subscription
+- [Meet the new Gemini agent, built to stay steps ahead](<https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/>) · Google Gemini · 2026-12-14 · 命中 countries
 
 编辑核查 · 核对服务地区、付款入口及续费条件；涉及账户的反馈先找厂商依据。
 
@@ -25,8 +28,8 @@
 **[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功
 
 - [openai/codex · 0.177.4](<https://github.com/openai/codex/releases/tag/rust-v0.177.4>) · 订阅更新时间 2026-12-12 22:01 UTC。Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4
-- [openai/codex · 0.177.3](<https://github.com/openai/codex/releases/tag/rust-v0.177.3>) · 订阅更新时间 2026-12-11 23:28 UTC。New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( #67276 ) Bug Fixes Hide unsupported…
 
+- [Cline needs Scrollbars in chat area and in thinking area - and a stabile viewing area, which should not jump around](<https://github.com/cline/cline/issues/16108>) · GitHub · cline/cline · 2026-12-14 · 命中 WSL
 - [datasette-auth-atproto 0.1](<https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/>) · Simon Willison · 2026-12-12 · 命中 auth
 
 编辑核查 · 核对各工具的安装命令、认证入口与 WSL 排障步骤；版本号变化本身不代表安装命令失效。
@@ -38,11 +41,10 @@
 **[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功
 
 - [openai/codex · 0.177.4](<https://github.com/openai/codex/releases/tag/rust-v0.177.4>) · 订阅更新时间 2026-12-12 22:01 UTC。Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4
-- [openai/codex · 0.177.3](<https://github.com/openai/codex/releases/tag/rust-v0.177.3>) · 订阅更新时间 2026-12-11 23:28 UTC。New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( #67276 ) Bug Fixes Hide unsupported…
 
 **[anthropics/claude-code 官方发布](https://github.com/anthropics/claude-code/releases.atom)** · 成功
 
-- [anthropics/claude-code · v2.1.346](<https://github.com/anthropics/claude-code/releases/tag/v2.1.346>) · 订阅更新时间 2026-12-11 19:54 UTC。What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude…
+- [anthropics/claude-code · v2.1.347](<https://github.com/anthropics/claude-code/releases/tag/v2.1.347>) · 订阅更新时间 2026-12-14 19:55 UTC。What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an…
 
 **[cline/cline 官方发布](https://github.com/cline/cline/releases.atom)** · 成功 · 无符合条件的条目
 
@@ -51,10 +53,10 @@
 
 - [OpenHands/OpenHands · v1.54.0](<https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0>) · 订阅更新时间 2026-12-12 19:52 UTC。1.54.0 (2026-12-12) What's Changed Features feat(projects): keep Projects' own profiles out of normal conversations' pickers by @enyst in #20552 feat(git-panel): use the…
 
-- [Workflow pause persistence fails with UploadFileReferenceNotFoundError when runtime state contains a tool-file dify-file-ref](<https://github.com/langgenius/dify/issues/48539>) · GitHub · langgenius/dify · 2026-12-14 · 命中 Workflow
+- [Quoting Sarah Drasner](<https://simonwillison.net/2026/Dec/14/sarah-drasner/>) · Simon Willison · 2026-12-14 · 命中 sandboxes
+- [How teams across MIXI build software with Codex](<https://openai.com/business/customer-stories/mixi-codex>) · OpenAI News · 2026-12-14 · 命中 Codex
+- [At CodeRabbit, a designer turns ideas into software with Codex](<https://openai.com/business/customer-stories/coderabbit-design-production-codex>) · OpenAI News · 2026-12-14 · 命中 Codex
+- [Ollive AI keeps agents in check with the Decisions API and Codex](<https://openai.com/business/customer-stories/ollive-ai-decisions-api>) · OpenAI News · 2026-12-14 · 命中 Codex
 - [Searchlight](<https://www.producthunt.com/products/searchlight-3>) · Product Hunt · 2026-12-13 · 命中 Codex
-- [Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory](<https://www.youtube.com/watch?v=PEkRWqhBbl4>) · YouTube · AI Engineer · 2026-12-12 · 命中 sandbox
-- [\[AINews\] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode](<https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/>) · Latent Space · 2026-12-12 · 命中 Codex
-- [Audio and Video Understanding in GPT-6.3 Astra](<https://www.youtube.com/watch?v=DGDYHz6j2-8>) · YouTube · OpenAI · 2026-12-11 · 命中 Codex
 
 编辑核查 · 核对沙盒、审批、审查及自动执行示例；区分各工具的适用条件与行为差异。

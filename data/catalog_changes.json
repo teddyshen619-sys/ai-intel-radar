@@ -1,31 +1,50 @@
 {
-  "updated_at": "2026-12-14T15:59:23.079210+00:00",
-  "previous_updated_at": "2026-12-14T09:25:28.627919+00:00",
+  "updated_at": "2026-12-15T10:24:56.552600+00:00",
+  "previous_updated_at": "2026-12-14T15:59:23.079210+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
-  "new_free": [
-    "z-ai/glm-5.3:free"
-  ],
+  "new_free": [],
   "price_changes": [
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "field": "input_per_m",
+      "old": 0.15,
+      "new": 0.018,
+      "change_pct": -88.0
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "field": "output_per_m",
+      "old": 0.6,
+      "new": 0.3,
+      "change_pct": -50.0
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "field": "cache_read_per_m",
+      "old": 0.003,
+      "new": 0.0045,
+      "change_pct": 50.0
+    },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "field": "input_per_m",
-      "old": 0.3,
-      "new": 0.026,
-      "change_pct": -91.33
+      "old": 0.026,
+      "new": 0.036,
+      "change_pct": 38.46
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "field": "output_per_m",
-      "old": 1.2,
-      "new": 0.26,
-      "change_pct": -78.33
+      "old": 0.26,
+      "new": 0.5,
+      "change_pct": 92.31
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "field": "cache_read_per_m",
-      "old": 0.006,
-      "new": 0.0013,
-      "change_pct": -78.33
+      "old": 0.0013,
+      "new": 0.01,
+      "change_pct": 669.23
     }
   ],
   "expiring": []
