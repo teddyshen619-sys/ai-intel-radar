@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T10:24:56.552600+00:00",
+  "updated_at": "2026-12-16T06:12:27.044506+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -83,11 +83,11 @@
       "vendor": "DeepSeek",
       "created_at": "2026-12-14T12:23:00+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.018,
-      "output_per_m": 0.3,
+      "input_per_m": 0.3,
+      "output_per_m": 1.2,
       "is_free": false,
-      "cache_read_per_m": 0.0045,
-      "max_completion_tokens": 943718,
+      "cache_read_per_m": 0.006,
+      "max_completion_tokens": 393216,
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
@@ -98,10 +98,10 @@
       "vendor": "DeepSeek",
       "created_at": "2026-10-17T08:27:04+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.036,
-      "output_per_m": 0.5,
+      "input_per_m": 0.045,
+      "output_per_m": 0.25,
       "is_free": false,
-      "cache_read_per_m": 0.01,
+      "cache_read_per_m": 0.0025,
       "max_completion_tokens": 943718,
       "supports_tools": true,
       "expiration_date": null,
@@ -143,10 +143,10 @@
       "vendor": "DeepSeek",
       "created_at": "2026-08-12T15:42:44+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.55,
-      "output_per_m": 2.0,
+      "input_per_m": 1.32,
+      "output_per_m": 3.96,
       "is_free": false,
-      "cache_read_per_m": 0.3,
+      "cache_read_per_m": 0.044,
       "max_completion_tokens": 393216,
       "supports_tools": true,
       "expiration_date": null,
@@ -228,21 +228,6 @@
       "description": "Gemini Omni 1.2 Flash is Google's native multimodal video generation and editing model, the successor to Gemini Omni 1.1 Flash. It generates clips up to 15 seconds long with native..."
     },
     {
-      "id": "google/gemma-4-26b-a4b-it:free",
-      "name": "Google: Gemma 4 26B A4B  (free)",
-      "vendor": "Google",
-      "created_at": "2026-04-03T14:53:09+00:00",
-      "context_length": 262144,
-      "input_per_m": 0.0,
-      "output_per_m": 0.0,
-      "is_free": true,
-      "cache_read_per_m": null,
-      "max_completion_tokens": 32768,
-      "supports_tools": true,
-      "expiration_date": null,
-      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at..."
-    },
-    {
       "id": "liquid/lfm-3-1.7b:free",
       "name": "LiquidAI: LFM3-1.7B (free)",
       "vendor": "Liquid AI",
@@ -269,7 +254,7 @@
       "cache_read_per_m": null,
       "max_completion_tokens": 524288,
       "supports_tools": true,
-      "expiration_date": null,
+      "expiration_date": "2026-12-16",
       "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document..."
     },
     {
@@ -558,6 +543,21 @@
       "description": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suited..."
     },
     {
+      "id": "qwen/qwen3.8-flash-next",
+      "name": "Qwen: Qwen3.8 Flash Next",
+      "vendor": "Qwen",
+      "created_at": "2026-12-15T20:32:31+00:00",
+      "context_length": 262144,
+      "input_per_m": 0.15,
+      "output_per_m": 0.5,
+      "is_free": false,
+      "cache_read_per_m": 0.03,
+      "max_completion_tokens": 32768,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native..."
+    },
+    {
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
       "vendor": "Qwen",
@@ -618,21 +618,6 @@
       "description": "Qwen3.8 Omni Flash is an omni-modal reasoning model from Alibaba, the first Qwen model built around agentic capabilities with native audio-video understanding. It is suited for audio-video analysis and summarization,..."
     },
     {
-      "id": "qwen/qwen3.8-max-0902",
-      "name": "Qwen: Qwen3.8 Max (0902)",
-      "vendor": "Qwen",
-      "created_at": "2026-09-03T21:08:24+00:00",
-      "context_length": 1000000,
-      "input_per_m": 2.0,
-      "output_per_m": 6.0,
-      "is_free": false,
-      "cache_read_per_m": 0.25,
-      "max_completion_tokens": 131072,
-      "supports_tools": true,
-      "expiration_date": null,
-      "description": "Qwen3.8 Max 0902 is an updated snapshot of Qwen3.8 Max from Alibaba's Qwen team. It is a 2.4-trillion-parameter mixture-of-experts model that accepts text, image, and video input and returns text,..."
-    },
-    {
       "id": "recursive/flint-v1.1:free",
       "name": "Recursive: Flint 1.1 (free)",
       "vendor": "Recursive",
@@ -646,6 +631,21 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and..."
+    },
+    {
+      "id": "scaledown/toolcall-fast:free",
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "vendor": "Scaledown",
+      "created_at": "2026-12-15T17:48:18+00:00",
+      "context_length": 100000,
+      "input_per_m": 0.0,
+      "output_per_m": 0.0,
+      "is_free": true,
+      "cache_read_per_m": null,
+      "max_completion_tokens": 90000,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you..."
     },
     {
       "id": "scaledown/toolcall:free",
