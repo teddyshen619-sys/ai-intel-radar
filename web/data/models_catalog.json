@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:12:27.044506+00:00",
+  "updated_at": "2026-12-16T08:39:42.204366+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -228,6 +228,21 @@
       "description": "Gemini Omni 1.2 Flash is Google's native multimodal video generation and editing model, the successor to Gemini Omni 1.1 Flash. It generates clips up to 15 seconds long with native..."
     },
     {
+      "id": "google/gemma-4-26b-a4b-it:free",
+      "name": "Google: Gemma 4 26B A4B  (free)",
+      "vendor": "Google",
+      "created_at": "2026-04-03T14:53:09+00:00",
+      "context_length": 262144,
+      "input_per_m": 0.0,
+      "output_per_m": 0.0,
+      "is_free": true,
+      "cache_read_per_m": null,
+      "max_completion_tokens": 32768,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at..."
+    },
+    {
       "id": "liquid/lfm-3-1.7b:free",
       "name": "LiquidAI: LFM3-1.7B (free)",
       "vendor": "Liquid AI",
@@ -241,21 +256,6 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used..."
-    },
-    {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "vendor": "Meta",
-      "created_at": "2026-12-08T14:53:55+00:00",
-      "context_length": 1048576,
-      "input_per_m": 0.0,
-      "output_per_m": 0.0,
-      "is_free": true,
-      "cache_read_per_m": null,
-      "max_completion_tokens": 524288,
-      "supports_tools": true,
-      "expiration_date": "2026-12-16",
-      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document..."
     },
     {
       "id": "meta-llama/llama-guard-4-12b",

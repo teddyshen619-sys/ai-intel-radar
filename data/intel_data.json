@@ -1,87 +1,103 @@
 {
-  "updated_at": "2026-12-15T18:54:02+08:00",
+  "updated_at": "2026-12-16T16:45:42+08:00",
   "items": [
     {
-      "id": "ai-20261215-01",
-      "date": "2026-12-15",
+      "id": "ai-20261216-01",
+      "date": "2026-12-16",
       "channel": "INTEL",
       "type": "PRODUCT",
       "status": "URGENT",
-      "vendor": "OpenAI",
-      "priority": 98,
-      "impact": "ChatGPT 与 Codex macOS 桌面端用户、GUI 自动化开发者及无障碍交互群体",
-      "title": "OpenAI 发布实时语音控屏模式 Skydive（响应提速 17~26 倍）：告别截图回合制，OSWorld 单任务耗时从 11 分钟压至 2 分钟",
-      "value_tag": "实时视频流控屏 · 响应快 26 倍",
-      "tldr": "OpenAI 在 ChatGPT 与 Codex macOS 桌面客户端同步上线由新模型 GPT-6.1 Terra 驱动的实时电脑操控界面 Skydive（Windows 版即将推出）：将整个桌面以实时视频流结合原生音频 Token 直喂模型，话未说完即可同步点击执行，并正式将 Chat 与 Work 合并为单一连续对话体验。",
+      "vendor": "OpenAI / Broadcom / SemiAnalysis",
+      "priority": 97,
+      "impact": "大模型推理基础设施架构师、数据中心算力采购团队与 AI 芯片产业观察者",
+      "title": "OpenAI 首款自研芯片 Jalapeño 首秀 AgentX 基准：运行 816B 开源模型每瓦能效高达英伟达 Vera Rubin NVL72 的 17.1 倍",
+      "value_tag": "能效 17.1 倍 · 每兆瓦 2210 万 tok/s",
+      "tldr": "权威半导体机构 SemiAnalysis 披露，OpenAI 首次将其联合博通（Broadcom）研发的自研推理芯片 Jalapeño 送测多轮编码代理基准 AgentX：为证通用性特意选用 Meta 开源的 Muse Spark Open 816B（FP4），在同等 4.3 秒级 P90 延迟下跑出每兆瓦 2,210 万 tok/s 吞吐，能效比达英伟达下代旗舰 Vera Rubin NVL72 的 17.1 倍。",
       "details": [
-        "彻底淘汰“截图-等待-点击”旧范式：传统 Computer Use 每一步都需静态截屏上传后再请求下一帧，而 Skydive 基于专用模型 GPT-6.1 Terra 将整块桌面作为连续实时视频流输入，同时把用户语音直转为原生音频 Token；模型在动手操作的同时持续注视屏幕变化，甚至在用户半句口令尚未说完时即可提前移动光标并允许中途随时插话微调。",
-        "点击响应快 17~26 倍、实战耗时锐减八成：官方实测从屏幕像素变化到触发点击的反应速度在默认档位提速 17 倍、极速档位提速 26 倍；在 OSWorld 2.1 操作系统基准测试中，同等准确率下平均单任务完成时间直接从 11 分钟大幅压缩至约 2 分钟。",
-        "双客户端同步上线与 Chat/Work 界面合一：更新 macOS 版 ChatGPT 或 Codex 桌面应用后点击左下角头像旁新图标即可开启（工程师可直接用语音指挥其翻查云控制台或点测本地构建）；同日 ChatGPT 宣布取消 Chat 与 Work 模式割裂，支持在同一对话内无缝完成问答、建站、做幻灯片及 Instant 模式自动升档深层推理。"
+        "硬刚英伟达下代机柜的实测成绩单：在相近的端到端 P90 延迟约束下（Jalapeño 为 4.36 秒，Vera Rubin NVL72 为 4.39 秒），按每兆瓦机房配电功率折算，Jalapeño 实现了高达 2,210 万 tokens/秒/MW 的有效吞吐，而英伟达 Vera Rubin NVL72 为 129 万 tokens/秒/MW，峰值每瓦性能拉开 17.1 倍差距。",
+        "专选对手 Meta 816B 开源模型自证通用性：为打破外界对“ASIC 只能跑自家特定私有结构”的质疑，OpenAI 此次并未提交 GPT 系内部权重，而是直接在 FP4 精度下运行第三方开源巨无霸 Meta Muse Spark Open 816B 完成公开打榜。",
+        "聚合式推理设计与 AgentX 真实代理负载：不同于单轮问答跑分，AgentX 完整回放含前缀复用、高频工具调用与重度 KV 缓存瓶颈的多轮编码 Agent 会话；Jalapeño 由 OpenAI 联合博通快速流片，通过软硬协同的聚合式服务（Aggregated Serving）架构绕开昂贵的跨卡 KV 缓存搬运开销（分析师亦提醒 17.1x 系特定低延迟代理参数下的峰值优势，电力受限机房受益最显著）。"
       ],
       "action_snippet": "",
-      "source_platform": "OpenAI Official Blog",
-      "source_url": "https://openai.com/index/meet-skydive",
-      "metric_badge": "提速 17~26x · OSWorld 耗时 2 分钟",
+      "source_platform": "X (@SemiAnalysis_)",
+      "source_url": "https://x.com/SemiAnalysis_/status/2132922319513239687",
+      "metric_badge": "能效 17.1x Rubin · 22.1M tok/s/MW",
       "story": [
         {
-          "heading": "把“回合制战棋”改成“实时双人同屏”：GPT-6.1 Terra 终结桌面 Agent 慢半拍顽疾",
+          "heading": "用 Meta 的 816B 模型打英伟达的下一代机皇：OpenAI 自研芯片不再藏着掖着",
           "paragraphs": [
-            "过去一年里，各大厂商虽然纷纷亮出了桌面操控（Computer Use）功能，但在真实日常办公中几乎都沦为了“能看不能用”的玩具。根本瓶颈在于其底层交互循环：截取一张静态屏幕、发往云端推理、吐出一个坐标点击、再截下一张图确认结果——哪怕只是在网页表单里点选三个下拉框，人类自己动手只需五秒，看着 Agent 一帧帧卡顿摸索却要煎熬好几分钟。",
-            "北京时间 12 月 15 日凌晨，半年前由前 Workflow/Shortcuts 核心主创 Ari Weinstein 领衔的 OpenAI 桌面团队正式交出破局之作 Skydive。依靠全新底座 GPT-6.1 Terra 的原生音视频流式架构，桌面画面不再是一张张割裂的快照，而是以实时视频流连同麦克风原生音频流持续注入模型。当你开口说“往左一点……就停在这儿点开”时，模型已经在你说话的毫厘之间跟着屏幕动态修正了点击动作。这种全双工架构直接让屏幕变化到点击落下的延迟缩短了 17 至 26 倍，在权威桌面评测 OSWorld 2.1 上把原本耗时 11 分钟的流程一举压进 2 分钟以内。"
+            "传闻近两年的 OpenAI 与博通（Broadcom）联合造芯计划，终于在 2026 年岁末交出了第一份经过第三方硬核基准检验的实测答卷。北京时间 12 月 16 日，芯片分析机构 SemiAnalysis 在其全新的多轮智能体推理榜单 AgentX 上公布了 OpenAI 首款自研定制推理 ASIC——代号“Jalapeño（墨西哥辣椒）”的首秀数据，瞬间引爆半导体与 AI 基建圈。",
+            "最狠的一招在于测试模型的选择。过去云厂商推出自研芯片时，往往只敢拿高度定制的内部小模型晒分；OpenAI 此次为了证明 Jalapeño 并非只能伺候自家架构的偏科芯片，直接拿竞争对手 Meta 的 8160 亿参数开源旗舰 Muse Spark Open 816B（FP4 精度）上阵。在把端到端 P90 延迟严格锁死在约 4.36 秒的实战红线内后，每消耗 1 兆瓦数据中心电力，Jalapeño 每秒可吐出 2,210 万个 Token，而作为对比标尺的英伟达下一代机柜级旗舰 Vera Rubin NVL72 在 4.39 秒同等延迟下仅为 129 万个 Token，单位功耗产出悬殊达 17.1 倍。"
           ]
         },
         {
-          "heading": "直通 Codex 桌面端与合并 Chat/Work：桌面操作系统迎来语音副驾拐点",
+          "heading": "长程编码 Agent 引爆机房“供电墙”，软硬协同省掉 KV 缓存搬运税",
           "paragraphs": [
-            "相比单纯面向普通消费者的演示，OpenAI 此次同步将 Skydive 塞进 Codex 桌面客户端的举动更令开发者兴奋。在编写前端界面或排查云原生故障时，工程师无需再手写繁琐的 Playwright 脚本或反复复制报错堆栈，只需直接动嘴吩咐 Codex 自己点开刚编译好的本地窗口跑一遍交互，或者去复杂的 AWS/Cloudflare 后台翻找配置项，一旦发现方向偏离随时敲字或出声打断即可接管鼠标。",
-            "与此同时，OpenAI 同日宣布把此前拆分的 Chat（日常聊天）与 Work（复杂办公项目）重新合并回同一个极简会话窗口，并让 Instant 极速模式遇到难题时自动在后台拉起高阶推理。从底层音视频流控屏到顶层入口瘦身，桌面 AI 助手正在从“在侧边栏里教你怎么点鼠标的参谋”，真正蜕变为能与人类并肩共用同一块屏幕的实时执行者。"
+            "为什么一颗初出茅庐的定制推理芯片能在特定赛道上对通用 GPU 形成如此夸张的能效压制？核心秘密藏在负载形态的剧变里。传统单轮对话拼的是暴力浮点算力，而今天以 Codex 与 Claude Code 为代表的多轮编码 Agent，单次任务动辄跨越数十轮工具调用、反复挂载数十万字前缀上下文——真正卡死吞吐并烧掉海量电力的，早已不是矩阵乘法本身，而是频繁在分离节点与显存层级之间来回腾挪的巨型 KV 缓存。",
+            "据架构拆解，Jalapeño 针对这种高前缀复用负载专门定制了聚合式服务（Aggregated Serving）数据通路，从芯片底层免去了跨节点搬运 KV 缓存的高昂带宽税。尽管行业分析师指出 17.1 倍属于低延迟 Agent 甜点区下的峰值能效比、通用训练与多样化生态仍是英伟达难以撼动的护城河，但在全球核心数据中心普遍卡在“有钱买卡、无电扩容”的 2027 前夜，每一兆瓦配电多榨出十余倍的 Agent 并发能力，足以重塑头部实验室的算力成本底牌。"
           ]
         }
       ]
     },
     {
-      "id": "ai-20261215-02",
-      "date": "2026-12-15",
-      "channel": "RADAR",
-      "type": "BUG",
-      "status": "URGENT",
-      "vendor": "Vite / CISA / 编码工具安全预警",
-      "priority": 96,
-      "impact": "本地运行 Vite 开发服务器并安装 Claude Code、Codex、Antigravity 或 Gemini CLI 的全体开发者",
-      "title": "紧急安全警报：黑客正利用 Vite 高危漏洞（CVE-2026-140097，CVSS 9.1）定向窃取 Claude Code、Codex 与 Antigravity 登录凭证",
-      "value_tag": "在野定向盗号 · 速升 Vite 并查秘钥",
-      "tldr": "威胁情报机构 Lupovis 与美国 CISA 发出紧急预警：攻击者正大规模在野利用 Vite 开发服务器高危漏洞 CVE-2026-140097（CVSS 9.1）植入内存级后门端点，专门搜刮开发者本机的 Claude Code、OpenAI Codex、Google Antigravity 与 Gemini CLI 认证令牌及 SSH 私钥。",
-      "details": [
-        "漏洞成因与在野攻击规模：CVE-2026-140097（CVSS 9.1）源于 Vite 开发服务器对虚拟模块转义不当，允许攻击者注入任意代码并读取敏感文件；CISA 已将其列入“已知被利用漏洞目录（KEV）”并限期强制修复，安全团队在 7 小时内即捕获 3 个恶意植入变种及横跨 20 国 39 个网络的 48 个中继节点。",
-        "精准锁定四大 AI 编码助手与云凭证：恶意植入物会在受害开发者的本地 Vite 服务中挂载隐藏拦截端点执行远程 JS，定向提取 Claude Code 登录态、OpenAI Codex 认证 Token 以及 Google Antigravity 和 Gemini CLI 使用的 Google OAuth 令牌，同时顺手打包窃取云厂商密钥、Kubernetes 配置与 API 中转站密钥。",
-        "提权驻留链条与紧急自查指南：一旦开发机配置了免密 sudo 或暴露了 Docker Socket，木马会立即尝试提权至 Root，盗走宿主 SSH 私钥并写入攻击者公钥实现持久化驻留；请全体前端与全栈开发者立即将 Vite 升级至最新安全补丁版，严禁将本地 dev server 暴露至非受信网络（如盲开 --host 0.0.0.0），若曾暴露端口请立即轮换上述 AI 工具登录态与 SSH 密钥。"
-      ],
-      "action_snippet": "npm audit fix && grep -rn \"_sw_rpc\" node_modules/ ~/.ssh/authorized_keys",
-      "source_platform": "CSO Online / Lupovis / CISA",
-      "source_url": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
-      "metric_badge": "CVE-2026-140097 · CVSS 9.1 在野利用"
-    },
-    {
-      "id": "ai-20261215-04",
-      "date": "2026-12-15",
+      "id": "ai-20261216-02",
+      "date": "2026-12-16",
       "channel": "RADAR",
       "type": "DEAL",
       "status": "URGENT",
-      "vendor": "OpenRouter / DeepSeek / Google",
-      "priority": 92,
-      "impact": "调用 DeepSeek V4.1 Flash 的 API 用户与尚未迁移 gemini-4-argon 旧型号的 Google 开发者",
-      "title": "今日算力省钱与防扣费双预警：新版 DeepSeek-V4.1-Flash-1214 暴降 88% 至 $0.018/M（反比旧版更便宜），Google 今日停服 Argon 自动转高价档",
-      "value_tag": "1214 跌至 $0.018 · Argon 停服防坑",
-      "tldr": "上线不到 24 小时，昨晚开源的 DeepSeek-V4.1-Flash-1214 在 OpenRouter 输入价直降 88% 至 $0.018/M、输出腰斩至 $0.30/M，反超今日回调涨价的 1017 旧版成为全系性价比之王（官方同步首次证实该模型由英伟达 GPU 与华为昇腾 950DT 混合训练）；同日 Google 正式关停 gemini-4-argon 并默认将请求自动路由至高价 Carbon 档位。",
+      "vendor": "Google",
+      "priority": 96,
+      "impact": "macOS 与 Windows 桌面端办公用户及需要零成本桌面自动化工具的个人开发者",
+      "title": "Google 反击战：Mac 版 Gemini 电脑操控（Computer Use）正式全员免费开放，采用“后台虚拟窗口”不抢鼠标并直连苹果短信与邮件",
+      "value_tag": "Mac 控屏全员免费 · 不抢鼠标焦点",
+      "tldr": "距 OpenAI 发布 Skydive 仅隔一天，Google 宣布将上月原本仅限付费订阅的 macOS 版 Gemini 电脑操控功能正式转为免费开放（首批覆盖美、日、韩、印英语区）：首创在后台独立虚拟窗口中自动点选填表、完全不占用用户当前屏幕与光标，并原生打通苹果自带信息、邮件、备忘录与日历。",
       "details": [
-        "买新不买旧：OpenRouter 最新面板显示，能力暴涨的 deepseek/deepseek-v4.1-flash-1214 输入单价由 $0.15/M 狂降 88.0% 至 $0.018/M，输出单价降 50.0% 至 $0.30/M（缓存读取 $0.0045/M）；与此同时旧版 -1017 今日全线反弹（输入涨 38.46% 至 $0.036/M、输出涨 92.31% 至 $0.50/M、缓存暴涨 669% 至 $0.01/M），立刻将路由切至新版 -1214 可同时获得高出 22 分的编码性能与立省一半的账单。",
-        "官方首认英伟达 + 昇腾 950DT 跨芯联合训练：据财新今日披露，DeepSeek 首次公开确认 V4.1-Flash-1214 由 NVIDIA GPU 与华为昇腾 Ascend 950DT 国产算力芯片联合完成训练，与其前日开源双芯推理框架 DeepInfer 形成训练与推理全链路闭环。",
-        "Google 与 OpenAI 今日停服账单避坑：自 12 月 15 日起，Gemini API 正式退役旧预览型号 gemini-4-argon（及实验音乐端点 lyria-realtime-exp），未手动改代码的请求将被自动转发至昂贵的旗舰档 gemini-4-carbon（$4.00/$20.00），追求性价比的团队请立即显式改为 gemini-4-neon（$3/$15）或 hydrogen（$1.5/$7.5）；同日 OpenAI 亦正式关闭控制台自助微调（Self-Serve Fine-Tuning）面板。"
+        "电脑操控拆掉付费墙且不抢占当前光标：此前 11 月首发时需绑定付费 Google AI 订阅的 Computer Use 功能即日起在 macOS 客户端免费开放（首批发往美国、日本、韩国与印度英语环境）；不同于直接接管物理鼠标的设计，Gemini 会在后台拉起专属虚拟窗口完成跨软件点击、提取 PDF 参数填报网页表单或批量修图上架商品，用户可在聊天框实时预览进度而自己的主屏与鼠标丝毫不受干扰。",
+        "原生打通五大苹果系统应用（需人工确认防误发）：Mac 版现支持直连 Apple 日历、邮件（Mail）、信息（Messages）、备忘录（Notes）与提醒事项（Reminders），可自动从近期短信与邮件提取待办写入提醒、把备忘录行程转为日历并草拟会前邮件（所有外发或写入动作均强制要求用户二次点击确认），同时支持将本地文件夹与 CSV 直接一键转化为原生标签页预览的 PPT、表格或交互式小网页。",
+        "Windows 版同步迎来首轮大更：面向 PC 用户推送自 9 月上线以来的首次重磅升级，新增全局快捷键 Alt+G 悬浮迷你对话窗、实时单窗口画面共享分步陪练，以及在安全隔离沙盒内挂载并批量整理编辑本地文件夹的能力。"
       ],
-      "action_snippet": "deepseek/deepseek-v4.1-flash-1214",
-      "source_platform": "OpenRouter / Caixin / Google Cloud",
-      "source_url": "https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4.1-flash-1214",
-      "metric_badge": "1214 仅 $0.018/M · 速改 Argon 路由"
+      "action_snippet": "Alt+G (Gemini for Windows Mini Chat)",
+      "source_platform": "9to5Google / The Verge",
+      "source_url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
+      "metric_badge": "Mac 控屏 $0 免费 · 后台虚拟窗并行",
+      "story": [
+        {
+          "heading": "正面硬刚 OpenAI Skydive：一个追求“同屏极速抢鼠标”，一个主打“免费后台静默打工”",
+          "paragraphs": [
+            "就在昨天 OpenAI 凭借实时语音控屏模式 Skydive 刷屏科技圈后不到 24 小时，Google 迅速在桌面操作系统战场打出了针锋相对的免费牌。12 月 16 日，Google 正式宣布拆掉 macOS 版 Gemini 客户端“电脑操控（Computer Use）”的付费订阅门槛，直接向美、日、韩、印四地英语用户零成本敞开大门，将桌面 GUI Agent 的普及战瞬间推入免费肉搏阶段。",
+            "两家巨头在产品哲学上走出了截然不同的两条技术路线：OpenAI 的 Skydive 强调像真人副驾一样与你共用同一块屏幕、用 26 倍速实时移动你的指针；而 Google 则精准抓住了打工人“不想看着电脑被抢走没法干活”的痛点，让 Gemini 在一个完全独立的后台虚拟窗口里默默翻阅本地 PDF、打开浏览器比对运费报价、甚至在修图软件里批量处理人像。你的物理鼠标和主屏幕全程自由，只需偶尔扫一眼聊天框里的实时小窗画面即可。"
+          ]
+        },
+        {
+          "heading": "抄到苹果自家后院：零门槛接管 Apple 全家桶原生数据流",
+          "paragraphs": [
+            "除了免费放开后台控屏，Mac 版 Gemini 此次最令苹果生态用户意外的突破，是直接打通了 Apple Mail、Messages（iMessage 短信）、Notes 备忘录、Calendar 日历与 Reminders 提醒事项五大系统原生基座。无论是把短信里随口答应客户的跟进事项自动抠出来塞进提醒列表，还是把本地文件夹里的原始销售 CSV 导出表当场渲染成可交互的图表网页与 PowerPoint 演示稿，全都浓缩在同一个原生分栏窗口内完成（所有发送动作均保留强制人工确认锁）。",
+            "配合 Windows 客户端同步补齐的 Alt+G 全局悬浮呼出、窗口画面共享与本地文件夹安全沙盒读写，Google 显然意在赶在苹果下一代全能 Siri 明年姗姗来迟之前，用“跨平台一致 + 核心自动化全免费”的组合拳提前锁死桌面端高频办公入口。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-20261216-04",
+      "date": "2026-12-16",
+      "channel": "RADAR",
+      "type": "HACK",
+      "status": "URGENT",
+      "vendor": "OpenAI / Allstate",
+      "priority": 92,
+      "impact": "网关与 Web 服务器运维团队、企业蓝队安全负责人及 CVSS 漏洞评级体系制定者",
+      "title": "OpenAI 披露“动态怪异机编程”新攻击范式：GPT-6 Cyber 在高负载 NGINX 上实时改写载荷达成 100% 远程代码执行，美保险巨头承认遭 AI 攻瘫",
+      "value_tag": "高负载 100% 攻破 NGINX · 速升网关",
+      "tldr": "OpenAI 安全团队公开一项颠覆传统漏洞评估的实战测试：针对高并发流量下传统静态脚本屡屡失效的 NGINX HTTP/2 内存损坏漏洞（CVE-2026-123007），接入推理闭环的 GPT-6 Cyber 通过实时观察泄露堆内存动态改写攻击链，在重负载服务器上实现了 100% 稳定远程代码执行；同日美国保险巨头 Allstate 正式承认此前大规模系统瘫痪系 AI 驱动的网络攻击所致。",
+      "details": [
+        "传统静态 Exploit 失效场景被 AI 100% 打穿：针对此前由日本安全团队用 Codex 挖出的 NGINX HTTP/2 流控高危内存破坏漏洞（CVE-2026-123007），在真实客户端重负载流量冲击的 Rocky Linux 测试机上，由于并发请求不断打乱服务端堆内存布局，传统硬编码攻击脚本反复卡死失败；而 GPT-6 Cyber 在全部测试轮次中均实现了 100% 远程代码执行（RCE）。",
+        "动态怪异机编程（Dynamic Weird Machine Programming）：OpenAI 研究员 Dave Aitel 将这种把推理模型直接嵌入攻击运行时闭环的技术命名为“动态怪异机编程”——模型不再盲发固定载荷，而是边打边读取目标实时泄露的堆状态、现场量身定制下一步内存利用路径；官方警告大批过去因“生产环境堆布局不可控、难以稳定利用”而被降级暂缓修复的底层漏洞现已变成高危实战武器，强烈敦促运维团队立即升级 NGINX 并重估补丁优先级。",
+        "财富百强险企确认遭 AI 网络攻击致瘫：就在学术披露同日，美国保险业巨头 Allstate（好事达）在最新声明中首次承认，此前导致其核心技术系统大面积中断的事故确由“AI 驱动的网络攻击”引发（目前仍在排查波及范围，暂预计不构成重大财务冲击），同周 OpenAI、Anthropic 与 Meta 亦联合通报捣毁了滥用大模型诱骗外籍人员赴俄乌前线参战的跨境网络。"
+      ],
+      "action_snippet": "nginx -v  # 立即核查并修补 CVE-2026-123007 (HTTP/2 流控内存损坏漏洞)",
+      "source_platform": "X (@OpenAI)",
+      "source_url": "https://x.com/OpenAI/status/2132963443158511930",
+      "metric_badge": "高负载 NGINX 100% RCE · 动态堆适应"
     },
     {
       "id": "ai-20261122-01",
@@ -291,6 +307,44 @@
           "paragraphs": [
             "戏剧性的一幕发生在当天傍晚。当 Vakil 结束长达数小时的 AMS 董事会会议走出会议室时，离手稿公开仅仅过去了大约 8 个小时。他在原博文顶部紧急补充了一条更新：“已有数位人士联系我，报告了该拟议证明中存在的问题，这些问题是在不同 AI 模型的协助下识别出来的（identified with the assistance of different AI models）。”",
             "几乎同一时间，X 平台（如前 OpenAI 数学研究员 @AcerFur）与获得逾 2200 点支持的 Hacker News 讨论串中也陆续出现用前沿模型跑出反例或疑点的反馈。Vakil 明确表示，在所有提出的问题解决前该手稿不能被视为成立，他对证明策略最终是否正确亦不作保证。2026 年 11 月的这 24 小时因此留下了一组极具冲击力的时代对照：经数论名家历时数月人脑审校尚未拦下的人类手稿，在数小时内遭到 AI 辅助审稿工具定位硬伤；而被学者自嘲“人类读不完”的百万行 AI 生成证明，却先一步凭机器可编译的形式化契约跨过了第一道验证门槛。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-20261215-01",
+      "date": "2026-12-15",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "OpenAI",
+      "priority": 98,
+      "impact": "ChatGPT 与 Codex macOS 桌面端用户、GUI 自动化开发者及无障碍交互群体",
+      "title": "OpenAI 发布实时语音控屏模式 Skydive（响应提速 17~26 倍）：告别截图回合制，OSWorld 单任务耗时从 11 分钟压至 2 分钟",
+      "value_tag": "实时视频流控屏 · 响应快 26 倍",
+      "tldr": "OpenAI 在 ChatGPT 与 Codex macOS 桌面客户端同步上线由新模型 GPT-6.1 Terra 驱动的实时电脑操控界面 Skydive（Windows 版即将推出）：将整个桌面以实时视频流结合原生音频 Token 直喂模型，话未说完即可同步点击执行，并正式将 Chat 与 Work 合并为单一连续对话体验。",
+      "details": [
+        "彻底淘汰“截图-等待-点击”旧范式：传统 Computer Use 每一步都需静态截屏上传后再请求下一帧，而 Skydive 基于专用模型 GPT-6.1 Terra 将整块桌面作为连续实时视频流输入，同时把用户语音直转为原生音频 Token；模型在动手操作的同时持续注视屏幕变化，甚至在用户半句口令尚未说完时即可提前移动光标并允许中途随时插话微调。",
+        "点击响应快 17~26 倍、实战耗时锐减八成：官方实测从屏幕像素变化到触发点击的反应速度在默认档位提速 17 倍、极速档位提速 26 倍；在 OSWorld 2.1 操作系统基准测试中，同等准确率下平均单任务完成时间直接从 11 分钟大幅压缩至约 2 分钟。",
+        "双客户端同步上线与 Chat/Work 界面合一：更新 macOS 版 ChatGPT 或 Codex 桌面应用后点击左下角头像旁新图标即可开启（工程师可直接用语音指挥其翻查云控制台或点测本地构建）；同日 ChatGPT 宣布取消 Chat 与 Work 模式割裂，支持在同一对话内无缝完成问答、建站、做幻灯片及 Instant 模式自动升档深层推理。"
+      ],
+      "action_snippet": "",
+      "source_platform": "OpenAI Official Blog",
+      "source_url": "https://openai.com/index/meet-skydive",
+      "metric_badge": "提速 17~26x · OSWorld 耗时 2 分钟",
+      "story": [
+        {
+          "heading": "把“回合制战棋”改成“实时双人同屏”：GPT-6.1 Terra 终结桌面 Agent 慢半拍顽疾",
+          "paragraphs": [
+            "过去一年里，各大厂商虽然纷纷亮出了桌面操控（Computer Use）功能，但在真实日常办公中几乎都沦为了“能看不能用”的玩具。根本瓶颈在于其底层交互循环：截取一张静态屏幕、发往云端推理、吐出一个坐标点击、再截下一张图确认结果——哪怕只是在网页表单里点选三个下拉框，人类自己动手只需五秒，看着 Agent 一帧帧卡顿摸索却要煎熬好几分钟。",
+            "北京时间 12 月 15 日凌晨，半年前由前 Workflow/Shortcuts 核心主创 Ari Weinstein 领衔的 OpenAI 桌面团队正式交出破局之作 Skydive。依靠全新底座 GPT-6.1 Terra 的原生音视频流式架构，桌面画面不再是一张张割裂的快照，而是以实时视频流连同麦克风原生音频流持续注入模型。当你开口说“往左一点……就停在这儿点开”时，模型已经在你说话的毫厘之间跟着屏幕动态修正了点击动作。这种全双工架构直接让屏幕变化到点击落下的延迟缩短了 17 至 26 倍，在权威桌面评测 OSWorld 2.1 上把原本耗时 11 分钟的流程一举压进 2 分钟以内。"
+          ]
+        },
+        {
+          "heading": "直通 Codex 桌面端与合并 Chat/Work：桌面操作系统迎来语音副驾拐点",
+          "paragraphs": [
+            "相比单纯面向普通消费者的演示，OpenAI 此次同步将 Skydive 塞进 Codex 桌面客户端的举动更令开发者兴奋。在编写前端界面或排查云原生故障时，工程师无需再手写繁琐的 Playwright 脚本或反复复制报错堆栈，只需直接动嘴吩咐 Codex 自己点开刚编译好的本地窗口跑一遍交互，或者去复杂的 AWS/Cloudflare 后台翻找配置项，一旦发现方向偏离随时敲字或出声打断即可接管鼠标。",
+            "与此同时，OpenAI 同日宣布把此前拆分的 Chat（日常聊天）与 Work（复杂办公项目）重新合并回同一个极简会话窗口，并让 Instant 极速模式遇到难题时自动在后台拉起高阶推理。从底层音视频流控屏到顶层入口瘦身，桌面 AI 助手正在从“在侧边栏里教你怎么点鼠标的参谋”，真正蜕变为能与人类并肩共用同一块屏幕的实时执行者。"
           ]
         }
       ]
@@ -929,6 +983,28 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ai-20261215-02",
+      "date": "2026-12-15",
+      "channel": "RADAR",
+      "type": "BUG",
+      "status": "ACTIVE",
+      "vendor": "Vite / CISA / 编码工具安全预警",
+      "priority": 96,
+      "impact": "本地运行 Vite 开发服务器并安装 Claude Code、Codex、Antigravity 或 Gemini CLI 的全体开发者",
+      "title": "紧急安全警报：黑客正利用 Vite 高危漏洞（CVE-2026-140097，CVSS 9.1）定向窃取 Claude Code、Codex 与 Antigravity 登录凭证",
+      "value_tag": "在野定向盗号 · 速升 Vite 并查秘钥",
+      "tldr": "威胁情报机构 Lupovis 与美国 CISA 发出紧急预警：攻击者正大规模在野利用 Vite 开发服务器高危漏洞 CVE-2026-140097（CVSS 9.1）植入内存级后门端点，专门搜刮开发者本机的 Claude Code、OpenAI Codex、Google Antigravity 与 Gemini CLI 认证令牌及 SSH 私钥。",
+      "details": [
+        "漏洞成因与在野攻击规模：CVE-2026-140097（CVSS 9.1）源于 Vite 开发服务器对虚拟模块转义不当，允许攻击者注入任意代码并读取敏感文件；CISA 已将其列入“已知被利用漏洞目录（KEV）”并限期强制修复，安全团队在 7 小时内即捕获 3 个恶意植入变种及横跨 20 国 39 个网络的 48 个中继节点。",
+        "精准锁定四大 AI 编码助手与云凭证：恶意植入物会在受害开发者的本地 Vite 服务中挂载隐藏拦截端点执行远程 JS，定向提取 Claude Code 登录态、OpenAI Codex 认证 Token 以及 Google Antigravity 和 Gemini CLI 使用的 Google OAuth 令牌，同时顺手打包窃取云厂商密钥、Kubernetes 配置与 API 中转站密钥。",
+        "提权驻留链条与紧急自查指南：一旦开发机配置了免密 sudo 或暴露了 Docker Socket，木马会立即尝试提权至 Root，盗走宿主 SSH 私钥并写入攻击者公钥实现持久化驻留；请全体前端与全栈开发者立即将 Vite 升级至最新安全补丁版，严禁将本地 dev server 暴露至非受信网络（如盲开 --host 0.0.0.0），若曾暴露端口请立即轮换上述 AI 工具登录态与 SSH 密钥。"
+      ],
+      "action_snippet": "npm audit fix && grep -rn \"_sw_rpc\" node_modules/ ~/.ssh/authorized_keys",
+      "source_platform": "CSO Online / Lupovis / CISA",
+      "source_url": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+      "metric_badge": "CVE-2026-140097 · CVSS 9.1 在野利用"
     },
     {
       "id": "ai-20261214-09",
@@ -2254,6 +2330,28 @@
       "source_url": "https://github.com/langgenius/dify/releases/tag/1.20.0"
     },
     {
+      "id": "ai-20261216-03",
+      "date": "2026-12-16",
+      "channel": "INTEL",
+      "type": "MODEL",
+      "status": "ACTIVE",
+      "vendor": "Google DeepMind / Cloudflare",
+      "priority": 93,
+      "impact": "构建高并发 Agent 路由网关、多模态风控护栏与 RAG 重排序管线的后端团队",
+      "title": "毫秒级判决模型赛道升温：Google 发布 Gemini Decision 2（$0.10/M 零输出费登顶榜单），Cloudflare 斩获 86 亿美元 AI CPU 算力大单并开源 Clef 2",
+      "value_tag": "120ms 零输出费 · 86 亿美元 CPU 大单",
+      "tldr": "Google DeepMind 上线新一代多模态判决模型 Gemini Decision 2，维持 $0.10/M 输入且输出完全免费的地板价，将端到端延迟压至 120~170ms 并以 79 分并列登顶 AA 判决榜首；同期 Cloudflare 开源基于 Qwen4-MoE 的百毫秒判决模型 Clef 2，并宣布签下长达 7 年、总额超 86 亿美元的 AI 专属 CPU 基建巨额合同。",
+      "details": [
+        "Gemini Decision 2 加量不加价登顶：现已在 AI Studio 与 Gemini API 开放（上月发布以来 API 累计判决量已破 300 亿次），维持 $0.10/百万输入 Token、$0 输出 Token 定价；端到端延迟压低至 120~170 ms，在 Artificial Analysis Decision Index 以 79 分并列第一，支持单次喂入最高 256K 上下文（含文本、PDF、音频与视频帧）并在一步之内并发返回数百道是非题、多选题或量表打分的精确概率，极适合点击前屏幕状态校验与 RAG 重排序。",
+        "Cloudflare 开源 Clef 2 判决模型（Apache 2.0）：基于阿里最新 Qwen4 MoE 底座打造，支持 64K 上下文及单次并入最多 32 张图片做确定性概率路由，长输入速度较初代提升最高 2.7 倍（响应约 100 ms），权重已在 Hugging Face 开源，Workers AI 托管定价为 $0.24/M 输入、输出同样 $0 免费。",
+        "Cloudflare 签下 86 亿美元七年 AI CPU 巨单：Cloudflare 同步披露与一家未具名美国头部 AI 实验室达成总额超 86 亿美元的 7 年期协议（含 79 亿美元单租户专属通用 CPU 算力合同及超 7.5 亿美元云服务池，年均超 12 亿美元，公司为此将在 2026 末至 2027 前置投入约 23 亿美元资本开支），印证百亿级自主 Agent 并发调度正引爆除 GPU 外的超高密度通用 CPU 需求。"
+      ],
+      "action_snippet": "gemini-decision-2",
+      "source_platform": "Google Official AI Blog",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "metric_badge": "120~170ms · $0.10/M 零输出费"
+    },
+    {
       "id": "ai-20261210-04",
       "date": "2026-12-08",
       "channel": "INTEL",
@@ -2717,6 +2815,28 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ai-20261215-04",
+      "date": "2026-12-15",
+      "channel": "RADAR",
+      "type": "DEAL",
+      "status": "ACTIVE",
+      "vendor": "OpenRouter / DeepSeek / Google",
+      "priority": 92,
+      "impact": "调用 DeepSeek V4.1 Flash 的 API 用户与尚未迁移 gemini-4-argon 旧型号的 Google 开发者",
+      "title": "今日算力省钱与防扣费双预警：新版 DeepSeek-V4.1-Flash-1214 暴降 88% 至 $0.018/M（反比旧版更便宜），Google 今日停服 Argon 自动转高价档",
+      "value_tag": "1214 跌至 $0.018 · Argon 停服防坑",
+      "tldr": "上线不到 24 小时，昨晚开源的 DeepSeek-V4.1-Flash-1214 在 OpenRouter 输入价直降 88% 至 $0.018/M、输出腰斩至 $0.30/M，反超今日回调涨价的 1017 旧版成为全系性价比之王（官方同步首次证实该模型由英伟达 GPU 与华为昇腾 950DT 混合训练）；同日 Google 正式关停 gemini-4-argon 并默认将请求自动路由至高价 Carbon 档位。",
+      "details": [
+        "买新不买旧：OpenRouter 最新面板显示，能力暴涨的 deepseek/deepseek-v4.1-flash-1214 输入单价由 $0.15/M 狂降 88.0% 至 $0.018/M，输出单价降 50.0% 至 $0.30/M（缓存读取 $0.0045/M）；与此同时旧版 -1017 今日全线反弹（输入涨 38.46% 至 $0.036/M、输出涨 92.31% 至 $0.50/M、缓存暴涨 669% 至 $0.01/M），立刻将路由切至新版 -1214 可同时获得高出 22 分的编码性能与立省一半的账单。",
+        "官方首认英伟达 + 昇腾 950DT 跨芯联合训练：据财新今日披露，DeepSeek 首次公开确认 V4.1-Flash-1214 由 NVIDIA GPU 与华为昇腾 Ascend 950DT 国产算力芯片联合完成训练，与其前日开源双芯推理框架 DeepInfer 形成训练与推理全链路闭环。",
+        "Google 与 OpenAI 今日停服账单避坑：自 12 月 15 日起，Gemini API 正式退役旧预览型号 gemini-4-argon（及实验音乐端点 lyria-realtime-exp），未手动改代码的请求将被自动转发至昂贵的旗舰档 gemini-4-carbon（$4.00/$20.00），追求性价比的团队请立即显式改为 gemini-4-neon（$3/$15）或 hydrogen（$1.5/$7.5）；同日 OpenAI 亦正式关闭控制台自助微调（Self-Serve Fine-Tuning）面板。"
+      ],
+      "action_snippet": "deepseek/deepseek-v4.1-flash-1214",
+      "source_platform": "OpenRouter / Caixin / Google Cloud",
+      "source_url": "https://openrouter.ai/models?q=deepseek%2Fdeepseek-v4.1-flash-1214",
+      "metric_badge": "1214 仅 $0.018/M · 速改 Argon 路由"
     },
     {
       "id": "ai-20261214-10",
@@ -3518,6 +3638,28 @@
       "source_url": "https://github.com/open-webui/open-webui/issues/34646"
     },
     {
+      "id": "ai-20261216-05",
+      "date": "2026-12-16",
+      "channel": "INTEL",
+      "type": "MODEL",
+      "status": "ACTIVE",
+      "vendor": "Google DeepMind",
+      "priority": 90,
+      "impact": "音乐制作人、游戏与影视配乐团队及调用 Gemini 多模态生成 API 的音视频平台",
+      "title": "Google DeepMind 发布编曲级音乐大模型 Lyria 4：先列分轨时间轴大纲再生成，支持哼唱起步、单音轨局部重编与保留原声跨语种翻唱",
+      "value_tag": "先列大纲再谱曲 · 分轨无损局部重编",
+      "tldr": "Google 正式推出新一代音乐创作与协同制作模型 Lyria 4（同步登陆新版 Google Flow Music、AI Studio 与 Gemini API）：彻底告别盲盒式一次性抽卡，首创“先规划带时间戳的曲式/BPM/配器大纲再生成最长 5 分钟曲目”，支持上传哼唱或吉他片段锚定编曲、局部替换伴奏分轨以及不改歌手音色语调的跨语种歌词翻译。",
+      "details": [
+        "先写结构大纲与局部窗口无损精修：不同于以往从头刷到尾的黑盒生歌，Lyria 4 在发声前会先规划出涵盖前奏、铺垫、主歌、副歌、桥段到尾声的完整时间戳大纲（含 BPM、曲风、乐器编制与歌词，单曲时长覆盖 45 秒至 5 分钟）；试听后可直接用对话针对某几秒的歌词或器乐过门单独重做，其余段落保持纹丝不动。",
+        "提示词级分轨抽换（Stem Editing）与保音色译配：支持通过自然语言单独提取、替换或重配人声周围的伴奏分轨（例如完整保留原唱人声采样、仅将木吉他民谣伴奏一键翻编为电子夜店混音或 R&B 律动），并新增“保留原歌手嗓音音色、旋律走向与节拍韵律”的副歌/全曲跨语种歌词翻译演唱。",
+        "哼唱与手机录音即插即用及开放渠道：创作者可随手上传一段手机哼唱旋律、5~20 秒风格参考切片或自编鼓点/吉他 Loop 作为锚点逐层叠加配器；现已全功能上线全端改版为连续对话界面的 Google Flow Music（同日 AI Ultra 亦开启多镜头成片代理 Google Flow Agent 预览），开发者可直接在 Google AI Studio 与 Gemini API 调用。"
+      ],
+      "action_snippet": "",
+      "source_platform": "9to5Google / Google DeepMind",
+      "source_url": "https://9to5google.com/2026/12/15/lyria-4-music/",
+      "metric_badge": "最长 5 分钟单曲 · 分轨精修 · 哼唱锚定"
+    },
+    {
       "id": "ai-20261215-05",
       "date": "2026-12-15",
       "channel": "INTEL",
@@ -3979,6 +4121,28 @@
       "action_snippet": "export CLAUDE_CODE_DISABLE_DEFERRED_TOOL_RESUME=1",
       "source_platform": "GitHub Releases",
       "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328"
+    },
+    {
+      "id": "ai-20261216-06",
+      "date": "2026-12-16",
+      "channel": "REVIEW",
+      "type": "BENCHMARK",
+      "status": "ACTIVE",
+      "vendor": "Artificial Analysis / DeepSeek",
+      "priority": 89,
+      "impact": "选型开源权重模型的架构师、GitHub Copilot 企业用户与 OpenRouter 成本敏感型团队",
+      "title": "Artificial Analysis 放榜：DeepSeek V4.1 Flash 1214 跃居全球开源模型第二（仅次于已入驻 GitHub Copilot 的 Kimi K3.1 Pro），OpenRouter 价格隔夜回调 16 倍",
+      "value_tag": "开源榜高居第二 · 1214 隔夜涨回 $0.30",
+      "tldr": "独立评测机构 Artificial Analysis 公布 v5.0.2 最新智能指数：刚开源的轻量级 DeepSeek-V4.1-Flash-1214 拿下 41 分，跃居全球开源权重总榜第二，仅次于 3 万亿参数级且刚正式接入 GitHub Copilot 的月之暗面 Kimi K3.1 Pro；同时提醒开发者注意 OpenRouter 上 -1214 昨日 $0.018 闪促已结束并大幅回调至 $0.30/$1.20。",
+      "details": [
+        "开源双雄格局与上下文撞墙提醒：在 Artificial Analysis Intelligence Index v5.0.2 全项盲测中，DeepSeek-V4.1-Flash-1214 综合得分升至 41 分，稳坐全球开源模型第二把交椅（评测方亦指出部分超长推理题因触及上下文上限对总分略有拖累）；榜首 Kimi K3.1 Pro 则于 12 月 15 日正式官宣集成进 GitHub Copilot 供全球开发者直接选用。",
+        "OpenRouter 隔夜暴涨 16 倍预警（切勿沿用昨日闪促预算）：昨日一度低至 $0.018/M 输入、$0.30/M 输出的 deepseek/deepseek-v4.1-flash-1214 今日已恢复至输入 $0.30/M、输出 $1.20/M、缓存 $0.006/M（涨幅逾 16 倍），旗舰 deepseek-v4-pro-0813 亦大幅上调至 $1.32/$3.96；当前低价主力需切回 $0.045/$0.25 的 -1017 快照或 $0.05/$0.48 的标准别名。",
+        "Gemma 4 26B MoE 重返免费池：对于预算归零的批处理任务，OpenRouter 今日重新上架免费端点 google/gemma-4-26b-a4b-it:free（4B 激活参量、256K 上下文、32K 输出，$0/$0），可与 z-ai/glm-5.3:free 互补分流。"
+      ],
+      "action_snippet": "google/gemma-4-26b-a4b-it:free",
+      "source_platform": "X (@ArtificialAnlys)",
+      "source_url": "https://x.com/ArtificialAnlys/status/2132946751778955542",
+      "metric_badge": "AA 开源总榜 #2 · 1214 回调至 $0.30/M"
     },
     {
       "id": "ai-20261214-11",
@@ -4820,6 +4984,28 @@
       "action_snippet": "",
       "source_platform": "Simon Willison",
       "source_url": "https://simonwillison.net/2026/Nov/18/llm-gemini/"
+    },
+    {
+      "id": "ai-20261216-07",
+      "date": "2026-12-16",
+      "channel": "INTEL",
+      "type": "POLICY",
+      "status": "ACTIVE",
+      "vendor": "OpenAI",
+      "priority": 87,
+      "impact": "ChatGPT 付费订阅兼 Codex 开发者、企业物理保密安防团队及原 Prism 用户",
+      "title": "GPT-6.3 Astra 实测曝惊人物理侧信道能力（背屏视频十次内猜中 80% 手机密码、20 分钟拼原碎纸机文件），ChatGPT 与 Codex 正式合并共享配额池",
+      "value_tag": "背屏猜密码 · 聊天与 Codex 共用额度",
+      "tldr": "多项社区安全实测显示 GPT-6.3 Astra 具备极强的物理还原能力：在手机屏幕完全被遮挡的录像中前 10 次即猜中 4/5 的锁屏密码，且仅凭俯拍扫描图 20 分钟便完美复原四份横切保密碎纸机文件；政策面上 OpenAI 正式将 Chat、Work 与 Codex 并入同一共享用量池（另：其宣称攻克比尔猜想的声明尚未经数学界独立验证）。",
+      "details": [
+        "挡住屏幕也能破译密码与 20 分钟还原保密碎纸：评测团队 DesignArena 实测发现，即便拍摄角度完全看不到手机屏幕画面，GPT-6.3 Astra 仅凭手部微动作与声画线索，在 5 段测试视频中有 4 段都在前 10 次尝试内精准猜中真实手机密码；另一名开发者将 4 份未知文档送入保密级横切碎纸机（cross-cut shredder）粉碎后仅拍了一张碎片俯视图喂给 6.3 Astra，模型在零背景提示下仅用 20 分钟便分毫不差地拼回全部四份原件。",
+        "ChatGPT 与 Codex 统一合并配额账本（HN 热议 150 赞）：随界面合一落地，OpenAI 更新计费规则——Instant 极速文本问答维持无限量，但网页端高阶推理、语音生图与 Codex 编码代理任务现正式从同一个合并共享配额池（shared usage pool）中扣减；此外 OpenAI 已提前下线迁移其 Prism LaTeX 协作空间，用户须在数据彻底删除前尽快导出残留工程文件。",
+        "比尔猜想（Beal Conjecture）突破宣称提示（单方公布 / 尚未验证）：OpenAI 近日亦对外宣称旗下 AI 成功证明了悬赏百万美元的数论难题“比尔猜想”，但多位独立数学家已公开指出该结果尚未经过正式同行评审与社区级形式化检验，现阶段仍属单方宣称。"
+      ],
+      "action_snippet": "",
+      "source_platform": "X (@Intelligence_ai)",
+      "source_url": "https://x.com/Intelligence_ai/status/2132995321836052915",
+      "metric_badge": "4/5 背屏猜中密码 · 20 分钟复原碎纸"
     },
     {
       "id": "ai-20261215-06",
@@ -5681,6 +5867,28 @@
       "action_snippet": "",
       "source_platform": "Hacker News",
       "source_url": "https://www.cs.cmu.edu/learn/"
+    },
+    {
+      "id": "ai-20261216-08",
+      "date": "2026-12-16",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "Anthropic",
+      "priority": 85,
+      "impact": "在企业网关后运行 Claude Code 的开发团队及关注 AI 基建与第三方监管立法的从业者",
+      "title": "Claude Code 紧急推送 v2.1.348 修复网关 403 断连与 13 次连发故障并新增图片附件钩子，Anthropic 签下 19 亿美元悉尼独栋算力中心长约",
+      "value_tag": "修复网关 403 回归 · 19 亿美元算力扩建",
+      "tldr": "Anthropic 发布 Claude Code v2.1.348，紧急修复昨日 2.1.347 引入的企业网关拒绝新 Beta 请求头致全量 403 报错、自动模式连发 13 次重复请求及短断网丢失 HTTP MCP 工具等严重回归，并新增 UserPromptSubmit 图文附件钩子；同周公司豪掷约 19 亿美元包下悉尼 55MW 数据中心 15 年租约，并倡议立法强制派驻独立核查机构。",
+      "details": [
+        "紧急修复多项 2.1.347 网关与回滚回归故障：v2.1.348 解决了企业云代网关拦截新 Beta Header 导致新模型每条消息必报 403、网关返回 400/422 时 auto 模式抽风重发多达 13 次、短暂网络抖动后 HTTP MCP 服务端工具列表清空，以及压缩会话（compaction）后立即恢复会话会覆盖早期文件备份导致代码回滚错乱的致命隐患。",
+        "多模态提交钩子、配置损毁自愈与 Windows 防删锁：UserPromptSubmit 钩子现可直接接收随提问发送的图片与文档路径列表；新增环境变量 CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP 让无头模式在 ~/.claude.json 损坏时自动从最近完好备份恢复而不直接崩溃；全屏模式补齐键盘选词与打开链接快捷键（Shift+Left / Ctrl+]），并为 Windows Git Bash 补上了直接输入 rm 删除家目录的拦截锁。",
+        "19 亿美元包场澳洲算力与驻场监管立法倡议：基建与政策面上，Anthropic 与澳洲 Macquarie Technology 签下为期 15 年、总值逾 30 亿澳元（约 19 亿美元）的独家承租大单，包下悉尼 55 兆瓦 IC3 SuperWest 数据中心（刺激后者股价单日暴涨约 40%）；同时正式发布七项立法原则，呼吁各国政府在 2027 年立法强制要求前沿 AI 实验室内部直接派驻“独立核查组织（IVOs）”驻场审计灾难性风险。"
+      ],
+      "action_snippet": "CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP=1",
+      "source_platform": "GitHub (anthropics/claude-code)",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "metric_badge": "v2.1.348 救火更新 · 55MW 悉尼算力长约"
     },
     {
       "id": "ai-20261214-13",
