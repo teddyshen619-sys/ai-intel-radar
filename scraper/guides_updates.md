@@ -1,6 +1,6 @@
 # 教程更新线索
 
-采集时间 2026-12-16 08:39 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-12-16 16:00 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
 
@@ -28,9 +28,9 @@
 
 - [openai/codex · 0.178.0](<https://github.com/openai/codex/releases/tag/rust-v0.178.0>) · 订阅更新时间 2026-12-15 22:15 UTC。New Features New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try in this thread to switch without changing your…
 
+- [Adobe will let Photoshop and Lightroom users turn off generative AI](<https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/>) · TechCrunch AI · 2026-12-16 · 命中 authenticity
+- [You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers](<https://blog.cloudflare.com/oidc-workers-bindings/>) · Cloudflare Blog · 2026-12-16 · 命中 Authenticate
 - [issue: Artifacts that use tools show a blank page in Firefox](<https://github.com/open-webui/open-webui/issues/36459>) · GitHub · open-webui/open-webui · 2026-12-16 · 命中 Installation
-- [issue: Dragging the Colors picker on iOS leaves the page seconds behind](<https://github.com/open-webui/open-webui/issues/36454>) · GitHub · open-webui/open-webui · 2026-12-16 · 命中 Installation
-- [Fujifilm issues warning as vibe-coded firmware goes viral](<https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software>) · The Verge AI · 2026-12-15 · 命中 install
 - [Cline needs Scrollbars in chat area and in thinking area - and a stabile viewing area, which should not jump around](<https://github.com/cline/cline/issues/16108>) · GitHub · cline/cline · 2026-12-14 · 命中 WSL
 - [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](<https://huggingface.co/papers/2612.22951>) · Hugging Face Daily Papers · 2026-12-14 · 命中 authored
 
@@ -55,10 +55,10 @@
 **[OpenHands/OpenHands 官方发布](https://github.com/OpenHands/OpenHands/releases.atom)** · 成功 · 无符合条件的条目
 
 
+- [How Deutsche Telekom is transforming telecommunications with OpenAI](<https://www.youtube.com/watch?v=AcJdHN6pkE8>) · YouTube · OpenAI · 2026-12-16 · 命中 Codex
+- [From ideas to working prototypes in hours \| Deutsche Telekom’s Khaoula Ben Chabaane](<https://www.youtube.com/watch?v=JGBJpRMZ7iQ>) · YouTube · OpenAI · 2026-12-16 · 命中 Codex
+- [Masked secret environment variables from GET /workflows/draft/environment-variables overwrite stored secrets on POST round-trip](<https://github.com/langgenius/dify/issues/48666>) · GitHub · langgenius/dify · 2026-12-16 · 命中 workflows
+- [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>) · OpenAI News · 2026-12-16 · 命中 Codex
 - [Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog](<https://www.youtube.com/watch?v=bQp756z71R0>) · YouTube · AI Engineer · 2026-12-15 · 命中 sandboxed
-- [How CodeRabbit’s ASCII rabbit came to life with Codex](<https://www.youtube.com/shorts/wSk3_fZnWbw>) · YouTube · OpenAI · 2026-12-15 · 命中 Codex
-- [How a CodeRabbit designer used Codex to ship on day one](<https://www.youtube.com/watch?v=FL5Gp-2FZyk>) · YouTube · OpenAI · 2026-12-15 · 命中 Codex
-- [Designing a Drone from Scratch with Codex](<https://www.youtube.com/watch?v=lmYbIq5JTno>) · YouTube · OpenAI · 2026-12-15 · 命中 Codex
-- [ChatGPT: Chat, Work and Codex now share usage limits](<https://help.openai.com/en/articles/6825453-chatgpt-release-notes>) · Hacker News · 2026-12-15 · 命中 Codex
 
 编辑核查 · 核对沙盒、审批、审查及自动执行示例；区分各工具的适用条件与行为差异。

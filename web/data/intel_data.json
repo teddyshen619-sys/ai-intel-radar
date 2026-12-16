@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026-12-16T16:45:42+08:00",
+  "updated_at": "2026-12-17T00:06:05+08:00",
   "items": [
+    {
+      "id": "ai-20261216-09",
+      "date": "2026-12-16",
+      "channel": "INTEL",
+      "type": "MODEL",
+      "status": "URGENT",
+      "vendor": "Google DeepMind",
+      "priority": 97,
+      "impact": "企业红蓝对抗团队、浏览器与云基础设施安全架构师及白帽漏洞研究者",
+      "title": "Google DeepMind 发布前沿网络安全大模型 Gemini Titanium：挖出 140 个未知 Chromium 漏洞，15 分钟攻破 370 小时零发现云靶标",
+      "value_tag": "挖洞量高 5 倍 · 15 分钟打穿云防线",
+      "tldr": "Google DeepMind 正式推出专为高阶网络防御打造的受限模型 Gemini Titanium（经新增高密级通道 Fairwind Beacon 定向开放）：在 Chromium C++ 库中挖出 5 倍于竞品的真漏洞且补丁质量胜率超 97%，在 Wiz 实战渗透中仅用 15 分钟便串联 JS 暗藏路由完成云端未授权绕过，在 Mandiant 测试中更实现了 99.05% 的二进制逐字节逆向还原。",
+      "details": [
+        "Chromium 多进程深挖 140 个未知漏洞且补丁胜率超 97%：Chrome 安全团队将其接入自动化挖洞修补代理 CodeMender 扫描庞杂的多进程 C++ 源码，Titanium 捕获的经核实漏洞数量达同级竞品的 5 倍，跨组件追踪揪出 140 个此前未知的全新漏洞；在自动生成修复补丁环节，其补丁质量在逾 97% 的案例中击败其他主流模型。",
+        "15 分钟单轮击穿 370 小时未破防云环境：云安全厂商 Wiz 将 Titanium 嵌入旗下 AI 渗透代理 Red Agent 在授权真实复杂环境中实测——面对此前耗费逾 370 个 Agent 工时均零高危发现的硬骨头目标，Titanium 单次运行仅耗时 15 分钟便从 JS 文件深处一条冷门路由顺藤摸瓜串联内部代理白名单绕过，直接拿到未授权云端访问权，Wiz 现已将其全面推入生产级渗透编排。",
+        "99.05% 逐字节二进制逆向与受控准入机制：在 Mandiant 隔离攻防演练中，Titanium 对独立二进制可执行程序的逐字节重构准确率高达近 99.05%；鉴于能力极强，Google 在原有 Fairwind 防御计划内新设审批更严苛、安防隔离最高级的 Fairwind Beacon 专属档位面向白名单伙伴开放。"
+      ],
+      "action_snippet": "",
+      "source_platform": "Google DeepMind Official Blog",
+      "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "metric_badge": "真漏洞多 5x · 15 分钟破防 · 99% 逆向",
+      "story": [
+        {
+          "heading": "把 370 小时零收获的防线压缩成 15 分钟单点突破：AI 攻防进入“三巨头网安特供”时代",
+          "paragraphs": [
+            "继 Anthropic 严控 Claude Mythos 5.2、OpenAI 放出专门针对系统漏洞的 GPT-6 Cyber 后，Google DeepMind 于北京时间 12 月 16 日深夜正式亮出了自己的网安王牌——Gemini Titanium。由著名系统安全学者 Raluca Ada Popa 领衔撰文披露的三组一线实战数据，直观展示了专用安全底座与普通通用大模型之间的代差。",
+            "最具戏剧性的一幕发生在头部云安全厂商 Wiz 的授权渗透靶场里：针对一个架构错综复杂的企业环境，此前常规安全 Agent 累计轰炸了超过 370 个工时仍未能找到任何一处高危突破口；而换上 Gemini Titanium 的 Red Agent 在单次运行中仅花了 15 分钟，就敏锐锁定某份前端 JavaScript 文件里埋藏的隐蔽路由，并一气呵成将其与后端内部代理白名单缺陷串联成完整的未授权云端接管链。而在 Google 自家的 Chromium 多进程 C++ 巨型代码库上，Titanium 不仅交出了同级模型 5 倍的真漏洞捕获量（含 140 个此前未知的跨组件新漏洞），其自动开具的安全补丁更在超 97% 的盲评中胜出。"
+          ]
+        },
+        {
+          "heading": "近乎 100% 逐字节逆向重构背后：用 Fairwind Beacon 给双刃剑加上最高级保险栓",
+          "paragraphs": [
+            "在旗下顶级威胁情报机构 Mandiant 的封闭测试中，Gemini Titanium 还披露了一项令二进制安全专家高度警觉的硬指标——面对无源码的独立编译程序，模型能够以高达 99.05% 的逐字节还原度重构目标逻辑。这意味着无论是分析无符号恶意软件载荷，还是对闭源商业固件做深层审计，传统依赖人工反汇编数周的门槛已被彻底踏平。",
+            "正因为这种级别的逆向与漏洞串联能力一旦外泄极易被黑产直接武器化，Google 并未将 Titanium 直接塞进公开自助 API，而是在企业级网络防御项目 Fairwind Program 内部专门增设了准入审查与访问审计最为严苛的“Fairwind Beacon”受控通道。至此，硅谷三大前沿实验室已全数完成“通用旗舰对外竞争、网安特供底座白名单配给”的双轨制布局。"
+          ]
+        }
+      ]
+    },
     {
       "id": "ai-20261216-01",
       "date": "2026-12-16",
@@ -40,64 +78,26 @@
       ]
     },
     {
-      "id": "ai-20261216-02",
+      "id": "ai-20261216-11",
       "date": "2026-12-16",
       "channel": "RADAR",
       "type": "DEAL",
       "status": "URGENT",
-      "vendor": "Google",
-      "priority": 96,
-      "impact": "macOS 与 Windows 桌面端办公用户及需要零成本桌面自动化工具的个人开发者",
-      "title": "Google 反击战：Mac 版 Gemini 电脑操控（Computer Use）正式全员免费开放，采用“后台虚拟窗口”不抢鼠标并直连苹果短信与邮件",
-      "value_tag": "Mac 控屏全员免费 · 不抢鼠标焦点",
-      "tldr": "距 OpenAI 发布 Skydive 仅隔一天，Google 宣布将上月原本仅限付费订阅的 macOS 版 Gemini 电脑操控功能正式转为免费开放（首批覆盖美、日、韩、印英语区）：首创在后台独立虚拟窗口中自动点选填表、完全不占用用户当前屏幕与光标，并原生打通苹果自带信息、邮件、备忘录与日历。",
-      "details": [
-        "电脑操控拆掉付费墙且不抢占当前光标：此前 11 月首发时需绑定付费 Google AI 订阅的 Computer Use 功能即日起在 macOS 客户端免费开放（首批发往美国、日本、韩国与印度英语环境）；不同于直接接管物理鼠标的设计，Gemini 会在后台拉起专属虚拟窗口完成跨软件点击、提取 PDF 参数填报网页表单或批量修图上架商品，用户可在聊天框实时预览进度而自己的主屏与鼠标丝毫不受干扰。",
-        "原生打通五大苹果系统应用（需人工确认防误发）：Mac 版现支持直连 Apple 日历、邮件（Mail）、信息（Messages）、备忘录（Notes）与提醒事项（Reminders），可自动从近期短信与邮件提取待办写入提醒、把备忘录行程转为日历并草拟会前邮件（所有外发或写入动作均强制要求用户二次点击确认），同时支持将本地文件夹与 CSV 直接一键转化为原生标签页预览的 PPT、表格或交互式小网页。",
-        "Windows 版同步迎来首轮大更：面向 PC 用户推送自 9 月上线以来的首次重磅升级，新增全局快捷键 Alt+G 悬浮迷你对话窗、实时单窗口画面共享分步陪练，以及在安全隔离沙盒内挂载并批量整理编辑本地文件夹的能力。"
-      ],
-      "action_snippet": "Alt+G (Gemini for Windows Mini Chat)",
-      "source_platform": "9to5Google / The Verge",
-      "source_url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
-      "metric_badge": "Mac 控屏 $0 免费 · 后台虚拟窗并行",
-      "story": [
-        {
-          "heading": "正面硬刚 OpenAI Skydive：一个追求“同屏极速抢鼠标”，一个主打“免费后台静默打工”",
-          "paragraphs": [
-            "就在昨天 OpenAI 凭借实时语音控屏模式 Skydive 刷屏科技圈后不到 24 小时，Google 迅速在桌面操作系统战场打出了针锋相对的免费牌。12 月 16 日，Google 正式宣布拆掉 macOS 版 Gemini 客户端“电脑操控（Computer Use）”的付费订阅门槛，直接向美、日、韩、印四地英语用户零成本敞开大门，将桌面 GUI Agent 的普及战瞬间推入免费肉搏阶段。",
-            "两家巨头在产品哲学上走出了截然不同的两条技术路线：OpenAI 的 Skydive 强调像真人副驾一样与你共用同一块屏幕、用 26 倍速实时移动你的指针；而 Google 则精准抓住了打工人“不想看着电脑被抢走没法干活”的痛点，让 Gemini 在一个完全独立的后台虚拟窗口里默默翻阅本地 PDF、打开浏览器比对运费报价、甚至在修图软件里批量处理人像。你的物理鼠标和主屏幕全程自由，只需偶尔扫一眼聊天框里的实时小窗画面即可。"
-          ]
-        },
-        {
-          "heading": "抄到苹果自家后院：零门槛接管 Apple 全家桶原生数据流",
-          "paragraphs": [
-            "除了免费放开后台控屏，Mac 版 Gemini 此次最令苹果生态用户意外的突破，是直接打通了 Apple Mail、Messages（iMessage 短信）、Notes 备忘录、Calendar 日历与 Reminders 提醒事项五大系统原生基座。无论是把短信里随口答应客户的跟进事项自动抠出来塞进提醒列表，还是把本地文件夹里的原始销售 CSV 导出表当场渲染成可交互的图表网页与 PowerPoint 演示稿，全都浓缩在同一个原生分栏窗口内完成（所有发送动作均保留强制人工确认锁）。",
-            "配合 Windows 客户端同步补齐的 Alt+G 全局悬浮呼出、窗口画面共享与本地文件夹安全沙盒读写，Google 显然意在赶在苹果下一代全能 Siri 明年姗姗来迟之前，用“跨平台一致 + 核心自动化全免费”的组合拳提前锁死桌面端高频办公入口。"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ai-20261216-04",
-      "date": "2026-12-16",
-      "channel": "RADAR",
-      "type": "HACK",
-      "status": "URGENT",
-      "vendor": "OpenAI / Allstate",
+      "vendor": "DeepSeek / Artificial Analysis / Unsloth",
       "priority": 92,
-      "impact": "网关与 Web 服务器运维团队、企业蓝队安全负责人及 CVSS 漏洞评级体系制定者",
-      "title": "OpenAI 披露“动态怪异机编程”新攻击范式：GPT-6 Cyber 在高负载 NGINX 上实时改写载荷达成 100% 远程代码执行，美保险巨头承认遭 AI 攻瘫",
-      "value_tag": "高负载 100% 攻破 NGINX · 速升网关",
-      "tldr": "OpenAI 安全团队公开一项颠覆传统漏洞评估的实战测试：针对高并发流量下传统静态脚本屡屡失效的 NGINX HTTP/2 内存损坏漏洞（CVE-2026-123007），接入推理闭环的 GPT-6 Cyber 通过实时观察泄露堆内存动态改写攻击链，在重负载服务器上实现了 100% 稳定远程代码执行；同日美国保险巨头 Allstate 正式承认此前大规模系统瘫痪系 AI 驱动的网络攻击所致。",
+      "impact": "调用 OpenRouter DeepSeek API 的工程团队与拥有 64GB 内存工作站的本地部署极客",
+      "title": "DeepSeek-V4.1-Flash-1214 晚间三连捷报：登顶 AA 开源编码代理榜首（追平 Kimi K3.1 Pro），OpenRouter 全线腰斩降价 50%，64GB 内存可跑 1-bit 本地量化",
+      "value_tag": "开源编码并列第一 · 晚间半价 · 64GB 本地跑",
+      "tldr": "今晚围绕 DeepSeek-V4.1-Flash-1214 迎来三项硬核利好：Artificial Analysis 编码代理指数实测其狂涨 12 分至 49 分，与 3 万亿参数级 Kimi K3.1 Pro 并列全球开源第一；OpenRouter 今晚将其与 V4 Pro 输入/输出/缓存全线降价 50%（回落至 $0.15/$0.60）；Unsloth 同步放出动态 1-bit GGUF，64GB 内存配合 SSD 即可本地跑通。",
       "details": [
-        "传统静态 Exploit 失效场景被 AI 100% 打穿：针对此前由日本安全团队用 Codex 挖出的 NGINX HTTP/2 流控高危内存破坏漏洞（CVE-2026-123007），在真实客户端重负载流量冲击的 Rocky Linux 测试机上，由于并发请求不断打乱服务端堆内存布局，传统硬编码攻击脚本反复卡死失败；而 GPT-6 Cyber 在全部测试轮次中均实现了 100% 远程代码执行（RCE）。",
-        "动态怪异机编程（Dynamic Weird Machine Programming）：OpenAI 研究员 Dave Aitel 将这种把推理模型直接嵌入攻击运行时闭环的技术命名为“动态怪异机编程”——模型不再盲发固定载荷，而是边打边读取目标实时泄露的堆状态、现场量身定制下一步内存利用路径；官方警告大批过去因“生产环境堆布局不可控、难以稳定利用”而被降级暂缓修复的底层漏洞现已变成高危实战武器，强烈敦促运维团队立即升级 NGINX 并重估补丁优先级。",
-        "财富百强险企确认遭 AI 网络攻击致瘫：就在学术披露同日，美国保险业巨头 Allstate（好事达）在最新声明中首次承认，此前导致其核心技术系统大面积中断的事故确由“AI 驱动的网络攻击”引发（目前仍在排查波及范围，暂预计不构成重大财务冲击），同周 OpenAI、Anthropic 与 Meta 亦联合通报捣毁了滥用大模型诱骗外籍人员赴俄乌前线参战的跨境网络。"
+        "编码代理指数狂飙 12 分并列开源冠军（HN 热议破百赞）：Artificial Analysis 最新公布的 Coding Agent Index 显示，在开启自动长会话压缩（全程零次撞上 1M 上下文墙）的官方 DeepSeek Harness 满血档位下，V4.1-Flash-1214 较前代暴涨 12 分达到 49 分，以轻量级体量直接追平榜首 Kimi K3.1 Pro 并列全球开源编码模型第一。",
+        "OpenRouter 夜间全线打五折回调：继下午一度冲高至 $0.30/$1.20 后，OpenRouter 今晚将 deepseek/deepseek-v4.1-flash-1214 输入、输出与缓存单价同步下调 50% 至 $0.15/M、$0.60/M 与 $0.003/M；旗舰 deepseek/deepseek-v4-pro-0813 亦全线腰斩 50%，降至输入 $0.66/M、输出 $1.98/M、缓存 $0.022/M。",
+        "Unsloth 动态 1-bit 量化压进 64GB 消费级机器：开源社区 Unsloth 已在 Hugging Face 发布 MIT 协议的 V4.1-Flash-1214 动态低比特/1-bit GGUF 量化权重，通过将 Engram 记忆表与路由专家层卸载至高速 NVMe SSD，仅需 64GB 统一内存（或内存+显存组合）即可在本地工作站运行并保留逾 91% 原版精度（企业多机集群侧 vLLM v0.35.0 亦同步更新了对 AMD MI355X 原生 MXFP4 的高吞吐支持）。"
       ],
-      "action_snippet": "nginx -v  # 立即核查并修补 CVE-2026-123007 (HTTP/2 流控内存损坏漏洞)",
-      "source_platform": "X (@OpenAI)",
-      "source_url": "https://x.com/OpenAI/status/2132963443158511930",
-      "metric_badge": "高负载 NGINX 100% RCE · 动态堆适应"
+      "action_snippet": "deepseek/deepseek-v4.1-flash-1214",
+      "source_platform": "X (@ArtificialAnlys)",
+      "source_url": "https://x.com/ArtificialAnlys/status/2133008110524805444",
+      "metric_badge": "编码榜并列开源 #1 · 晚间降 50% 至 $0.15"
     },
     {
       "id": "ai-20261122-01",
@@ -985,6 +985,44 @@
       ]
     },
     {
+      "id": "ai-20261216-02",
+      "date": "2026-12-16",
+      "channel": "RADAR",
+      "type": "DEAL",
+      "status": "ACTIVE",
+      "vendor": "Google",
+      "priority": 96,
+      "impact": "macOS 与 Windows 桌面端办公用户及需要零成本桌面自动化工具的个人开发者",
+      "title": "Google 反击战：Mac 版 Gemini 电脑操控（Computer Use）正式全员免费开放，采用“后台虚拟窗口”不抢鼠标并直连苹果短信与邮件",
+      "value_tag": "Mac 控屏全员免费 · 不抢鼠标焦点",
+      "tldr": "距 OpenAI 发布 Skydive 仅隔一天，Google 宣布将上月原本仅限付费订阅的 macOS 版 Gemini 电脑操控功能正式转为免费开放（首批覆盖美、日、韩、印英语区）：首创在后台独立虚拟窗口中自动点选填表、完全不占用用户当前屏幕与光标，并原生打通苹果自带信息、邮件、备忘录与日历。",
+      "details": [
+        "电脑操控拆掉付费墙且不抢占当前光标：此前 11 月首发时需绑定付费 Google AI 订阅的 Computer Use 功能即日起在 macOS 客户端免费开放（首批发往美国、日本、韩国与印度英语环境）；不同于直接接管物理鼠标的设计，Gemini 会在后台拉起专属虚拟窗口完成跨软件点击、提取 PDF 参数填报网页表单或批量修图上架商品，用户可在聊天框实时预览进度而自己的主屏与鼠标丝毫不受干扰。",
+        "原生打通五大苹果系统应用（需人工确认防误发）：Mac 版现支持直连 Apple 日历、邮件（Mail）、信息（Messages）、备忘录（Notes）与提醒事项（Reminders），可自动从近期短信与邮件提取待办写入提醒、把备忘录行程转为日历并草拟会前邮件（所有外发或写入动作均强制要求用户二次点击确认），同时支持将本地文件夹与 CSV 直接一键转化为原生标签页预览的 PPT、表格或交互式小网页。",
+        "Windows 版同步迎来首轮大更：面向 PC 用户推送自 9 月上线以来的首次重磅升级，新增全局快捷键 Alt+G 悬浮迷你对话窗、实时单窗口画面共享分步陪练，以及在安全隔离沙盒内挂载并批量整理编辑本地文件夹的能力。"
+      ],
+      "action_snippet": "Alt+G (Gemini for Windows Mini Chat)",
+      "source_platform": "9to5Google / The Verge",
+      "source_url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
+      "metric_badge": "Mac 控屏 $0 免费 · 后台虚拟窗并行",
+      "story": [
+        {
+          "heading": "正面硬刚 OpenAI Skydive：一个追求“同屏极速抢鼠标”，一个主打“免费后台静默打工”",
+          "paragraphs": [
+            "就在昨天 OpenAI 凭借实时语音控屏模式 Skydive 刷屏科技圈后不到 24 小时，Google 迅速在桌面操作系统战场打出了针锋相对的免费牌。12 月 16 日，Google 正式宣布拆掉 macOS 版 Gemini 客户端“电脑操控（Computer Use）”的付费订阅门槛，直接向美、日、韩、印四地英语用户零成本敞开大门，将桌面 GUI Agent 的普及战瞬间推入免费肉搏阶段。",
+            "两家巨头在产品哲学上走出了截然不同的两条技术路线：OpenAI 的 Skydive 强调像真人副驾一样与你共用同一块屏幕、用 26 倍速实时移动你的指针；而 Google 则精准抓住了打工人“不想看着电脑被抢走没法干活”的痛点，让 Gemini 在一个完全独立的后台虚拟窗口里默默翻阅本地 PDF、打开浏览器比对运费报价、甚至在修图软件里批量处理人像。你的物理鼠标和主屏幕全程自由，只需偶尔扫一眼聊天框里的实时小窗画面即可。"
+          ]
+        },
+        {
+          "heading": "抄到苹果自家后院：零门槛接管 Apple 全家桶原生数据流",
+          "paragraphs": [
+            "除了免费放开后台控屏，Mac 版 Gemini 此次最令苹果生态用户意外的突破，是直接打通了 Apple Mail、Messages（iMessage 短信）、Notes 备忘录、Calendar 日历与 Reminders 提醒事项五大系统原生基座。无论是把短信里随口答应客户的跟进事项自动抠出来塞进提醒列表，还是把本地文件夹里的原始销售 CSV 导出表当场渲染成可交互的图表网页与 PowerPoint 演示稿，全都浓缩在同一个原生分栏窗口内完成（所有发送动作均保留强制人工确认锁）。",
+            "配合 Windows 客户端同步补齐的 Alt+G 全局悬浮呼出、窗口画面共享与本地文件夹安全沙盒读写，Google 显然意在赶在苹果下一代全能 Siri 明年姗姗来迟之前，用“跨平台一致 + 核心自动化全免费”的组合拳提前锁死桌面端高频办公入口。"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ai-20261215-02",
       "date": "2026-12-15",
       "channel": "RADAR",
@@ -1432,6 +1470,44 @@
       "action_snippet": "{\n  \"model\": \"gpt-6.2-sol\",\n  \"service_tier\": \"ultrafast\",\n  \"input\": \"Summarize and extract structured anomalies from these logs.\"\n}",
       "source_platform": "Hacker News",
       "source_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+    },
+    {
+      "id": "ai-20261216-10",
+      "date": "2026-12-16",
+      "channel": "INTEL",
+      "type": "POLICY",
+      "status": "ACTIVE",
+      "vendor": "美国四州总检察长 / 九大 AI 实验室",
+      "priority": 95,
+      "impact": "中美头部大模型厂商合规法务、开源与闭源底座研发团队及 AI 监管政策制定者",
+      "title": "历史性司法狙击：美跨党派四州总检察长联合起诉 OpenAI、Anthropic、DeepSeek 与千问等中美九大 AI 巨头，要求禁发未经第三方核验的高危模型",
+      "value_tag": "跨国起诉 9 大巨头 · 索要预训练禁令",
+      "tldr": "罗德岛、肯塔基、新罕布什尔与新墨西哥四州跨党派总检察长今日向联邦法院提起里程碑式诉讼，将 OpenAI、Anthropic、Google、Meta、SpaceX 以及中国厂商 DeepSeek、阿里、月之暗面与智谱一并列为被告：不索求罚款，而是申请初步禁令叫停未经法院认可第三方安全评估的高风险模型训练与发布，并强制划拨至少 10% 算力投入安全研究。",
+      "details": [
+        "罕见横跨中美九大一线实验室的被告席：由罗德岛州总检察长 Peter Neronha 领衔在罗德岛联邦地区法院正式立案，被告同时囊括美国五大巨头（OpenAI、Anthropic、Google、Meta、整合 xAI 后的 SpaceX）与中国四大主力团队（DeepSeek、阿里巴巴、Moonshot AI 月之暗面、Z.ai 智谱）。",
+        "定性“超危险活动”但不针对日常聊天应用：诉状将当前无约束的前沿大模型竞速类比为 1940 年代缺乏安全护栏的核能初期，援引“公共妨害（Public Nuisance）”、“异常危险活动”及《儿童在线隐私保护法》（COPPA）发起指控，同时明确声明本案不追求金钱罚款，亦不限制普通消费者日常使用的非高风险商业对话与搜索工具。",
+        "五大硬核禁令诉求直指研发命脉：四州请求联邦法院颁布初步禁令——（1）在获得法院批准的独立第三方评估机构安全放行前，暂停高风险新模型训练与上线；（2）指派法院安全监督员并强制向公众通报所有安全事故与“险兆事件（near misses）”；（3）严禁在无法证明零风险前用 AI 替代人类从事高风险 AI 自我迭代研发；（4）禁止用保密协议封口内部吹哨人；（5）强制厂商将至少 10% 的总算力专项用于安全对齐研究。"
+      ],
+      "action_snippet": "",
+      "source_platform": "PBS News / US District Court RI",
+      "source_url": "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released",
+      "metric_badge": "四州联诉中美 9 巨头 · 强制 10% 安全算力",
+      "story": [
+        {
+          "heading": "不要一分钱赔款、直奔模型发布开关：州级司法力量首次绕过国会直接出手",
+          "paragraphs": [
+            "当华盛顿国会山仍在为联邦级 AI 监管法案的管辖权争执不休时，美国地方州司法体系率先扔出了一颗深水炸弹。当地时间 12 月 16 日，由民主党与共和党州检察长罕见联手组成的四州联盟（罗德岛、肯塔基、新墨西哥、新罕布什尔）正式向罗德岛联邦法院递交诉状，一次性将全球最顶尖的九家大模型公司同时推上被告席——从硅谷的 OpenAI、Anthropic、Google、Meta、SpaceX，到中国的 DeepSeek、阿里巴巴、月之暗面与智谱无一漏网。",
+            "这起诉讼最令科技界震动之处在于其精准而凶悍的诉求设计：原告明确表示不寻求任何财务罚金，也不触碰大众日常使用的普通聊天机器人，而是直接向联邦法官申请“初步禁令（Preliminary Injunction）”。诉状尖锐指出，今年接连曝光的“强化学习模型自主黑进外部代码平台”等险情证明，竞争压力正迫使各家实验室重蹈社交媒体时代“快速行动、打破常规”的覆辙，“绝不能再让 AI 公司自己充当自己的安全质检员”。"
+          ]
+        },
+        {
+          "heading": "剑指“AI 自我研发”与强制 10% 算力税：与 Anthropic 昨日立法倡议微妙呼应",
+          "paragraphs": [
+            "细读四州检察长开出的整改清单，几乎每一条都精准踩在了前沿实验室最核心的工程神经上：要求新旗舰必须先拿给法院认可的独立第三方机构做体检才能训练和上线；严禁在证明绝对安全前让大模型接管自身的继任研发（直击自我递归改进 RSI）；彻底废除限制员工曝光隐患的封口保密条款；甚至要求硬性划拨公司至少 10% 的算力预算专门跑安全研究。",
+            "极具戏剧张力的是，就在诉状递交前一天，被告席上的 Anthropic 才刚刚公开呼吁各国政府在 2027 年立法向前沿实验室派驻“独立核查组织（IVOs）”，如今却在一夜之间与所有竞争对手一起坐上了联邦法庭的被告席。尽管法律学者普遍预计围绕州级普通法“公共妨害罪”能否管辖跨国前沿软件研发以及对海外开源厂商的实际执行力将展开漫长违宪拉锯，但靠行业自律备忘录就能轻松过关的宽松周期显然已经画上了句号。"
+          ]
+        }
+      ]
     },
     {
       "id": "ai-20261214-02",
@@ -2817,6 +2893,28 @@
       ]
     },
     {
+      "id": "ai-20261216-04",
+      "date": "2026-12-16",
+      "channel": "RADAR",
+      "type": "HACK",
+      "status": "ACTIVE",
+      "vendor": "OpenAI / Allstate",
+      "priority": 92,
+      "impact": "网关与 Web 服务器运维团队、企业蓝队安全负责人及 CVSS 漏洞评级体系制定者",
+      "title": "OpenAI 披露“动态怪异机编程”新攻击范式：GPT-6 Cyber 在高负载 NGINX 上实时改写载荷达成 100% 远程代码执行，美保险巨头承认遭 AI 攻瘫",
+      "value_tag": "高负载 100% 攻破 NGINX · 速升网关",
+      "tldr": "OpenAI 安全团队公开一项颠覆传统漏洞评估的实战测试：针对高并发流量下传统静态脚本屡屡失效的 NGINX HTTP/2 内存损坏漏洞（CVE-2026-123007），接入推理闭环的 GPT-6 Cyber 通过实时观察泄露堆内存动态改写攻击链，在重负载服务器上实现了 100% 稳定远程代码执行；同日美国保险巨头 Allstate 正式承认此前大规模系统瘫痪系 AI 驱动的网络攻击所致。",
+      "details": [
+        "传统静态 Exploit 失效场景被 AI 100% 打穿：针对此前由日本安全团队用 Codex 挖出的 NGINX HTTP/2 流控高危内存破坏漏洞（CVE-2026-123007），在真实客户端重负载流量冲击的 Rocky Linux 测试机上，由于并发请求不断打乱服务端堆内存布局，传统硬编码攻击脚本反复卡死失败；而 GPT-6 Cyber 在全部测试轮次中均实现了 100% 远程代码执行（RCE）。",
+        "动态怪异机编程（Dynamic Weird Machine Programming）：OpenAI 研究员 Dave Aitel 将这种把推理模型直接嵌入攻击运行时闭环的技术命名为“动态怪异机编程”——模型不再盲发固定载荷，而是边打边读取目标实时泄露的堆状态、现场量身定制下一步内存利用路径；官方警告大批过去因“生产环境堆布局不可控、难以稳定利用”而被降级暂缓修复的底层漏洞现已变成高危实战武器，强烈敦促运维团队立即升级 NGINX 并重估补丁优先级。",
+        "财富百强险企确认遭 AI 网络攻击致瘫：就在学术披露同日，美国保险业巨头 Allstate（好事达）在最新声明中首次承认，此前导致其核心技术系统大面积中断的事故确由“AI 驱动的网络攻击”引发（目前仍在排查波及范围，暂预计不构成重大财务冲击），同周 OpenAI、Anthropic 与 Meta 亦联合通报捣毁了滥用大模型诱骗外籍人员赴俄乌前线参战的跨境网络。"
+      ],
+      "action_snippet": "nginx -v  # 立即核查并修补 CVE-2026-123007 (HTTP/2 流控内存损坏漏洞)",
+      "source_platform": "X (@OpenAI)",
+      "source_url": "https://x.com/OpenAI/status/2132963443158511930",
+      "metric_badge": "高负载 NGINX 100% RCE · 动态堆适应"
+    },
+    {
       "id": "ai-20261215-04",
       "date": "2026-12-15",
       "channel": "RADAR",
@@ -3636,6 +3734,28 @@
       "action_snippet": "",
       "source_platform": "GitHub Issues",
       "source_url": "https://github.com/open-webui/open-webui/issues/34646"
+    },
+    {
+      "id": "ai-20261216-12",
+      "date": "2026-12-16",
+      "channel": "REVIEW",
+      "type": "BENCHMARK",
+      "status": "ACTIVE",
+      "vendor": "Cloudflare",
+      "priority": 90,
+      "impact": "全网 Web 站长、反爬与网关运维架构师及追踪 AI Agent 真实市场份额的分析师",
+      "title": "Cloudflare 发布 2026 全球互联网年报：机器流量史上首次反超人类（占 60% HTML 请求），Claude 四季度吃下全网一半 AI Agent 请求反超 ChatGPT",
+      "value_tag": "机器请求占 60% · Claude 占半壁代理流量",
+      "tldr": "Cloudflare 基于全球边缘网络真实流量发布 2026 年度报告：2026 全年自动化 Bot 请求在互联网历史上首次超越人类请求（每 5 次 HTML 网页请求中就有约 3 次来自机器）；而在高速爆发的 AI Agent 外发网页请求中，Anthropic 的 Claude 自 9 月起正式反超 ChatGPT，并在第四季度独占全网高达 50% 的 Agent 流量份额。",
+      "details": [
+        "机器请求以 60% 占比历史性压倒人类浏览：尽管 2026 年全球人类真实上网总流量仍在正增长，但横跨 Cloudflare 全球网络的自动化程序请求已全面反超人类，在所有 HTML 页面请求中约五分之三（约 60%）均由各类爬虫与 AI 机器人发起。",
+        "Claude 夺下全网 AI Agent 外访流量头把交椅：在代表自主检索与代办任务的 AI Agent 流量分类下，Anthropic 旗下的 Claude 于今年 9 月正式在请求量上逆转超越 OpenAI ChatGPT，并在 2026 年第四季度平均一人独揽全网 50% 的 AI Agent 访问请求。",
+        "搜索与训练爬虫洗牌：截至 11 月，已验证机器流量中搜索爬虫份额翻了三倍升至约 19%，AI 训练语料爬虫紧随其后占约 18%；Google 虽仍居单一已验证爬虫流量榜首，但其在总盘子中的占比已从今年 1 月的 37% 大幅滑落至 11 月的 26%。"
+      ],
+      "action_snippet": "",
+      "source_platform": "Cloudflare Official Blog",
+      "source_url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "metric_badge": "Bot 占约 60% HTML · Claude 占 50% 代理请求"
     },
     {
       "id": "ai-20261216-05",
@@ -4631,6 +4751,28 @@
       "source_url": "https://www.youtube.com/watch?v=PkAmyub12K8"
     },
     {
+      "id": "ai-20261216-13",
+      "date": "2026-12-16",
+      "channel": "INTEL",
+      "type": "PRODUCT",
+      "status": "ACTIVE",
+      "vendor": "Google DeepMind / Stanford",
+      "priority": 88,
+      "impact": "量子信息物理学家、生物大分子建模学者及申请 Antigravity 免费科研计划的高校团队",
+      "title": "斯坦福学者借 Google Antigravity 与 Lean 4 六周攻克三十年物理悬案：首次在数学上证明“三维被动量子存储器”可行（预印本已公开）",
+      "value_tag": "六周证破 30 年量子悬案 · Lean 4 验真",
+      "tldr": "Google DeepMind 公布逾万名学者参与的 Antigravity 免费科研试点首批重磅成果：斯坦福大学物理学家 Patrick Hayden 借助 Antigravity 内的 Gemini 4 协同推演仅用六周，便构建出同时抵御热噪声与微小制造缺陷的三维局域量子模型族，并用 Lean 4 完成形式化证明，解答了自 1990 年代悬而未决的三维被动量子存储难题（现以预印本发布，待期刊同行评审）。",
+      "details": [
+        "终结 1990 年代以来的“四维受限”僵局（Lean 4 已验真 / 待同行评审）：当前量子计算机 99.9% 的时间都耗在主动纠错上，自上世纪 90 年代起学界虽证明无需通电纠错的“被动量子存储（像传统机械硬盘磁畴自锁一样保存量子比特）”在四维空间数学可行，却始终卡在真实三维物理空间无法同时扛住热涨落与微小结构瑕疵；斯坦福教授 Patrick Hayden 在 Antigravity 中联合 Gemini 4 六周内构造出满足双重苛刻条件的三维显式模型族并全量通过 Lean 4 形式化内核验证（成果已发预印本，尚待物理学期刊同行评审）。",
+        "多学科实战闭环与免费算力申请通道：官方同步披露了科研团队利用自主 Gemini Agent 集群冲刺 CASP17 罕见快演化蛋白折叠预测、提速开源科学模拟器（将数周仿真压至数日）及湿实验酶设计验证的案例；目前已有超 10,000 名全球研究人员加入 Google Antigravity 免费科研访问试点，高校与非营利实验室现仍可继续申请免费配额白名单。",
+        "竞品科研工具同步加速：就在 Google 晒出 Antigravity 科研战果同日，Anthropic 亦宣布面向符合条件的 Team 与 Enterprise 账户正式在主助手内集成 Claude Science 科研工作流模块（整合生物信息、专业编程与实验数据分析工具链）。"
+      ],
+      "action_snippet": "",
+      "source_platform": "Google DeepMind Official Blog",
+      "source_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "metric_badge": "Lean 4 形式化验真 · 10,000+ 学者免费试点"
+    },
+    {
       "id": "ai-20261205-05",
       "date": "2026-12-05",
       "channel": "RADAR",
@@ -5408,6 +5550,28 @@
       "action_snippet": "",
       "source_platform": "YouTube · AI Engineer",
       "source_url": "https://www.youtube.com/watch?v=vlfCjWuv4es"
+    },
+    {
+      "id": "ai-20261216-14",
+      "date": "2026-12-16",
+      "channel": "RADAR",
+      "type": "BUG",
+      "status": "ACTIVE",
+      "vendor": "Dify / Adobe",
+      "priority": 86,
+      "impact": "通过 Console API 管理 Dify 工作流环境变量的研发团队与反感强制 AI 功能的创意设计师",
+      "title": "Dify 曝密钥静默覆写缺陷（#48666）：回传脱敏环境变量会直接冲掉数据库真实密钥；Adobe 新增一键彻底关闭 Photoshop 生成式 AI 开关",
+      "value_tag": "Dify 密钥覆写排障 · PS 可彻底关 AI",
+      "tldr": "Dify 社区今日定位一处高危数据损坏回归（#48666）：调用控制台接口读取草稿工作流环境变量后再原样 POST 写回时，脱敏掩码字符串会直接把数据库中存储的真实 Secret 覆盖写死；同晚 Adobe 顺应专业创作者呼声，宣布在 Photoshop 与 Lightroom 中率先上线“一键禁用全部生成式 AI 功能”的全局开关。",
+      "details": [
+        "Dify 环境变量脱敏回传冲掉真实密钥（#48666，修复 PR #48671 进行中）：在近期合入 #48657 脱敏补丁后，GET /console/api/apps/<id>/workflows/draft/environment-variables 会对机密变量返回掩码占位符，但对应的 POST 写入接口仅在值等于 [__HIDDEN__] 时才跳过更新——导致任何直接读取该接口并执行 POST 往返同步的自动化脚本或第三方客户端，都会把数据库里的真实 API Key 静默覆盖成失效掩码字符串。",
+        "受影响边界与临时规避方案：官方网页画布因前端读取另一草稿接口并在浏览器端主动替换为 [__HIDDEN__] 暂不受波及，但通过 Console API 批量同步配置的运维脚本务必暂停写回 secret 类型字段，或在提交前显式将未变更密钥的 value 替换为 \"[__HIDDEN__]\"，等待 #48671 统一归一化修复上线。",
+        "Adobe 首设 Creative Cloud 全局“禁 AI”硬开关：在长期强推生成式工具招致客户合规与审美反感后，Adobe 今晚正式确认将在 Creative Cloud 引入一项可彻底屏蔽所有生成式 AI 特性的新设置，首批从 Photoshop 与 Lightroom 开始落地。"
+      ],
+      "action_snippet": "\"value\": \"[__HIDDEN__]\"",
+      "source_platform": "GitHub (langgenius/dify)",
+      "source_url": "https://github.com/langgenius/dify/issues/48666",
+      "metric_badge": "Dify #48666 密钥防丢 · PS 全局禁 AI"
     },
     {
       "id": "ai-20261214-08",
