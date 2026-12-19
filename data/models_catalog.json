@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:56:17.653230+00:00",
+  "updated_at": "2026-12-19T17:23:56.755348+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -84,9 +84,9 @@
       "created_at": "2026-12-14T12:23:00+00:00",
       "context_length": 1048576,
       "input_per_m": 0.034,
-      "output_per_m": 0.55,
+      "output_per_m": 0.6,
       "is_free": false,
-      "cache_read_per_m": 0.0135,
+      "cache_read_per_m": 0.0165,
       "max_completion_tokens": 943718,
       "supports_tools": true,
       "expiration_date": null,
@@ -226,21 +226,6 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode..."
-    },
-    {
-      "id": "google/gemma-4-26b-a4b-it:free",
-      "name": "Google: Gemma 4 26B A4B  (free)",
-      "vendor": "Google",
-      "created_at": "2026-04-03T14:53:09+00:00",
-      "context_length": 262144,
-      "input_per_m": 0.0,
-      "output_per_m": 0.0,
-      "is_free": true,
-      "cache_read_per_m": null,
-      "max_completion_tokens": 32768,
-      "supports_tools": true,
-      "expiration_date": null,
-      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at..."
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -543,15 +528,30 @@
       "description": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suited..."
     },
     {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "vendor": "Prime Intellect",
+      "created_at": "2026-12-19T02:07:52+00:00",
+      "context_length": 1048576,
+      "input_per_m": 0.0,
+      "output_per_m": 0.0,
+      "is_free": true,
+      "cache_read_per_m": null,
+      "max_completion_tokens": 131072,
+      "supports_tools": true,
+      "expiration_date": null,
+      "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing..."
+    },
+    {
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
       "vendor": "Qwen",
       "created_at": "2026-12-04T02:21:08+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.06,
-      "output_per_m": 0.36,
+      "input_per_m": 0.02,
+      "output_per_m": 0.15,
       "is_free": false,
-      "cache_read_per_m": 0.003,
+      "cache_read_per_m": null,
       "max_completion_tokens": 65536,
       "supports_tools": true,
       "expiration_date": null,

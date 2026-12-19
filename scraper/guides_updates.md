@@ -1,6 +1,6 @@
 # 教程更新线索
 
-采集时间 2026-12-18 17:56 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-12-19 17:23 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
 
@@ -28,11 +28,9 @@
 
 - [openai/codex · 0.179.0](<https://github.com/openai/codex/releases/tag/rust-v0.179.0>) · 订阅更新时间 2026-12-17 22:54 UTC。New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. ( #68006 ) Use Vim-style motions to copy transcript text and press…
 
+- [Our favorite Installer things of 2026](<https://www.theverge.com/tech/1059462/best-things-installer-2026>) · The Verge AI · 2026-12-19 · 命中 Installer
 - [bug: pgvector hybrid search: full-text part requires ALL query words (plainto\_tsquery 'simple'), so it returns almost nothing for model-written queries](<https://github.com/open-webui/open-webui/issues/36747>) · GitHub · open-webui/open-webui · 2026-12-18 · 命中 Installation
-- [issue: "Enrich Hybrid Search Text" puts the Filename/Source line into the retrieved chunk text that the model sees and the viewer highlights](<https://github.com/open-webui/open-webui/issues/36719>) · GitHub · open-webui/open-webui · 2026-12-18 · 命中 Installation
 - [Eric Raymond on Using AI in Open Source Projects](<https://x.com/esrtweet/status/2133715280073244967>) · X · @esrtweet · 2026-12-18 · 命中 authority
-- [\[Bug\] OAuth device lookup and login-start rate limits share one Redis key, so lookups can block device login](<https://github.com/langgenius/dify/issues/48747>) · GitHub · langgenius/dify · 2026-12-17 · 命中 OAuth
-- [You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers](<https://blog.cloudflare.com/oidc-workers-bindings/>) · Cloudflare Blog · 2026-12-16 · 命中 Authenticate
 
 编辑核查 · 核对各工具的安装命令、认证入口与 WSL 排障步骤；版本号变化本身不代表安装命令失效。
 
@@ -46,8 +44,8 @@
 
 **[anthropics/claude-code 官方发布](https://github.com/anthropics/claude-code/releases.atom)** · 成功
 
+- [anthropics/claude-code · v2.1.353](<https://github.com/anthropics/claude-code/releases/tag/v2.1.353>) · 订阅更新时间 2026-12-18 20:34 UTC。What's changed Skills from MCP servers are now generally available Added earlier\_results to claude -p --output-format json : the answers of earlier turns, when background work…
 - [anthropics/claude-code · v2.1.352](<https://github.com/anthropics/claude-code/releases/tag/v2.1.352>) · 订阅更新时间 2026-12-17 18:35 UTC。What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own…
-- [anthropics/claude-code · v2.1.351](<https://github.com/anthropics/claude-code/releases/tag/v2.1.351>) · 订阅更新时间 2026-12-16 23:15 UTC。What's changed Bug fixes and reliability improvements
 
 **[cline/cline 官方发布](https://github.com/cline/cline/releases.atom)** · 成功
 
@@ -56,12 +54,13 @@
 
 **[OpenHands/OpenHands 官方发布](https://github.com/OpenHands/OpenHands/releases.atom)** · 成功
 
-- [OpenHands/OpenHands · v1.55.0](<https://github.com/OpenHands/OpenHands/releases/tag/v1.55.0>) · 订阅更新时间 2026-12-18 02:59 UTC。1.55.0 (2026-12-18) What's Changed Features feat(digitalocean): let agents with the session key drive DigitalOcean sessions by @enyst in #18707 feat(canvas): pair another device…
+- [OpenHands/OpenHands · v1.57.0](<https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0>) · 订阅更新时间 2026-12-18 20:45 UTC。1.57.0 (2026-12-18) What's Changed Features feat(factories): add an Overview page with run totals by @VascoSch92 in #20798 feat(factories): add merged PRs metric card by…
+- [OpenHands/OpenHands · v1.56.0](<https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0>) · 订阅更新时间 2026-12-18 19:59 UTC。1.56.0 (2026-12-18) What's Changed Features feat(conversation-panel): enable tag editing for Cloud conversations by @rajshah4 in #20622 feat: add per-run budgets to prompt…
 
+- [GPT-6.3 Astra for Developers](<https://www.youtube.com/watch?v=rULRmRt6UT0>) · YouTube · OpenAI · 2026-12-19 · 命中 Codex
+- [What’s new with GPT-6.3 Astra?](<https://www.youtube.com/watch?v=2Lx_Bgd7ILo>) · YouTube · OpenAI · 2026-12-18 · 命中 Codex
 - [GPT-Live 1.2 is here](<https://www.youtube.com/watch?v=gTyzGrtjL8Y>) · YouTube · OpenAI · 2026-12-18 · 命中 Codex
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>) · OpenAI News · 2026-12-18 · 命中 Codex
 - [llm-openai-via-codex 0.1a1](<https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/>) · Simon Willison · 2026-12-18 · 命中 codex
-- [What’s new for ChatGPT plugin developers](<https://www.youtube.com/watch?v=bu_S9DR5cjs>) · YouTube · OpenAI · 2026-12-18 · 命中 Codex
-- [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](<https://lukstei.com/dsh-plugins/>) · Hacker News · 2026-12-17 · 命中 Workflows
-- [Pocket says it has sold 600K devices as it preps to launch an agent for work automation](<https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/>) · TechCrunch AI · 2026-12-17 · 命中 automation
 
 编辑核查 · 核对沙盒、审批、审查及自动执行示例；区分各工具的适用条件与行为差异。
