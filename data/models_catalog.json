@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:23:56.755348+00:00",
+  "updated_at": "2026-12-20T17:33:02.900724+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -98,11 +98,11 @@
       "vendor": "DeepSeek",
       "created_at": "2026-10-17T08:27:04+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.1,
-      "output_per_m": 0.4,
+      "input_per_m": 0.098,
+      "output_per_m": 0.294,
       "is_free": false,
-      "cache_read_per_m": 0.002,
-      "max_completion_tokens": 943718,
+      "cache_read_per_m": 0.00294,
+      "max_completion_tokens": 393216,
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model..."
