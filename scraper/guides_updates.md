@@ -1,6 +1,6 @@
 # 教程更新线索
 
-采集时间 2026-12-20 17:33 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-12-21 21:21 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
 
@@ -10,7 +10,7 @@
 
 关联教程 · [02-lesson-657ffec5712f](<../guides/02-lesson-657ffec5712f.md>)、[03-lesson-22ece7536789](<../guides/03-lesson-22ece7536789.md>)、[04-lesson-b101841fb51f](<../guides/04-lesson-b101841fb51f.md>)、[05-lesson-d8e774cab580](<../guides/05-lesson-d8e774cab580.md>)、[06-lesson-b077feb7f2ab](<../guides/06-lesson-b077feb7f2ab.md>)
 
-- [llm-openai-via-codex 0.1a1](<https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/>) · Simon Willison · 2026-12-18 · 命中 subscription
+- [Don't cancel your subscriptions, open-source your traces](<https://www.jonat.li/writing/share-your-traces>) · Hacker News · 2026-12-21 · 命中 subscriptions
 
 编辑核查 · 核对服务地区、付款入口及续费条件；涉及账户的反馈先找厂商依据。
 
@@ -24,10 +24,11 @@
   - 摘录 · `brew install --cask codex`
 <!-- codex-readme-sha256: 7baf50df44354c4564f2873757181b6bd4b97760684256c4336cd3288167ecf3 -->
 
-**[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功
+**[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功 · 无符合条件的条目
 
-- [openai/codex · 0.179.0](<https://github.com/openai/codex/releases/tag/rust-v0.179.0>) · 订阅更新时间 2026-12-17 22:54 UTC。New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. ( #68006 ) Use Vim-style motions to copy transcript text and press…
 
+- [feat: per-tool-server OAuth token exchange (RFC 8693) and Microsoft Entra ID On-Behalf-Of](<https://github.com/open-webui/open-webui/issues/36864>) · GitHub · open-webui/open-webui · 2026-12-21 · 命中 OAuth
+- [Desktop 0.0.52: MCP 'Headers' (Authorization Bearer token) displayed in plaintext in Customize -&gt; MCP UI, while 'Env' is redacted](<https://github.com/cline/cline/issues/16179>) · GitHub · cline/cline · 2026-12-20 · 命中 Authorization
 - [Our favorite Installer things of 2026](<https://www.theverge.com/tech/1059462/best-things-installer-2026>) · The Verge AI · 2026-12-19 · 命中 Installer
 
 编辑核查 · 核对各工具的安装命令、认证入口与 WSL 排障步骤；版本号变化本身不代表安装命令失效。
@@ -36,27 +37,23 @@
 
 关联教程 · [04-lesson-b101841fb51f](<../guides/04-lesson-b101841fb51f.md>)、[05-lesson-d8e774cab580](<../guides/05-lesson-d8e774cab580.md>)
 
-**[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功
+**[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功 · 无符合条件的条目
 
-- [openai/codex · 0.179.0](<https://github.com/openai/codex/releases/tag/rust-v0.179.0>) · 订阅更新时间 2026-12-17 22:54 UTC。New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. ( #68006 ) Use Vim-style motions to copy transcript text and press…
 
 **[anthropics/claude-code 官方发布](https://github.com/anthropics/claude-code/releases.atom)** · 成功
 
-- [anthropics/claude-code · v2.1.353](<https://github.com/anthropics/claude-code/releases/tag/v2.1.353>) · 订阅更新时间 2026-12-18 20:34 UTC。What's changed Skills from MCP servers are now generally available Added earlier\_results to claude -p --output-format json : the answers of earlier turns, when background work…
-- [anthropics/claude-code · v2.1.352](<https://github.com/anthropics/claude-code/releases/tag/v2.1.352>) · 订阅更新时间 2026-12-17 18:35 UTC。What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own…
+- [anthropics/claude-code · v2.1.354](<https://github.com/anthropics/claude-code/releases/tag/v2.1.354>) · 订阅更新时间 2026-12-21 19:35 UTC。What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 (…
 
 **[cline/cline 官方发布](https://github.com/cline/cline/releases.atom)** · 成功 · 无符合条件的条目
 
 
-**[OpenHands/OpenHands 官方发布](https://github.com/OpenHands/OpenHands/releases.atom)** · 成功
+**[OpenHands/OpenHands 官方发布](https://github.com/OpenHands/OpenHands/releases.atom)** · 成功 · 无符合条件的条目
 
-- [OpenHands/OpenHands · v1.57.0](<https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0>) · 订阅更新时间 2026-12-18 20:45 UTC。1.57.0 (2026-12-18) What's Changed Features feat(factories): add an Overview page with run totals by @VascoSch92 in #20798 feat(factories): add merged PRs metric card by…
-- [OpenHands/OpenHands · v1.56.0](<https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0>) · 订阅更新时间 2026-12-18 19:59 UTC。1.56.0 (2026-12-18) What's Changed Features feat(conversation-panel): enable tag editing for Cloud conversations by @rajshah4 in #20622 feat: add per-run budgets to prompt…
 
-- [GPT-6.3 Astra for Developers](<https://www.youtube.com/watch?v=rULRmRt6UT0>) · YouTube · OpenAI · 2026-12-19 · 命中 Codex
-- [What’s new with GPT-6.3 Astra?](<https://www.youtube.com/watch?v=2Lx_Bgd7ILo>) · YouTube · OpenAI · 2026-12-18 · 命中 Codex
-- [GPT-Live 1.2 is here](<https://www.youtube.com/watch?v=gTyzGrtjL8Y>) · YouTube · OpenAI · 2026-12-18 · 命中 Codex
-- [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>) · OpenAI News · 2026-12-18 · 命中 Codex
-- [llm-openai-via-codex 0.1a1](<https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/>) · Simon Willison · 2026-12-18 · 命中 codex
+- [How Y Combinator Reinvented Itself for AI \| Jared Friedman, Y Combinator](<https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/>) · Latent Space · 2026-12-21 · 命中 batch
+- [Lomra](<https://www.producthunt.com/products/lomra>) · Product Hunt · 2026-12-20 · 命中 workflows
+- [Raycast Agents](<https://www.producthunt.com/products/raycast>) · Product Hunt · 2026-12-20 · 命中 Codex
+- [SEO MCP by Screpy](<https://www.producthunt.com/products/screpy>) · Product Hunt · 2026-12-20 · 命中 Codex
+- [Local Agent Canvas: automation backend falls back to mismatched PyPI version and crashes on DB migration, tearing down whole stack](<https://github.com/OpenHands/OpenHands/issues/20947>) · GitHub · OpenHands/OpenHands · 2026-12-20 · 命中 automation
 
 编辑核查 · 核对沙盒、审批、审查及自动执行示例；区分各工具的适用条件与行为差异。
