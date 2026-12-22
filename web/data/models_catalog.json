@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:21:58.725721+00:00",
+  "updated_at": "2026-12-22T19:44:43.844127+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -83,11 +83,11 @@
       "vendor": "DeepSeek",
       "created_at": "2026-12-14T12:23:00+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.034,
+      "input_per_m": 0.15,
       "output_per_m": 0.6,
       "is_free": false,
-      "cache_read_per_m": 0.0165,
-      "max_completion_tokens": 943718,
+      "cache_read_per_m": 0.003,
+      "max_completion_tokens": 393216,
       "supports_tools": true,
       "expiration_date": null,
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
@@ -453,6 +453,21 @@
       "description": "NVIDIA Nemotron™ 3 Nano Omni is a 30B-A3B open multimodal model designed to function as a perception and context sub-agent in enterprise agent systems. It accepts text, image, video, and..."
     },
     {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "vendor": "OpenAI",
+      "created_at": "2026-12-21T21:25:42+00:00",
+      "context_length": 1050000,
+      "input_per_m": 40.0,
+      "output_per_m": 200.0,
+      "is_free": false,
+      "cache_read_per_m": 2.0,
+      "max_completion_tokens": 128000,
+      "supports_tools": false,
+      "expiration_date": null,
+      "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited..."
+    },
+    {
       "id": "openai/gpt-6.3-astra",
       "name": "OpenAI: GPT-6.3 Astra",
       "vendor": "OpenAI",
@@ -513,19 +528,19 @@
       "description": "GPT-6.2 Sol Pro is the same underlying model as [GPT-6.2 Sol](https://openrouter.ai/openai/gpt-6.2-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more..."
     },
     {
-      "id": "openai/gpt-6.2-sol",
-      "name": "OpenAI: GPT-6.2 Sol",
-      "vendor": "OpenAI",
-      "created_at": "2026-11-17T17:59:31+00:00",
-      "context_length": 1050000,
-      "input_per_m": 2.0,
-      "output_per_m": 10.0,
-      "is_free": false,
-      "cache_read_per_m": 0.1,
-      "max_completion_tokens": 128000,
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "vendor": "Particle AI",
+      "created_at": "2026-10-28T17:18:13+00:00",
+      "context_length": 1048576,
+      "input_per_m": 0.0,
+      "output_per_m": 0.0,
+      "is_free": true,
+      "cache_read_per_m": null,
+      "max_completion_tokens": 943718,
       "supports_tools": true,
       "expiration_date": null,
-      "description": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suited..."
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data..."
     },
     {
       "id": "prime-intellect/intellect-4:free",
@@ -631,21 +646,6 @@
       "supports_tools": true,
       "expiration_date": null,
       "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and..."
-    },
-    {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "vendor": "Scaledown",
-      "created_at": "2026-12-15T17:48:18+00:00",
-      "context_length": 100000,
-      "input_per_m": 0.0,
-      "output_per_m": 0.0,
-      "is_free": true,
-      "cache_read_per_m": null,
-      "max_completion_tokens": 90000,
-      "supports_tools": true,
-      "expiration_date": null,
-      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you..."
     },
     {
       "id": "scaledown/toolcall:free",

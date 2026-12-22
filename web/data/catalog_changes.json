@@ -1,29 +1,24 @@
 {
-  "updated_at": "2026-12-21T21:21:58.725721+00:00",
-  "previous_updated_at": "2026-12-20T17:33:02.900724+00:00",
+  "updated_at": "2026-12-22T19:44:43.844127+00:00",
+  "previous_updated_at": "2026-12-21T21:21:58.725721+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
-  "new_free": [],
+  "new_free": [
+    "particle-ai/particle-1:free"
+  ],
   "price_changes": [
     {
-      "id": "deepseek/deepseek-v4.1-flash",
+      "id": "deepseek/deepseek-v4.1-flash-1214",
       "field": "input_per_m",
-      "old": 0.05,
-      "new": 0.13,
-      "change_pct": 160.0
+      "old": 0.034,
+      "new": 0.15,
+      "change_pct": 341.18
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "field": "output_per_m",
-      "old": 0.48,
-      "new": 0.59,
-      "change_pct": 22.92
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash",
+      "id": "deepseek/deepseek-v4.1-flash-1214",
       "field": "cache_read_per_m",
-      "old": 0.018,
-      "new": 0.002,
-      "change_pct": -88.89
+      "old": 0.0165,
+      "new": 0.003,
+      "change_pct": -81.82
     }
   ],
   "expiring": []
