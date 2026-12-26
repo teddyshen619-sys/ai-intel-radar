@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:06:48.214639+00:00",
+  "updated_at": "2026-12-26T17:52:41.555914+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -98,10 +98,10 @@
       "vendor": "DeepSeek",
       "created_at": "2026-10-17T08:27:04+00:00",
       "context_length": 1048576,
-      "input_per_m": 0.04,
-      "output_per_m": 0.3,
+      "input_per_m": 0.045,
+      "output_per_m": 0.25,
       "is_free": false,
-      "cache_read_per_m": 0.0111,
+      "cache_read_per_m": 0.0025,
       "max_completion_tokens": 943718,
       "supports_tools": true,
       "expiration_date": null,
