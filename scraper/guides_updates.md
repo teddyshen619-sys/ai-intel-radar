@@ -1,10 +1,8 @@
 # 教程更新线索
 
-采集时间 2026-12-30 23:32 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
+采集时间 2026-12-31 20:18 UTC。版本与日常线索使用近 72 小时窗口。README 单独核对安装与版本段落。
 
 以下按通用主题汇总只读待审阅素材，不依赖课程数量，也不会生成或改写教程。仅关联 guides/ 下实际存在且文件名或内容命中关键词的 Markdown；无匹配时仅保留主题线索。社区反馈仅代表报告者遇到的情况。
-
-本轮部分来源降级 · Import AI（降级 · https://importai.substack.com/feed：HTTP Error 403: Forbidden）
 
 ## 地区、支付与订阅
 
@@ -28,11 +26,8 @@
 **[openai/codex 官方发布](https://github.com/openai/codex/releases.atom)** · 成功 · 无符合条件的条目
 
 
+- [Claude sending plain-text chat titles to Sift Science](<https://x.com/DavidRBellamy/status/2138458339247833340>) · X · @DavidRBellamy · 2026-12-31 · 命中 installed
 - [Preview iOS apps in Codex Cloud](<https://www.youtube.com/watch?v=jL8TOX4IxLQ>) · YouTube · OpenAI · 2026-12-30 · 命中 setup
-- [Spain arrests man suspected of AI-powered cyberattack on traffic authority](<https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/>) · Hacker News · 2026-12-30 · 命中 authority
-- [Anthropic Is Sorry](<https://x.com/AutismCapital/status/2138002516294148484>) · X · @AutismCapital · 2026-12-29 · 命中 installed
-- [\[Bug\]: Recommended automation cards on Templates nest the "+N" tag button inside the card button](<https://github.com/OpenHands/OpenHands/issues/21154>) · GitHub · OpenHands/OpenHands · 2026-12-29 · 命中 Installation
-- [issue: OAuth session refresher drops id\_token: sign-out sends an empty id\_token\_hint, RP-initiated logout fails (Keycloak), SSO sessions survive](<https://github.com/open-webui/open-webui/issues/37301>) · GitHub · open-webui/open-webui · 2026-12-29 · 命中 OAuth
 
 编辑核查 · 核对各工具的安装命令、认证入口与 WSL 排障步骤；版本号变化本身不代表安装命令失效。
 
@@ -52,10 +47,10 @@
 **[OpenHands/OpenHands 官方发布](https://github.com/OpenHands/OpenHands/releases.atom)** · 成功 · 无符合条件的条目
 
 
+- [ChatGPT Desktop uploads local code with training and analytics off](<https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass>) · Hacker News · 2026-12-31 · 命中 codex
+- [\[OpenShell\] \_wait\_for\_shellctl\_ready fails immediately on transient HTTP 412 (Sandbox is not ready)](<https://github.com/langgenius/dify/issues/49962>) · GitHub · langgenius/dify · 2026-12-31 · 命中 Sandbox
 - [Preview iOS apps in Codex Cloud](<https://www.youtube.com/watch?v=jL8TOX4IxLQ>) · YouTube · OpenAI · 2026-12-30 · 命中 Codex
-- [\[Bug\]: Recommended automation cards on Templates nest the "+N" tag button inside the card button](<https://github.com/OpenHands/OpenHands/issues/21154>) · GitHub · OpenHands/OpenHands · 2026-12-29 · 命中 automation
+- [Omni Agents' Last Exam](<https://huggingface.co/papers/2612.48994>) · Hugging Face Daily Papers · 2026-12-30 · 命中 workflows
 - [Ideogram Canvas](<https://www.producthunt.com/products/ideogram>) · Product Hunt · 2026-12-29 · 命中 workflows
-- [NVIDIA Open Computer Agent (NOCA)](<https://www.producthunt.com/products/nvidia>) · Product Hunt · 2026-12-29 · 命中 automation
-- [Codex adds iOS previews on desktop and mobile](<https://x.com/OpenAIDevs/status/2137619257206976604>) · X · @OpenAIDevs · 2026-12-28 · 命中 Codex
 
 编辑核查 · 核对沙盒、审批、审查及自动执行示例；区分各工具的适用条件与行为差异。
