@@ -1,71 +1,29 @@
 {
-  "updated_at": "2027-01-01T20:36:31.131794+00:00",
-  "previous_updated_at": "2026-12-31T20:18:31.987458+00:00",
+  "updated_at": "2027-01-02T18:48:05.192209+00:00",
+  "previous_updated_at": "2027-01-01T20:36:31.131794+00:00",
   "source_url": "https://openrouter.ai/api/v1/models",
   "new_free": [],
   "price_changes": [
     {
       "id": "deepseek/deepseek-v4.1-flash",
       "field": "input_per_m",
-      "old": 0.05,
-      "new": 0.13,
-      "change_pct": 160.0
+      "old": 0.13,
+      "new": 0.05,
+      "change_pct": -61.54
     },
     {
       "id": "deepseek/deepseek-v4.1-flash",
       "field": "output_per_m",
-      "old": 0.24,
-      "new": 0.59,
-      "change_pct": 145.83
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "field": "cache_read_per_m",
-      "old": 0.024,
-      "new": 0.002,
-      "change_pct": -91.67
-    },
-    {
-      "id": "mistralai/mistral-5-flash",
-      "field": "input_per_m",
-      "old": 0.084,
-      "new": 0.168,
-      "change_pct": 100.0
-    },
-    {
-      "id": "mistralai/mistral-5-flash",
-      "field": "output_per_m",
-      "old": 0.24,
-      "new": 0.48,
-      "change_pct": 100.0
-    },
-    {
-      "id": "mistralai/mistral-5-flash",
-      "field": "cache_read_per_m",
-      "old": 0.01,
-      "new": 0.02,
-      "change_pct": 100.0
-    },
-    {
-      "id": "mistralai/mistral-5-nano",
-      "field": "input_per_m",
-      "old": 0.042,
-      "new": 0.084,
-      "change_pct": 100.0
-    },
-    {
-      "id": "mistralai/mistral-5-nano",
-      "field": "output_per_m",
-      "old": 0.12,
+      "old": 0.59,
       "new": 0.24,
-      "change_pct": 100.0
+      "change_pct": -59.32
     },
     {
-      "id": "mistralai/mistral-5-nano",
+      "id": "deepseek/deepseek-v4.1-flash",
       "field": "cache_read_per_m",
-      "old": 0.005,
-      "new": 0.01,
-      "change_pct": 100.0
+      "old": 0.002,
+      "new": 0.024,
+      "change_pct": 1100.0
     }
   ],
   "expiring": []
